@@ -1,0 +1,507 @@
+[
+ {
+  "t": 1798151178.576,
+  "kind": "launch",
+  "msg": "Launched Blender GUI pid=5396 hwnd=5113624 rect=(32, 101, 1328, 1040) args=['C:\\\\Program Files\\\\Blender Foundation\\\\Blender 5.3\\\\blender.exe', '--factory-startup', '--window-geometry', '40', '40', '1280', '900', '--python', 'F:\\\\jayhooncse\\\\character-production\\\\blender-model\\\\public-repo\\\\reconstruction\\\\v7\\\\jay\\\\scripts\\\\live_helper.py', 'F:\\\\jayhooncse\\\\character-production\\\\blender-model\\\\public-repo\\\\reconstruction\\\\v7\\\\jay\\\\work\\\\jay_v7_work.blend']"
+ },
+ {
+  "t": 1798151181.422,
+  "kind": "helper",
+  "msg": "helper ready file=F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\work\\jay_v7_work.blend"
+ },
+ {
+  "t": 1798151182.813,
+  "kind": "set_view",
+  "msg": "active camera -> side (ref 735x780, ortho 0.2780 m, alpha 0.45)"
+ },
+ {
+  "t": 1798151183.409,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151183.946,
+  "kind": "frame",
+  "msg": "camera frame detected view=side zoom=25.0 box=(193.7,94.0)-(874.3,816.0) size=681x722 region=[10, 57, 1058, 844]"
+ },
+ {
+  "t": 1798151183.955,
+  "kind": "mode",
+  "msg": "sculpt mode check: {\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.4000000059604645, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 110.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151183.999,
+  "kind": "ui",
+  "msg": "sculpt viewport cleanup: {\"show_region_asset_shelf\": false, \"show_region_ui\": false, \"overlay\": true}"
+ },
+ {
+  "t": 1798151185.21,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151185.739,
+  "kind": "frame_warn",
+  "msg": "frame changed on relock after sculpt mode entry: [193.71153846153845, 94.0, 874.2884615384615, 816.0] -> [205.01923076923077, 94.0, 862.9807692307693, 792.0]"
+ },
+ {
+  "t": 1798151186.36,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151187.069,
+  "kind": "key",
+  "msg": "press g why=sculpt brush hotkey -> Grab"
+ },
+ {
+  "t": 1798151187.503,
+  "kind": "brush",
+  "msg": "hotkey g -> brush=Grab (expected Grab) ok=True full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.4000000059604645, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 110.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151187.589,
+  "kind": "brush",
+  "msg": "X symmetry already enabled: mesh.use_mirror_x=True sculpt.use_symmetry_x=True"
+ },
+ {
+  "t": 1798151187.834,
+  "kind": "shot",
+  "msg": "screenshot F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\screens\\s2d_00_side_before.png"
+ },
+ {
+  "t": 1798151187.85,
+  "kind": "shot_view",
+  "msg": "view=side brush=Grab shot=s2d_00_side_before.png"
+ },
+ {
+  "t": 1798151188.147,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151188.611,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151188.715,
+  "kind": "type",
+  "msg": "typed '70'"
+ },
+ {
+  "t": 1798151188.797,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151189.391,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151189.854,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151190.009,
+  "kind": "type",
+  "msg": "typed '0.7'"
+ },
+ {
+  "t": 1798151190.09,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151190.563,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151190.93,
+  "kind": "brush",
+  "msg": "set fields size=70 strength=0.7 -> brush=Grab effective_size=150.0 effective_strength=0.699999988079071 full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.699999988079071, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 70.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151191.943,
+  "kind": "drag",
+  "msg": "left drag pts=[(771, 639), (776, 639), (781, 638)] dur=0.55s mods=[] why=nose tip forward"
+ },
+ {
+  "t": 1798151192.334,
+  "kind": "stroke",
+  "msg": "view=side brush=Grab size=150.0 strength=0.699999988079071 symx=True mesh_mirror_x=True mods=[] refpts=[(596, 496), (602, 496), (608, 495)] -> mesh_changed=True sum_delta=[-0.0, -1.988036, 0.232264]"
+ },
+ {
+  "t": 1798151192.631,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151193.095,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151193.249,
+  "kind": "type",
+  "msg": "typed '150'"
+ },
+ {
+  "t": 1798151193.331,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151193.924,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151194.388,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151194.594,
+  "kind": "type",
+  "msg": "typed '0.55'"
+ },
+ {
+  "t": 1798151194.676,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151195.148,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151195.518,
+  "kind": "brush",
+  "msg": "set fields size=150 strength=0.55 -> brush=Grab effective_size=150.0 effective_strength=0.550000011920929 full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.550000011920929, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 150.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151196.66,
+  "kind": "drag",
+  "msg": "left drag pts=[(761, 703), (751, 705), (741, 707)] dur=0.65s mods=[] why=broad muzzle / lips pull back"
+ },
+ {
+  "t": 1798151197.065,
+  "kind": "stroke",
+  "msg": "view=side brush=Grab size=150.0 strength=0.550000011920929 symx=True mesh_mirror_x=True mods=[] refpts=[(585, 568), (574, 570), (563, 572)] -> mesh_changed=True sum_delta=[0.0, 18.357116, -3.997197]"
+ },
+ {
+  "t": 1798151197.359,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151197.823,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151197.977,
+  "kind": "type",
+  "msg": "typed '100'"
+ },
+ {
+  "t": 1798151198.059,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151198.653,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151199.117,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151199.322,
+  "kind": "type",
+  "msg": "typed '0.55'"
+ },
+ {
+  "t": 1798151199.404,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151199.876,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151200.288,
+  "kind": "brush",
+  "msg": "set fields size=100 strength=0.55 -> brush=Grab effective_size=150.0 effective_strength=0.550000011920929 full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.550000011920929, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 100.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151201.29,
+  "kind": "drag",
+  "msg": "left drag pts=[(738, 759), (732, 760), (726, 760)] dur=0.55s mods=[] why=chin front back slightly"
+ },
+ {
+  "t": 1798151201.704,
+  "kind": "stroke",
+  "msg": "view=side brush=Grab size=150.0 strength=0.550000011920929 symx=True mesh_mirror_x=True mods=[] refpts=[(560, 630), (553, 631), (546, 631)] -> mesh_changed=True sum_delta=[0.0, 1.089037, -0.108939]"
+ },
+ {
+  "t": 1798151201.998,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151202.462,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151202.617,
+  "kind": "type",
+  "msg": "typed '150'"
+ },
+ {
+  "t": 1798151202.699,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151203.293,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151203.757,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151203.912,
+  "kind": "type",
+  "msg": "typed '0.5'"
+ },
+ {
+  "t": 1798151203.995,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151204.468,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151204.838,
+  "kind": "brush",
+  "msg": "set fields size=150 strength=0.5 -> brush=Grab effective_size=150.0 effective_strength=0.5 full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.5, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 150.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151205.979,
+  "kind": "drag",
+  "msg": "left drag pts=[(763, 501), (754, 502), (745, 503)] dur=0.65s mods=[] why=broad brow/glabella reduction"
+ },
+ {
+  "t": 1798151206.354,
+  "kind": "stroke",
+  "msg": "view=side brush=Grab size=150.0 strength=0.5 symx=True mesh_mirror_x=True mods=[] refpts=[(588, 342), (578, 343), (568, 344)] -> mesh_changed=True sum_delta=[-0.0, 3.597071, -0.460428]"
+ },
+ {
+  "t": 1798151206.649,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151207.113,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151207.268,
+  "kind": "type",
+  "msg": "typed '140'"
+ },
+ {
+  "t": 1798151207.35,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151207.944,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151208.409,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151208.614,
+  "kind": "type",
+  "msg": "typed '0.55'"
+ },
+ {
+  "t": 1798151208.696,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151209.176,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151209.549,
+  "kind": "brush",
+  "msg": "set fields size=140 strength=0.55 -> brush=Grab effective_size=150.0 effective_strength=0.550000011920929 full={\"mode\": \"SCULPT\", \"brush\": \"Grab\", \"size\": 150.0, \"strength\": 0.550000011920929, \"direction\": \"DEFAULT\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 140.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151210.622,
+  "kind": "drag",
+  "msg": "left drag pts=[(735, 415), (741, 414), (747, 414)] dur=0.60s mods=[] why=upper forehead forward"
+ },
+ {
+  "t": 1798151211.019,
+  "kind": "stroke",
+  "msg": "view=side brush=Grab size=150.0 strength=0.550000011920929 symx=True mesh_mirror_x=True mods=[] refpts=[(556, 246), (563, 245), (570, 245)] -> mesh_changed=True sum_delta=[-0.0, -0.67041, 0.067065]"
+ },
+ {
+  "t": 1798151211.254,
+  "kind": "shot",
+  "msg": "screenshot F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\screens\\s2d_01_side_after_grabs.png"
+ },
+ {
+  "t": 1798151211.279,
+  "kind": "shot_view",
+  "msg": "view=side brush=Grab shot=s2d_01_side_after_grabs.png"
+ },
+ {
+  "t": 1798151211.463,
+  "kind": "key",
+  "msg": "press s why=sculpt brush hotkey -> Smooth"
+ },
+ {
+  "t": 1798151211.891,
+  "kind": "brush",
+  "msg": "hotkey s -> brush=Smooth (expected Smooth) ok=True full={\"mode\": \"SCULPT\", \"brush\": \"Smooth\", \"size\": 70.0, \"strength\": 0.699999988079071, \"direction\": \"SMOOTH\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 140.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151212.185,
+  "kind": "click",
+  "msg": "click left at (237,196) why=edit brush Size field"
+ },
+ {
+  "t": 1798151212.649,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Size value"
+ },
+ {
+  "t": 1798151212.805,
+  "kind": "type",
+  "msg": "typed '115'"
+ },
+ {
+  "t": 1798151212.887,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151213.482,
+  "kind": "click",
+  "msg": "click left at (364,196) why=edit brush Strength field"
+ },
+ {
+  "t": 1798151213.946,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+a why=select Strength value"
+ },
+ {
+  "t": 1798151214.152,
+  "kind": "type",
+  "msg": "typed '0.45'"
+ },
+ {
+  "t": 1798151214.234,
+  "kind": "key",
+  "msg": "press enter"
+ },
+ {
+  "t": 1798151214.707,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151215.077,
+  "kind": "brush",
+  "msg": "set fields size=115 strength=0.45 -> brush=Smooth effective_size=70.0 effective_strength=0.44999998807907104 full={\"mode\": \"SCULPT\", \"brush\": \"Smooth\", \"size\": 70.0, \"strength\": 0.44999998807907104, \"direction\": \"SMOOTH\", \"asset\": null, \"use_symmetry_x\": true, \"mesh_mirror_x\": true, \"ups_size\": 115.0, \"ups_strength\": 0.5, \"ups_use_unified_size\": false, \"ups_use_unified_strength\": false}"
+ },
+ {
+  "t": 1798151216.576,
+  "kind": "drag",
+  "msg": "left drag pts=[(749, 463), (760, 486), (759, 510), (747, 528)] dur=0.90s mods=[] why=Smooth forehead/brow transition"
+ },
+ {
+  "t": 1798151216.976,
+  "kind": "stroke",
+  "msg": "view=side brush=Smooth size=70.0 strength=0.44999998807907104 symx=True mesh_mirror_x=True mods=[] refpts=[(572, 300), (584, 325), (583, 352), (570, 372)] -> mesh_changed=True sum_delta=[-0.0, 0.090282, -0.060865]"
+ },
+ {
+  "t": 1798151218.465,
+  "kind": "drag",
+  "msg": "left drag pts=[(744, 660), (749, 678), (745, 696), (738, 714)] dur=0.90s mods=[] why=Smooth nasal base / lip transition"
+ },
+ {
+  "t": 1798151218.833,
+  "kind": "stroke",
+  "msg": "view=side brush=Smooth size=70.0 strength=0.44999998807907104 symx=True mesh_mirror_x=True mods=[] refpts=[(566, 520), (572, 540), (568, 560), (560, 580)] -> mesh_changed=True sum_delta=[1e-05, 0.095219, 0.078114]"
+ },
+ {
+  "t": 1798151220.323,
+  "kind": "drag",
+  "msg": "left drag pts=[(732, 723), (738, 736), (733, 752), (738, 766)] dur=0.90s mods=[] why=Smooth lip / chin transition"
+ },
+ {
+  "t": 1798151220.745,
+  "kind": "stroke",
+  "msg": "view=side brush=Smooth size=70.0 strength=0.44999998807907104 symx=True mesh_mirror_x=True mods=[] refpts=[(553, 590), (560, 605), (554, 622), (560, 638)] -> mesh_changed=True sum_delta=[8e-06, 0.060261, 0.011977]"
+ },
+ {
+  "t": 1798151220.917,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151221.476,
+  "kind": "click",
+  "msg": "click left at (36,822) why=viewport repaint nudge (empty margin)"
+ },
+ {
+  "t": 1798151222.235,
+  "kind": "shot",
+  "msg": "screenshot F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\screens\\s2d_02_side_after_smooth.png"
+ },
+ {
+  "t": 1798151222.277,
+  "kind": "shot_view",
+  "msg": "view=side brush=Smooth shot=s2d_02_side_after_smooth.png"
+ },
+ {
+  "t": 1798151222.492,
+  "kind": "hotkey",
+  "msg": "hotkey ctrl+s why=save blend (Ctrl+S)"
+ },
+ {
+  "t": 1798151223.936,
+  "kind": "snapshot",
+  "msg": "copied saved blend -> F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\checkpoints\\v7_s2_profile_smooth.blend"
+ }
+]

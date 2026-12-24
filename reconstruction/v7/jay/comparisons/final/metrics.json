@@ -1,0 +1,140 @@
+{
+  "stage": "final",
+  "tag": "jay_v7_blockout_v1",
+  "views": [
+    "front",
+    "threequarter",
+    "side",
+    "back"
+  ],
+  "reference_dir": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\references\\views\\jay",
+  "render_dir": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\renders\\final",
+  "silhouette_definition": "alpha >= 0.5 of <tag>_<view>_alpha.png (film-transparent Workbench pass)",
+  "per_view": {
+    "front": {
+      "reference_px": [
+        825,
+        780
+      ],
+      "render_px": [
+        825,
+        780
+      ],
+      "mask_area_px": 189193,
+      "alpha_sum_px": 189200.45,
+      "mask_area_fraction": 0.294006,
+      "mask_bbox_px": [
+        156,
+        165,
+        638,
+        780
+      ],
+      "mask_bbox_wh_px": [
+        482,
+        615
+      ],
+      "mask_bbox_center_px": [
+        396.5,
+        472.0
+      ],
+      "mask_touches_frame": true,
+      "mask_touches_frame_edges": [
+        "bottom"
+      ]
+    },
+    "threequarter": {
+      "reference_px": [
+        765,
+        735
+      ],
+      "render_px": [
+        765,
+        735
+      ],
+      "mask_area_px": 203011,
+      "alpha_sum_px": 203037.69,
+      "mask_area_fraction": 0.361053,
+      "mask_bbox_px": [
+        145,
+        149,
+        596,
+        735
+      ],
+      "mask_bbox_wh_px": [
+        451,
+        586
+      ],
+      "mask_bbox_center_px": [
+        370.0,
+        441.5
+      ],
+      "mask_touches_frame": true,
+      "mask_touches_frame_edges": [
+        "bottom"
+      ]
+    },
+    "side": {
+      "reference_px": [
+        735,
+        780
+      ],
+      "render_px": [
+        735,
+        780
+      ],
+      "mask_area_px": 263432,
+      "alpha_sum_px": 263430.69,
+      "mask_area_fraction": 0.459501,
+      "mask_bbox_px": [
+        73,
+        136,
+        610,
+        780
+      ],
+      "mask_bbox_wh_px": [
+        537,
+        644
+      ],
+      "mask_bbox_center_px": [
+        341.0,
+        457.5
+      ],
+      "mask_touches_frame": true,
+      "mask_touches_frame_edges": [
+        "bottom"
+      ]
+    },
+    "back": {
+      "reference_px": [
+        780,
+        720
+      ],
+      "render_px": [
+        780,
+        720
+      ],
+      "mask_area_px": 162866,
+      "alpha_sum_px": 162876.7,
+      "mask_area_fraction": 0.290004,
+      "mask_bbox_px": [
+        146,
+        201,
+        612,
+        720
+      ],
+      "mask_bbox_wh_px": [
+        466,
+        519
+      ],
+      "mask_bbox_center_px": [
+        378.5,
+        460.0
+      ],
+      "mask_touches_frame": true,
+      "mask_touches_frame_edges": [
+        "bottom"
+      ]
+    }
+  },
+  "notes": "Mask area / bbox are in native reference-crop pixels of each view. mask_bbox_px = [left, top, right, bottom] with right/bottom exclusive. IoU is intentionally omitted: no reference silhouette mask exists."
+}
