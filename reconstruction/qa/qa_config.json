@@ -1,0 +1,17 @@
+{
+  "views": "front,threequarter,side,side_left,side_right,back",
+  "compare_views": "front,threequarter,side,back",
+  "resolution": 1024,
+  "samples": 32,
+  "wireframe": false,
+  "characters": {
+    "jay": {
+      "side_orientation": "right",
+      "threequarter_angle_deg": 35.0
+    },
+    "sunghoon": {
+      "side_orientation": "left",
+      "threequarter_angle_deg": 35.0
+    }
+  }
+}

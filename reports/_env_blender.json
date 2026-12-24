@@ -1,0 +1,396 @@
+{
+  "blender_version": "5.3.1",
+  "blender_version_tuple": [
+    5,
+    3,
+    1
+  ],
+  "blender_build_hash": "b'6dba84d904e6'",
+  "blender_binary": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "blender_python": "3.13.13 (main, Sep 28 2026, 06:58:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\5.3\\python\\bin\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "modules": {
+    "numpy": {
+      "available": true,
+      "version": "2.3.4",
+      "file": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\5.3\\python\\Lib\\site-packages\\numpy\\__init__.py"
+    },
+    "cv2": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'cv2'"
+    },
+    "PIL": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'PIL'"
+    },
+    "scipy": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'scipy'"
+    },
+    "mediapipe": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'mediapipe'"
+    },
+    "onnxruntime": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'onnxruntime'"
+    },
+    "requests": {
+      "available": true,
+      "version": "2.32.3",
+      "file": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\5.3\\python\\Lib\\site-packages\\requests\\__init__.py"
+    },
+    "mathutils": {
+      "available": true,
+      "version": "unknown",
+      "file": ""
+    },
+    "bmesh": {
+      "available": true,
+      "version": "unknown",
+      "file": ""
+    },
+    "bpy_extras": {
+      "available": true,
+      "version": "unknown",
+      "file": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\5.3\\scripts\\modules\\bpy_extras\\__init__.py"
+    }
+  },
+  "preferences_addons": [
+    {
+      "module": "io_anim_bvh",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "module": "io_curve_svg",
+      "version": null
+    },
+    {
+      "module": "io_mesh_uv_layout",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "module": "io_scene_fbx",
+      "version": [
+        5,
+        15,
+        0
+      ]
+    },
+    {
+      "module": "io_scene_gltf2",
+      "version": [
+        5,
+        3,
+        43
+      ]
+    },
+    {
+      "module": "cycles",
+      "version": null
+    },
+    {
+      "module": "pose_library",
+      "version": [
+        2,
+        0
+      ]
+    },
+    {
+      "module": "bl_pkg",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "relevant_addon_modules": [
+    {
+      "module": "io_scene_fbx",
+      "bl_info": {
+        "name": "FBX format",
+        "version": "(5, 15, 0)",
+        "blender": "(5, 0, 0)",
+        "description": "FBX IO meshes, UVs, vertex colors, materials, textures, cameras, lamps and actions",
+        "category": "Import-Export"
+      }
+    },
+    {
+      "module": "io_scene_gltf2",
+      "bl_info": {
+        "name": "glTF 2.0 format",
+        "version": "(5, 3, 43)",
+        "blender": "(5, 3, 0)",
+        "description": "Import-Export as glTF 2.0",
+        "category": "Import-Export"
+      }
+    },
+    {
+      "module": "bl_ext.user_default.mpfb",
+      "bl_info": {
+        "name": "MPFB",
+        "version": "(2, 0, 18)",
+        "blender": "(4, 2, 0)",
+        "description": "Human character generator and editor",
+        "category": "Development"
+      }
+    }
+  ],
+  "user_extension_paths": [
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions",
+      "entries": [
+        ".cache",
+        ".user",
+        "user_default"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\.cache",
+      "entries": [
+        "compat.dat"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\.user",
+      "entries": [
+        "user_default"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\.user\\user_default",
+      "entries": [
+        "mpfb"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\user_default",
+      "entries": [
+        ".blender_ext",
+        "mpfb",
+        "vrm"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\user_default\\.blender_ext",
+      "entries": []
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\user_default\\mpfb",
+      "entries": [
+        "__init__.py",
+        "__pycache__",
+        "_classmanager.py",
+        "_preferences.py",
+        "blender_manifest.toml",
+        "data",
+        "entities",
+        "services",
+        "ui"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions\\user_default\\vrm",
+      "entries": [
+        "README.txt",
+        "__init__.py",
+        "__pycache__",
+        "blender_manifest.toml",
+        "common",
+        "documentation",
+        "editor",
+        "exporter",
+        "external",
+        "importer",
+        "locale",
+        "registration.py"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons",
+      "entries": [
+        "__pycache__",
+        "blender_mcp.py"
+      ]
+    },
+    {
+      "dir": "C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\__pycache__",
+      "entries": [
+        "blender_mcp.cpython-313.pyc"
+      ]
+    }
+  ],
+  "render_engines": {
+    "enum_identifiers": [
+      "BLENDER_EEVEE"
+    ],
+    "current_before": "BLENDER_EEVEE",
+    "assignable": [
+      "BLENDER_EEVEE",
+      "BLENDER_WORKBENCH",
+      "CYCLES"
+    ]
+  },
+  "cycles_devices": {
+    "device_types": [
+      "NONE",
+      "CUDA",
+      "OPTIX",
+      "HIP",
+      "ONEAPI"
+    ],
+    "devices": {
+      "NONE": [
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "CUDA",
+          "use": true
+        },
+        {
+          "name": "AMD Ryzen 7 7700 8-Core Processor",
+          "type": "CPU",
+          "use": false
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "OPTIX",
+          "use": true
+        },
+        {
+          "name": "AMD Radeon(TM) Graphics",
+          "type": "HIP",
+          "use": true
+        }
+      ],
+      "CUDA": [
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "CUDA",
+          "use": true
+        },
+        {
+          "name": "AMD Ryzen 7 7700 8-Core Processor",
+          "type": "CPU",
+          "use": false
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "OPTIX",
+          "use": true
+        },
+        {
+          "name": "AMD Radeon(TM) Graphics",
+          "type": "HIP",
+          "use": true
+        }
+      ],
+      "OPTIX": [
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "CUDA",
+          "use": true
+        },
+        {
+          "name": "AMD Ryzen 7 7700 8-Core Processor",
+          "type": "CPU",
+          "use": false
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "OPTIX",
+          "use": true
+        },
+        {
+          "name": "AMD Radeon(TM) Graphics",
+          "type": "HIP",
+          "use": true
+        }
+      ],
+      "HIP": [
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "CUDA",
+          "use": true
+        },
+        {
+          "name": "AMD Ryzen 7 7700 8-Core Processor",
+          "type": "CPU",
+          "use": false
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "OPTIX",
+          "use": true
+        },
+        {
+          "name": "AMD Radeon(TM) Graphics",
+          "type": "HIP",
+          "use": true
+        }
+      ],
+      "ONEAPI": [
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "CUDA",
+          "use": true
+        },
+        {
+          "name": "AMD Ryzen 7 7700 8-Core Processor",
+          "type": "CPU",
+          "use": false
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5060 Ti",
+          "type": "OPTIX",
+          "use": true
+        },
+        {
+          "name": "AMD Radeon(TM) Graphics",
+          "type": "HIP",
+          "use": true
+        }
+      ]
+    }
+  },
+  "color_management_views": [
+    "None"
+  ],
+  "ffmpeg_codecs_available_for_video": null,
+  "render_file_formats": [
+    "AVIF",
+    "JPEG",
+    "OPEN_EXR",
+    "PNG",
+    "WEBP",
+    "BMP",
+    "CINEON",
+    "DPX",
+    "IRIS",
+    "JPEG2000",
+    "HDR",
+    "TARGA",
+    "TARGA_RAW",
+    "TIFF",
+    "OPEN_EXR_MULTILAYER",
+    "FFMPEG"
+  ],
+  "ffmpeg_on_path": null,
+  "gltf_ops": {
+    "export_scene.gltf": true,
+    "import_scene.gltf": true
+  },
+  "mpfb_ops": {
+    "mpfb": true
+  },
+  "probe_time": "2026-12-24T21:23:18"
+}

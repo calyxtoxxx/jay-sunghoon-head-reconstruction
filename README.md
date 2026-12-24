@@ -1,0 +1,96 @@
+# Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction (v5)
+
+**Status: FIRST-PASS CANDIDATES — LIKENESS GATE NOT PASSED — NOT RUNTIME-INTEGRATED.**
+
+This repository contains an independent, reference-driven 3D reconstruction of two characters, **Jay** and **Sunghoon**, produced in **Blender 5.3** from the previously approved character turnarounds. The work replaces an earlier procedural/mannequin head approach with measured sculpts, separate facial geometry (eyeballs, brows, lashes), all-mesh hairstyles, and an automated clay comparison pipeline.
+
+The honest assessment: this is a reproducible, materially improved **first pass**. Both heads still read as stylized characters rather than approved, faithful likenesses. No existing runtime asset was overwritten or integrated.
+
+![Jay clay turnaround](jay/comparison/jay_clay_4view.png)
+
+![Sunghoon clay turnaround](sunghoon/comparison/sunghoon_clay_4view.png)
+
+## Final QA snapshot
+
+| Character | Silhouette IoU (4-view mean) | Canny edge F1 (mean) | Front landmark QA (auto, IOD-normalized) |
+|---|---|---|---|
+| Jay | 0.827 | 0.104 | 0.170 IOD mean / 0.180 RMS |
+| Sunghoon | 0.820 | 0.173 | 0.184 IOD mean / 0.186 RMS |
+
+> QA metrics are relative trend indicators, not artistic approval. Silhouette IoU is inflated by best-fit scale/translation alignment; edge F1 is naturally low for smooth clay against textured references. The landmark figure re-detects MediaPipe points on the untextured clay render after silhouette alignment and is not directly comparable to the construction fit.
+
+Full results and caveats: **[reports/FINAL_REPORT.md](reports/FINAL_REPORT.md)**  
+Per-character remaining gaps: **[reports/DISCREPANCIES_JAY.md](reports/DISCREPANCIES_JAY.md)**, **[reports/DISCREPANCIES_SUNGHOON.md](reports/DISCREPANCIES_SUNGHOON.md)**  
+Landmark methodology and tables: **[landmarks/README.md](landmarks/README.md)**
+
+## What is in this repository
+
+| Path | Contents |
+|---|---|
+| <code>jay/</code> | Final Jay head: <code>jay_head_v5.blend</code>, four-view clay renders, material previews, QA overlays/contact sheet, metrics JSON |
+| <code>sunghoon/</code> | Final Sunghoon head: <code>sunghoon_head_v5.blend</code>, clay renders, material previews, QA comparison, metrics JSON (optional crown in separate collection) |
+| <code>landmarks/</code> | Reference landmark datasets for both characters (181 points each across front / three-quarter / side / back), editable annotations, extraction script, 16 annotated overlays |
+| <code>reports/</code> | Final report, Phase 0 environment / prior-model audit, source-integrity hashes, per-character discrepancy lists, Sunghoon worker notes |
+| <code>source/</code> | Build scripts, hair modules, shared geometry/material library, QA pipeline, preview tools |
+| <code>reconstruction/</code> | Reproducible working layout: baked FaceFit/MPFB bases, shared library, build + hair scripts, QA scripts |
+| <code>references/views/</code> | Head crops extracted from the authoritative turnarounds (3× upscale) used for landmarks and QA |
+| <code>tools/facefit-mpfb/</code> | MPFB landmark-vertex mapping and MediaPipe face-landmarker model needed by the build / QA helpers |
+
+### Head projects
+
+- **Jay:** <code>jay/jay_head_v5.blend</code> — 4,412-vertex / 4,384-face sculpted bust; separate procedural eyeballs + catchlights, mesh brows, upper lash ribbons, and 167 hair/cap/wisp mesh objects.
+- **Sunghoon:** <code>sunghoon/sunghoon_head_v5.blend</code> — independently sculpted head (17,555 skin verts after one applied subdivision), separate eyes/brows/lashes, 136 lofted hair-lock ribbons + scalp volume (137 hair objects), and a separate optional 59-object crown collection. 207 mesh objects total.
+
+Both are editable, independently built from their own measurements and parameter sets; Sunghoon is not a rescaled copy of Jay.
+
+### Method (short)
+
+1. **Reference measurement:** the approved turnarounds were split into four views and cropped 3× around the head. A 181-point landmark dataset per character records skull/hair silhouette, hairline, eyes/iris/lids/canthi, brows, nose bridge/tip/nostrils, mouth/lips, chin, jaw corners, ears and neck across available views. Front central-face points started from MediaPipe FaceMesh and were manually verified/corrected; profile, hair, silhouette and accessory points are manual.
+2. **Base + sculpt:** the local FaceFit tool fitted an MPFB 2.0.18 base to the front landmark geometry. The fitted shape keys were baked, the body reduced to a head/bust, and reference-specific numpy sculpt fields applied: occipital depth compression, forehead/brow ridge, cheek and jaw/chin reshaping, nose bridge/tip/nostril/alar forms, lip volume, eyelid aperture and canthal tilt, ear reduction, neck proportions.
+3. **Facial geometry:** separate UV-sphere eyeballs with procedural iris/pupil/limbal shader and catchlights, mesh eyebrow ribbons fitted to the sculpt BVH, and mesh lash line ribbons. Smooth procedural material masks are used only for lip/blush/nostril accents; clay renders ignore them.
+4. **Hair:** all-mesh geometry — a scalp volume under-layer plus many tapered lofted lock/wisp ribbons shaped to front/side/back silhouettes. No cards or alpha textures.
+5. **Automated comparison:** <code>reconstruction/qa/</code> renders head-only clay turnarounds in Blender, aligns each view to the reference and produces side-by-side, 50% overlay, Canny edge, silhouette IoU and landmark-error reports.
+
+## Constraints honored
+
+- No Hunyuan3D, no fused image-to-3D shells, no projected portrait textures or painted features hiding defective geometry.
+- Real geometry for facial features; the material shader only tints lips/cheeks/nostrils.
+- Both characters reconstructed independently from measured proportions.
+- Previous working models and runtime assets were preserved untouched; all new outputs are versioned separately.
+- Only local tools and resources were used; no API image-generation credits.
+
+## Reproduce
+
+**Prerequisites:** Blender 5.3.x with the MPFB 2.0.18 extension enabled; for QA, a Python environment with numpy, OpenCV, Pillow, SciPy and MediaPipe (the original workspace used a local venv and passed explicit interpreter paths).
+
+From the repository root, the build scripts can be run directly because the baked input bases and tool mapping are included:
+
+    # Rebuild Jay (stage3 = skin + features + hair) and write jay_head_v5.blend
+    blender -b --factory-startup -P reconstruction/jay/build_jay_v5.py -- stage3
+
+    # Rebuild Sunghoon (full = stage1 + stage2 + stage3 + final blend)
+    blender -b --factory-startup -P reconstruction/sunghoon/build_sunghoon_v5.py -- full
+
+    # Clay turnaround + comparison (choose your own Python with OpenCV/MediaPipe)
+    python reconstruction/qa/run_iteration.py --char jay --blend jay/jay_head_v5.blend --views front,threequarter,side,back --compare-views front,threequarter,side,back --resolution 900 --samples 24 --image-python /path/to/python
+
+    # Material (Eevee) previews
+    blender -b --factory-startup -P reconstruction/shared/quick_studio.py -- --blend jay/jay_head_v5.blend --out previews --tag jay_final_beauty --zcenter 1.455 --scale 0.40 --views front,threequarter,side,back --res 900 --samples 32
+
+The QA scripts default to Windows paths from the original workspace; override <code>--blender</code> and <code>--image-python</code> (or the environment variables documented in <code>reconstruction/qa/README.md</code>). The optional pass-2 previews in <code>source/shared/</code> show the FaceFit fitting step used to create the baked bases.
+
+## Known gaps (not ready to approve)
+
+1. **Likeness gate not met.** Both heads read as stylized young men with the correct styling cues, not as faithful portraits. Human visual inspection is still required.
+2. **Hair** is the largest visual gap: smooth lofted locks read as sculpted bundles/leaves (Jay) or a structured helmet/bob with chevron part (Sunghoon); natural strand breakup, loose quiff flow and irregular flyaways are missing.
+3. **Eyes/brows/lids:** no true double-eyelid fold, caruncle or tear line; lashes are simple ribbons; irises are procedural ramps without fibre detail; brows lack individual hair strokes.
+4. **Nose/lips/skin:** nose tip/alar crease and lip vermilion/cupid's bow remain soft; skin is smooth procedural shading without UVs/texture/pore detail.
+5. **Sunghoon's crown** is a simplified geometric stand-in without the reference's filigree and fleur-de-lis ornamentation.
+6. **Production readiness:** no armature, shape keys, UV unwrap, GLB export, body/costume integration or runtime validation. Hair/crown are many separate editable objects rather than a game-optimized asset. This integration work was intentionally deferred until the head passes likeness review.
+
+## Credits / provenance
+
+- Source references: approved Flow character turnarounds; extracted head crops and comparison overlays are included for project review.
+- FaceFit / MPFB 2.0.18: local open-source face-fitting and MakeHuman base tooling. MediaPipe Face Landmarker: landmark detection model (Apache-2.0).
+- Blender 5.3.1, EEVEE, Cycles (OptiX used locally).
+- Built and verified with local tools only.

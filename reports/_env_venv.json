@@ -1,0 +1,69 @@
+{
+  "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "F:\\jayhooncse\\character-production\\_scrapped-2026-12-24\\blender-model\\pixal3d_work\\facefit-venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "modules": {
+    "numpy": {
+      "available": true,
+      "version": "2.5.5"
+    },
+    "cv2": {
+      "available": true,
+      "version": "5.1.0"
+    },
+    "PIL": {
+      "available": true,
+      "version": "13.0.0"
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.18.1"
+    },
+    "mediapipe": {
+      "available": true,
+      "version": "1.5.0"
+    },
+    "onnxruntime": {
+      "available": true,
+      "version": "1.32.0"
+    },
+    "skimage": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'skimage'"
+    },
+    "trimesh": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'trimesh'"
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.11.2"
+    },
+    "torch": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'torch'"
+    },
+    "requests": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'requests'"
+    },
+    "pip": {
+      "available": true,
+      "version": "25.0.1"
+    }
+  },
+  "onnxruntime_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "onnxruntime_device": "CPU",
+  "ffmpeg_on_path": null,
+  "tools_in_venv_scripts": [
+    "pip.exe",
+    "pip3.12.exe",
+    "pip3.exe",
+    "python.exe",
+    "pythonw.exe"
+  ],
+  "time": "2026-12-24T21:23:18"
+}

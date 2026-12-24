@@ -1,0 +1,422 @@
+{
+ ".gitignore": {
+  "bytes": 85
+ },
+ "README.md": {
+  "bytes": 9201
+ },
+ "jay/jay_head_v5.blend": {
+  "bytes": 686249
+ },
+ "jay/beauty/jay_back_beauty.png": {
+  "bytes": 922087
+ },
+ "jay/beauty/jay_front_beauty.png": {
+  "bytes": 962189
+ },
+ "jay/beauty/jay_side_beauty.png": {
+  "bytes": 987684
+ },
+ "jay/beauty/jay_threequarter_beauty.png": {
+  "bytes": 1000375
+ },
+ "jay/clay/jay_back_clay.png": {
+  "bytes": 706010
+ },
+ "jay/clay/jay_front_clay.png": {
+  "bytes": 697405
+ },
+ "jay/clay/jay_side_clay.png": {
+  "bytes": 722145
+ },
+ "jay/clay/jay_threequarter_clay.png": {
+  "bytes": 747305
+ },
+ "jay/clay/qa_renders/jay_back_clay.png": {
+  "bytes": 706010
+ },
+ "jay/clay/qa_renders/jay_front_clay.png": {
+  "bytes": 697405
+ },
+ "jay/clay/qa_renders/jay_side_clay.png": {
+  "bytes": 722145
+ },
+ "jay/clay/qa_renders/jay_threequarter_clay.png": {
+  "bytes": 747305
+ },
+ "jay/clay/qa_renders/render_meta.json": {
+  "bytes": 9311
+ },
+ "jay/comparison/jay_beauty_4view.png": {
+  "bytes": 1846915
+ },
+ "jay/comparison/jay_clay_4view.png": {
+  "bytes": 1770231
+ },
+ "jay/comparison/qa_contact_sheet.png": {
+  "bytes": 2768331
+ },
+ "jay/comparison/qa_metrics.json": {
+  "bytes": 27389
+ },
+ "jay/comparison/per_view/back_edges.png": {
+  "bytes": 64683
+ },
+ "jay/comparison/per_view/back_overlay50.png": {
+  "bytes": 567077
+ },
+ "jay/comparison/per_view/back_side_by_side.png": {
+  "bytes": 1093708
+ },
+ "jay/comparison/per_view/back_silhouette.png": {
+  "bytes": 78133
+ },
+ "jay/comparison/per_view/front_edges.png": {
+  "bytes": 63082
+ },
+ "jay/comparison/per_view/front_landmarks.png": {
+  "bytes": 496943
+ },
+ "jay/comparison/per_view/front_overlay50.png": {
+  "bytes": 596662
+ },
+ "jay/comparison/per_view/front_side_by_side.png": {
+  "bytes": 1130562
+ },
+ "jay/comparison/per_view/front_silhouette.png": {
+  "bytes": 78361
+ },
+ "jay/comparison/per_view/side_edges.png": {
+  "bytes": 77080
+ },
+ "jay/comparison/per_view/side_overlay50.png": {
+  "bytes": 611915
+ },
+ "jay/comparison/per_view/side_side_by_side.png": {
+  "bytes": 1160282
+ },
+ "jay/comparison/per_view/side_silhouette.png": {
+  "bytes": 72826
+ },
+ "jay/comparison/per_view/threequarter_edges.png": {
+  "bytes": 96864
+ },
+ "jay/comparison/per_view/threequarter_overlay50.png": {
+  "bytes": 674309
+ },
+ "jay/comparison/per_view/threequarter_side_by_side.png": {
+  "bytes": 1267122
+ },
+ "jay/comparison/per_view/threequarter_silhouette.png": {
+  "bytes": 80880
+ },
+ "landmarks/extract_landmarks.py": {
+  "bytes": 46372
+ },
+ "landmarks/jay.json": {
+  "bytes": 65799
+ },
+ "landmarks/manual_annotations.json": {
+  "bytes": 49902
+ },
+ "landmarks/README.md": {
+  "bytes": 18804
+ },
+ "landmarks/sunghoon.json": {
+  "bytes": 66615
+ },
+ "landmarks/overlays/jay_back_annotated.png": {
+  "bytes": 1384294
+ },
+ "landmarks/overlays/jay_back_grid.png": {
+  "bytes": 766500
+ },
+ "landmarks/overlays/jay_front_annotated.png": {
+  "bytes": 1741857
+ },
+ "landmarks/overlays/jay_front_grid.png": {
+  "bytes": 893745
+ },
+ "landmarks/overlays/jay_side_annotated.png": {
+  "bytes": 1572946
+ },
+ "landmarks/overlays/jay_side_grid.png": {
+  "bytes": 816892
+ },
+ "landmarks/overlays/jay_threequarter_annotated.png": {
+  "bytes": 1788386
+ },
+ "landmarks/overlays/jay_threequarter_grid.png": {
+  "bytes": 861126
+ },
+ "landmarks/overlays/sunghoon_back_annotated.png": {
+  "bytes": 1608142
+ },
+ "landmarks/overlays/sunghoon_back_grid.png": {
+  "bytes": 842204
+ },
+ "landmarks/overlays/sunghoon_front_annotated.png": {
+  "bytes": 1733900
+ },
+ "landmarks/overlays/sunghoon_front_grid.png": {
+  "bytes": 880798
+ },
+ "landmarks/overlays/sunghoon_side_annotated.png": {
+  "bytes": 1585380
+ },
+ "landmarks/overlays/sunghoon_side_grid.png": {
+  "bytes": 778021
+ },
+ "landmarks/overlays/sunghoon_threequarter_annotated.png": {
+  "bytes": 1546615
+ },
+ "landmarks/overlays/sunghoon_threequarter_grid.png": {
+  "bytes": 758433
+ },
+ "reconstruction/facefit/jay/state_sculpt_base.blend": {
+  "bytes": 7050344
+ },
+ "reconstruction/facefit/sunghoon/state_sculpt_base.blend": {
+  "bytes": 7050585
+ },
+ "reconstruction/jay/build_jay_v5.py": {
+  "bytes": 15018
+ },
+ "reconstruction/jay/jay_hair.py": {
+  "bytes": 16847
+ },
+ "reconstruction/qa/compare.py": {
+  "bytes": 71977
+ },
+ "reconstruction/qa/qa_config.json": {
+  "bytes": 389
+ },
+ "reconstruction/qa/README.md": {
+  "bytes": 30060
+ },
+ "reconstruction/qa/render_views.py": {
+  "bytes": 37658
+ },
+ "reconstruction/qa/run_iteration.py": {
+  "bytes": 17571
+ },
+ "reconstruction/shared/head_common.py": {
+  "bytes": 25990
+ },
+ "reconstruction/shared/quick_render.py": {
+  "bytes": 3210
+ },
+ "reconstruction/shared/quick_studio.py": {
+  "bytes": 3380
+ },
+ "reconstruction/shared/run_facefit_v5.py": {
+  "bytes": 1844
+ },
+ "reconstruction/sunghoon/build_sunghoon_v5.py": {
+  "bytes": 23258
+ },
+ "reconstruction/sunghoon/sunghoon_hair.py": {
+  "bytes": 29910
+ },
+ "references/views/jay/ref_head_back.png": {
+  "bytes": 555401
+ },
+ "references/views/jay/ref_head_front.png": {
+  "bytes": 666237
+ },
+ "references/views/jay/ref_head_side.png": {
+  "bytes": 610502
+ },
+ "references/views/jay/ref_head_threequarter.png": {
+  "bytes": 680119
+ },
+ "references/views/sunghoon/ref_head_back.png": {
+  "bytes": 632498
+ },
+ "references/views/sunghoon/ref_head_front.png": {
+  "bytes": 658146
+ },
+ "references/views/sunghoon/ref_head_side.png": {
+  "bytes": 603551
+ },
+ "references/views/sunghoon/ref_head_threequarter.png": {
+  "bytes": 583837
+ },
+ "reports/DISCREPANCIES_JAY.md": {
+  "bytes": 6951
+ },
+ "reports/DISCREPANCIES_SUNGHOON.md": {
+  "bytes": 6528
+ },
+ "reports/FINAL_REPORT.md": {
+  "bytes": 16395
+ },
+ "reports/phase0_audit.json": {
+  "bytes": 190425
+ },
+ "reports/PHASE0_AUDIT.md": {
+  "bytes": 34056
+ },
+ "reports/SOURCE_INTEGRITY.md": {
+  "bytes": 12719
+ },
+ "reports/SUNGHOON_WORKER_NOTES.md": {
+  "bytes": 10208
+ },
+ "reports/_env_blender.json": {
+  "bytes": 9490
+ },
+ "reports/_env_venv.json": {
+  "bytes": 1700
+ },
+ "source/jay/build_jay_v5.py": {
+  "bytes": 15018
+ },
+ "source/jay/jay_hair.py": {
+  "bytes": 16847
+ },
+ "source/qa/compare.py": {
+  "bytes": 71977
+ },
+ "source/qa/qa_config.json": {
+  "bytes": 389
+ },
+ "source/qa/README.md": {
+  "bytes": 30060
+ },
+ "source/qa/render_views.py": {
+  "bytes": 37658
+ },
+ "source/qa/run_iteration.py": {
+  "bytes": 17571
+ },
+ "source/shared/head_common.py": {
+  "bytes": 25990
+ },
+ "source/shared/quick_render.py": {
+  "bytes": 3210
+ },
+ "source/shared/quick_studio.py": {
+  "bytes": 3380
+ },
+ "source/shared/run_facefit_v5.py": {
+  "bytes": 1844
+ },
+ "source/sunghoon/build_sunghoon_v5.py": {
+  "bytes": 23258
+ },
+ "source/sunghoon/sunghoon_hair.py": {
+  "bytes": 29910
+ },
+ "sunghoon/sunghoon_head_v5.blend": {
+  "bytes": 1342538
+ },
+ "sunghoon/beauty/sunghoon_back_beauty.png": {
+  "bytes": 957507
+ },
+ "sunghoon/beauty/sunghoon_front_beauty.png": {
+  "bytes": 978112
+ },
+ "sunghoon/beauty/sunghoon_side_beauty.png": {
+  "bytes": 987250
+ },
+ "sunghoon/beauty/sunghoon_threequarter_beauty.png": {
+  "bytes": 987045
+ },
+ "sunghoon/clay/sunghoon_back_clay.png": {
+  "bytes": 713123
+ },
+ "sunghoon/clay/sunghoon_front_clay.png": {
+  "bytes": 691866
+ },
+ "sunghoon/clay/sunghoon_side_clay.png": {
+  "bytes": 697735
+ },
+ "sunghoon/clay/sunghoon_threequarter_clay.png": {
+  "bytes": 702519
+ },
+ "sunghoon/clay/qa_renders/render_meta.json": {
+  "bytes": 11081
+ },
+ "sunghoon/clay/qa_renders/sunghoon_back_clay.png": {
+  "bytes": 713123
+ },
+ "sunghoon/clay/qa_renders/sunghoon_front_clay.png": {
+  "bytes": 691866
+ },
+ "sunghoon/clay/qa_renders/sunghoon_side_clay.png": {
+  "bytes": 697735
+ },
+ "sunghoon/clay/qa_renders/sunghoon_threequarter_clay.png": {
+  "bytes": 702519
+ },
+ "sunghoon/comparison/qa_contact_sheet.png": {
+  "bytes": 2672556
+ },
+ "sunghoon/comparison/qa_metrics.json": {
+  "bytes": 25815
+ },
+ "sunghoon/comparison/sunghoon_beauty_4view.png": {
+  "bytes": 1793145
+ },
+ "sunghoon/comparison/sunghoon_clay_4view.png": {
+  "bytes": 1690037
+ },
+ "sunghoon/comparison/per_view/back_edges.png": {
+  "bytes": 103969
+ },
+ "sunghoon/comparison/per_view/back_overlay50.png": {
+  "bytes": 600731
+ },
+ "sunghoon/comparison/per_view/back_side_by_side.png": {
+  "bytes": 1128813
+ },
+ "sunghoon/comparison/per_view/back_silhouette.png": {
+  "bytes": 71418
+ },
+ "sunghoon/comparison/per_view/front_edges.png": {
+  "bytes": 83599
+ },
+ "sunghoon/comparison/per_view/front_landmarks.png": {
+  "bytes": 472370
+ },
+ "sunghoon/comparison/per_view/front_overlay50.png": {
+  "bytes": 553513
+ },
+ "sunghoon/comparison/per_view/front_side_by_side.png": {
+  "bytes": 1055803
+ },
+ "sunghoon/comparison/per_view/front_silhouette.png": {
+  "bytes": 69213
+ },
+ "sunghoon/comparison/per_view/side_edges.png": {
+  "bytes": 88320
+ },
+ "sunghoon/comparison/per_view/side_overlay50.png": {
+  "bytes": 616242
+ },
+ "sunghoon/comparison/per_view/side_side_by_side.png": {
+  "bytes": 1146537
+ },
+ "sunghoon/comparison/per_view/side_silhouette.png": {
+  "bytes": 77157
+ },
+ "sunghoon/comparison/per_view/threequarter_edges.png": {
+  "bytes": 86974
+ },
+ "sunghoon/comparison/per_view/threequarter_overlay50.png": {
+  "bytes": 592937
+ },
+ "sunghoon/comparison/per_view/threequarter_side_by_side.png": {
+  "bytes": 1124333
+ },
+ "sunghoon/comparison/per_view/threequarter_silhouette.png": {
+  "bytes": 70027
+ },
+ "tools/facefit-mpfb/data/mp_to_mpfb.json": {
+  "bytes": 2635
+ },
+ "tools/facefit-mpfb/testdata/face_landmarker.task": {
+  "bytes": 3758596
+ }
+}

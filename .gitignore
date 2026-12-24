@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.blend1
+*.tmp
+Thumbs.db
+.DS_Store
+reconstruction/qa/runs/

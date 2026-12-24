@@ -1,0 +1,2471 @@
+{
+ "schema_version": "1.0",
+ "characters": {
+  "jay": {
+   "front": {
+    "manual": {
+     "skull_top": [
+      399,
+      68
+     ],
+     "skull_top_est": [
+      397,
+      98
+     ],
+     "skull_left": [
+      115,
+      340
+     ],
+     "skull_left_est": [
+      172,
+      380
+     ],
+     "skull_right": [
+      668,
+      282
+     ],
+     "skull_right_est": [
+      618,
+      378
+     ],
+     "hairline_center": [
+      400,
+      240
+     ],
+     "hairline_R": [
+      330,
+      266
+     ],
+     "hairline_L": [
+      471,
+      264
+     ],
+     "hairline_temple_R": [
+      306,
+      318
+     ],
+     "hairline_temple_L": [
+      480,
+      318
+     ],
+     "brow_inner_upper_R": [
+      360,
+      381
+     ],
+     "brow_inner_lower_R": [
+      363,
+      393
+     ],
+     "brow_peak_upper_R": [
+      298,
+      358
+     ],
+     "brow_peak_lower_R": [
+      300,
+      380
+     ],
+     "brow_outer_upper_R": [
+      272,
+      364
+     ],
+     "brow_outer_lower_R": [
+      272,
+      377
+     ],
+     "brow_tail_R": [
+      252,
+      384
+     ],
+     "brow_inner_upper_L": [
+      431,
+      377
+     ],
+     "brow_inner_lower_L": [
+      427,
+      392
+     ],
+     "brow_peak_upper_L": [
+      485,
+      356
+     ],
+     "brow_peak_lower_L": [
+      487,
+      381
+     ],
+     "brow_outer_upper_L": [
+      500,
+      360
+     ],
+     "brow_outer_lower_L": [
+      499,
+      384
+     ],
+     "brow_tail_L": [
+      507,
+      372
+     ],
+     "chin_pogonion": [
+      394,
+      681
+     ],
+     "jaw_gonion_R": [
+      268,
+      634
+     ],
+     "jaw_gonion_L": [
+      523,
+      635
+     ],
+     "ear_top_R": [
+      186,
+      421
+     ],
+     "ear_outer_R": [
+      163,
+      438
+     ],
+     "ear_tragus_R": [
+      214,
+      487
+     ],
+     "ear_lobe_R": [
+      212,
+      541
+     ],
+     "ear_top_L": [
+      612,
+      417
+     ],
+     "ear_outer_L": [
+      622,
+      442
+     ],
+     "ear_tragus_L": [
+      597,
+      474
+     ],
+     "ear_lobe_L": [
+      592,
+      552
+     ]
+    },
+    "overrides": {
+     "nose_tip": {
+      "xy": [
+       393.4,
+       523
+      ],
+      "note": "MP #4 (393.2,516.9) sits on upper tip and MP #1 (393.5,533.1) on columella; moved to centre of nose-tip ball (verified on 4x nose crop)."
+     }
+    },
+    "meta": {
+     "skull_top": [
+      "high",
+      "observed-hair",
+      "Top of hair silhouette at crown; hair, not bone."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony vertex beneath ~30 px hair; not visible."
+     ],
+     "skull_left": [
+      "high",
+      "observed-hair",
+      "Leftmost hair tip of silhouette (flyaway wisp); hair, not bone."
+     ],
+     "skull_right": [
+      "high",
+      "observed-hair",
+      "Rightmost hair tip of silhouette; hair, not bone."
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      "Estimated lateral bony skull at temporal/parietal level beneath hair."
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      "Estimated lateral bony skull at temporal/parietal level beneath hair."
+     ],
+     "hairline_center": [
+      "medium",
+      "visible",
+      "Visible forehead-skin apex at midline; a fine strand crosses at x 395-425 so true trichion may be ~2-3 px higher."
+     ],
+     "hairline_R": [
+      "medium",
+      "visible",
+      "Where forehead skin dome turns into the left hair curtain."
+     ],
+     "hairline_L": [
+      "medium",
+      "visible",
+      "Where forehead skin dome turns into the right hair curtain."
+     ],
+     "hairline_temple_R": [
+      "low",
+      "occluded-approx",
+      "Temporal hairline hidden by hair curtain; lower end of visible skin only."
+     ],
+     "hairline_temple_L": [
+      "low",
+      "occluded-approx",
+      "Temporal hairline hidden by hair curtain; lower end of visible skin only."
+     ],
+     "brow_outer_upper_R": [
+      "low",
+      "occluded-approx",
+      "Merges with hair lock; brow upper edge not separable from hair here."
+     ],
+     "brow_tail_R": [
+      "low",
+      "occluded-approx",
+      "Tail merges with hair lock."
+     ],
+     "brow_outer_upper_L": [
+      "medium",
+      "visible",
+      "Near hair lock at x~505; edge approx."
+     ],
+     "brow_tail_L": [
+      "low",
+      "occluded-approx",
+      "Tail runs under hair lock."
+     ],
+     "chin_pogonion": [
+      "medium",
+      "projected-approx",
+      "Midline chin prominence level (front projection of pogonion); exact AP position only in side view."
+     ],
+     "jaw_gonion_R": [
+      "medium",
+      "visible",
+      "Soft-tissue jawline corner at cheek/neck silhouette turn; bony gonion approximate."
+     ],
+     "jaw_gonion_L": [
+      "medium",
+      "visible",
+      "Soft-tissue jawline corner at cheek/neck silhouette turn; bony gonion approximate."
+     ],
+     "ear_top_R": [
+      "low",
+      "occluded-approx",
+      "Upper attachment under hair lock."
+     ],
+     "ear_outer_R": [
+      "medium",
+      "visible",
+      "Outer helix rim on skin/background edge."
+     ],
+     "ear_tragus_R": [
+      "low",
+      "occluded-approx",
+      "Tragus/front attachment hidden under hair lock."
+     ],
+     "ear_lobe_R": [
+      "medium",
+      "visible",
+      "Lowest visible point of earlobe."
+     ],
+     "ear_top_L": [
+      "low",
+      "occluded-approx",
+      "Upper attachment under hair."
+     ],
+     "ear_outer_L": [
+      "medium",
+      "visible",
+      "Outer helix rim."
+     ],
+     "ear_tragus_L": [
+      "low",
+      "occluded-approx",
+      "Front attachment behind earlobe stud/hoop."
+     ],
+     "ear_lobe_L": [
+      "low",
+      "occluded-approx",
+      "Lobe obscured by hoop earring; estimated lobe bottom."
+     ]
+    },
+    "consistency_notes": [
+     "Eyes, brows(no), nose, lips, menton and glabella: MediaPipe Face Landmarker on the 3x crop; verified on 4x zoom overlays.",
+     "Front view shows subject's RIGHT side on viewer's LEFT (R = viewer-left).",
+     "Face is very slightly asymmetric: eye R centre y=420.2, eye L y=420.0; mouth corners y 584.5 vs 583.5."
+    ]
+   },
+   "side": {
+    "manual": {
+     "skull_top": [
+      342,
+      60
+     ],
+     "skull_top_est": [
+      335,
+      92
+     ],
+     "skull_front": [
+      580,
+      332
+     ],
+     "skull_back": [
+      68,
+      352
+     ],
+     "skull_back_est": [
+      96,
+      362
+     ],
+     "hairline_center_est": [
+      574,
+      310
+     ],
+     "hairline_temple": [
+      548,
+      325
+     ],
+     "glabella": [
+      578,
+      373
+     ],
+     "brow_inner_upper": [
+      570,
+      361
+     ],
+     "brow_inner_lower": [
+      568,
+      377
+     ],
+     "brow_peak_upper": [
+      556,
+      358
+     ],
+     "brow_peak_lower": [
+      558,
+      373
+     ],
+     "brow_outer_upper": [
+      525,
+      372
+     ],
+     "brow_outer_lower": [
+      524,
+      386
+     ],
+     "brow_tail": [
+      503,
+      384
+     ],
+     "eye_center": [
+      544,
+      402
+     ],
+     "eye_outer": [
+      517,
+      404
+     ],
+     "eye_inner": [
+      551,
+      412
+     ],
+     "eye_upper_lid": [
+      540,
+      389
+     ],
+     "eye_lower_lid": [
+      542,
+      414
+     ],
+     "nose_nasion": [
+      573,
+      400
+     ],
+     "nose_bridge_mid": [
+      598,
+      448
+     ],
+     "nose_tip": [
+      616,
+      501
+     ],
+     "nostril_anterior": [
+      601,
+      518
+     ],
+     "nostril_posterior": [
+      571,
+      518
+     ],
+     "nostril_top": [
+      586,
+      508
+     ],
+     "nostril_bottom": [
+      585,
+      520
+     ],
+     "nose_alar_base": [
+      565,
+      526
+     ],
+     "nose_subnasale": [
+      583,
+      525
+     ],
+     "mouth_corner": [
+      528,
+      568
+     ],
+     "lip_upper_top_center": [
+      581,
+      557
+     ],
+     "cupid_bow_center": [
+      581,
+      562
+     ],
+     "lip_seam_center": [
+      571,
+      574
+     ],
+     "lip_lower_bottom_center": [
+      557,
+      592
+     ],
+     "chin_pogonion": [
+      555,
+      622
+     ],
+     "chin_menton": [
+      516,
+      671
+     ],
+     "jaw_gonion": [
+      352,
+      590
+     ],
+     "ear_top": [
+      297,
+      371
+     ],
+     "ear_outer": [
+      247,
+      405
+     ],
+     "ear_tragus": [
+      318,
+      436
+     ],
+     "ear_lobe": [
+      311,
+      506
+     ],
+     "nape_hairline": [
+      152,
+      642
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "high",
+      "observed-hair",
+      "Top of solid hair mass; faint flyaway wisps reach y~52."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony vertex beneath hair."
+     ],
+     "skull_front": [
+      "medium",
+      "visible",
+      "Most anterior forehead skin contour; strip of forehead between fringe strands (x~573-580, y 315-350)."
+     ],
+     "skull_back": [
+      "high",
+      "observed-hair",
+      "Posterior extreme of hair silhouette at occiput level (thin spikes reach x~49 at y~290)."
+     ],
+     "skull_back_est": [
+      "low",
+      "projected-approx",
+      "Estimated occipital bone contour beneath hair."
+     ],
+     "hairline_center_est": [
+      "low",
+      "occluded-approx",
+      "Frontal hairline fully covered by fringe; estimated from visible skin top."
+     ],
+     "hairline_temple": [
+      "low",
+      "occluded-approx",
+      "Temple hairline under fringe; approximate."
+     ],
+     "glabella": [
+      "medium",
+      "visible",
+      "Most prominent point of brow ridge on skin contour."
+     ],
+     "brow_inner_upper": [
+      "low",
+      "occluded-approx",
+      "Side-view brow is partly covered by fringe and soft-edged."
+     ],
+     "brow_inner_lower": [
+      "low",
+      "occluded-approx",
+      "Soft-edged."
+     ],
+     "brow_peak_upper": [
+      "low",
+      "visible",
+      "Peak of brow arch (dark mass x 550-573, y 356-380)."
+     ],
+     "brow_peak_lower": [
+      "low",
+      "visible",
+      "Soft-edged."
+     ],
+     "brow_outer_upper": [
+      "low",
+      "occluded-approx",
+      "Hair fringe overlaps."
+     ],
+     "brow_outer_lower": [
+      "low",
+      "visible",
+      "Soft lower edge."
+     ],
+     "brow_tail": [
+      "low",
+      "occluded-approx",
+      "Tail fades into hair fringe."
+     ],
+     "eye_center": [
+      "medium",
+      "visible",
+      "Iris/pupil blob centre in profile."
+     ],
+     "eye_outer": [
+      "medium",
+      "visible",
+      "Canthus toward ear."
+     ],
+     "eye_inner": [
+      "medium",
+      "visible",
+      "Canthus toward nose."
+     ],
+     "eye_upper_lid": [
+      "medium",
+      "visible",
+      "Upper lash line above iris."
+     ],
+     "eye_lower_lid": [
+      "medium",
+      "visible",
+      "Lower lid margin below iris."
+     ],
+     "nose_nasion": [
+      "medium",
+      "visible",
+      "Deepest point of nasal root on skin contour."
+     ],
+     "nose_bridge_mid": [
+      "medium",
+      "visible",
+      "Skin contour midway nasion to tip."
+     ],
+     "nose_tip": [
+      "high",
+      "visible",
+      "Most anterior point of nose on skin contour."
+     ],
+     "nostril_anterior": [
+      "medium",
+      "visible",
+      "Anterior end of nostril opening (toward tip)."
+     ],
+     "nostril_posterior": [
+      "medium",
+      "visible",
+      "Posterior end of nostril opening (toward cheek)."
+     ],
+     "nostril_top": [
+      "medium",
+      "visible",
+      "Upper margin of nostril opening."
+     ],
+     "nostril_bottom": [
+      "medium",
+      "visible",
+      "Lower margin of nostril opening."
+     ],
+     "nose_alar_base": [
+      "low",
+      "visible",
+      "Alar crease at cheek junction; soft edge."
+     ],
+     "nose_subnasale": [
+      "medium",
+      "visible",
+      "Columella base at philtrum junction on profile contour (apex of nasolabial angle); philtrum surface descends almost vertically at x~582-583 to the upper lip."
+     ],
+     "mouth_corner": [
+      "medium",
+      "visible",
+      "Near-side mouth corner; far corner occluded."
+     ],
+     "lip_upper_top_center": [
+      "medium",
+      "visible",
+      "Upper vermilion border at the profile edge (colour change skin->vermilion at x~581, y~557)."
+     ],
+     "cupid_bow_center": [
+      "low",
+      "projected-approx",
+      "Cupid's bow peak projected onto profile edge."
+     ],
+     "lip_seam_center": [
+      "medium",
+      "visible",
+      "Lip seam at profile edge (fang overlays lower lip near x 548-552)."
+     ],
+     "lip_lower_bottom_center": [
+      "medium",
+      "visible",
+      "Lower vermilion border on profile edge."
+     ],
+     "chin_pogonion": [
+      "medium",
+      "visible",
+      "Most anterior chin contour."
+     ],
+     "chin_menton": [
+      "medium",
+      "visible",
+      "Lowest point of chin contour; submental shadow soft."
+     ],
+     "jaw_gonion": [
+      "low",
+      "projected-approx",
+      "Soft shadow edge of jaw/neck; bony angle approximate."
+     ],
+     "ear_top": [
+      "high",
+      "visible",
+      "Helix apex."
+     ],
+     "ear_outer": [
+      "high",
+      "visible",
+      "Posterior helix rim extreme."
+     ],
+     "ear_tragus": [
+      "medium",
+      "visible",
+      "Tragus/front attachment near ear canal."
+     ],
+     "ear_lobe": [
+      "high",
+      "visible",
+      "Lowest point of earlobe."
+     ],
+     "nape_hairline": [
+      "medium",
+      "visible",
+      "Lowest hair tips at back of neck on visible side."
+     ]
+    },
+    "consistency_notes": [
+     "Profile faces RIGHT (+x is anterior); visible side is the subject's RIGHT side.",
+     "Same 3x scale as other views: hair-top to menton = 610 px vs 630 px in front view (front hair fluff / softer side-menton).",
+     "Dangling fringe strand crosses profile edge at x~584-604, y~340-390, partly covering forehead contour; skin edge values read through the gap at y 366-420."
+    ]
+   },
+   "threequarter": {
+    "manual": {
+     "skull_top": [
+      350,
+      46
+     ],
+     "skull_top_est": [
+      365,
+      78
+     ],
+     "skull_left": [
+      95,
+      288
+     ],
+     "skull_left_est": [
+      150,
+      335
+     ],
+     "skull_right": [
+      643,
+      248
+     ],
+     "skull_right_est": [
+      600,
+      300
+     ],
+     "hairline_center": [
+      468,
+      198
+     ],
+     "hairline_R": [
+      374,
+      234
+     ],
+     "hairline_L": [
+      561,
+      221
+     ],
+     "hairline_temple_R": [
+      360,
+      300
+     ],
+     "hairline_temple_L": [
+      571,
+      285
+     ],
+     "glabella": [
+      476,
+      356
+     ],
+     "brow_inner_upper_R": [
+      468,
+      351
+     ],
+     "brow_inner_lower_R": [
+      465,
+      364
+     ],
+     "brow_peak_upper_R": [
+      383,
+      320
+     ],
+     "brow_peak_lower_R": [
+      384,
+      336
+     ],
+     "brow_outer_upper_R": [
+      342,
+      325
+     ],
+     "brow_outer_lower_R": [
+      344,
+      347
+     ],
+     "brow_tail_R": [
+      322,
+      343
+     ],
+     "brow_inner_upper_L": [
+      512,
+      347
+     ],
+     "brow_inner_lower_L": [
+      507,
+      358
+     ],
+     "brow_peak_upper_L": [
+      560,
+      333
+     ],
+     "brow_peak_lower_L": [
+      560,
+      345
+     ],
+     "brow_outer_upper_L": [
+      578,
+      335
+     ],
+     "brow_outer_lower_L": [
+      575,
+      346
+     ],
+     "brow_tail_L": [
+      585,
+      340
+     ],
+     "eye_center_R": [
+      403,
+      386
+     ],
+     "eye_inner_R": [
+      428,
+      394
+     ],
+     "eye_outer_R": [
+      345,
+      379
+     ],
+     "eye_upper_lid_R": [
+      398,
+      371
+     ],
+     "eye_lower_lid_R": [
+      404,
+      400
+     ],
+     "eye_center_L": [
+      550,
+      391
+     ],
+     "eye_inner_L": [
+      516,
+      400
+     ],
+     "eye_outer_L": [
+      577,
+      386
+     ],
+     "eye_upper_lid_L": [
+      549,
+      380
+     ],
+     "eye_lower_lid_L": [
+      549,
+      403
+     ],
+     "nose_nasion": [
+      469,
+      402
+     ],
+     "nose_bridge_mid": [
+      475,
+      446
+     ],
+     "nose_tip": [
+      486,
+      492
+     ],
+     "nose_alar_R": [
+      451,
+      499
+     ],
+     "nose_alar_L": [
+      521,
+      501
+     ],
+     "nostril_bottom_R": [
+      473,
+      504
+     ],
+     "nostril_bottom_L": [
+      511,
+      506
+     ],
+     "nose_subnasale": [
+      492,
+      511
+     ],
+     "mouth_corner_R": [
+      412,
+      553
+     ],
+     "cupid_bow_R": [
+      468,
+      544
+     ],
+     "lip_upper_top_center": [
+      490,
+      540
+     ],
+     "cupid_bow_L": [
+      510,
+      544
+     ],
+     "mouth_corner_L": [
+      523,
+      553
+     ],
+     "lip_seam_center": [
+      490,
+      557
+     ],
+     "lip_lower_bottom_center": [
+      492,
+      575
+     ],
+     "chin_pogonion": [
+      479,
+      640
+     ],
+     "chin_menton": [
+      460,
+      662
+     ],
+     "jaw_gonion_R": [
+      242,
+      640
+     ],
+     "jaw_gonion_L": [
+      531,
+      601
+     ],
+     "ear_top_R": [
+      166,
+      370
+     ],
+     "ear_outer_R": [
+      146,
+      388
+     ],
+     "ear_tragus_R": [
+      213,
+      432
+     ],
+     "ear_lobe_R": [
+      211,
+      506
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "high",
+      "observed-hair",
+      "Top of hair silhouette; hair, not bone."
+     ],
+     "skull_left": [
+      "medium",
+      "observed-hair",
+      "Leftmost hair spike (x~95 at y~288); solid mass edge x~106-108."
+     ],
+     "skull_right": [
+      "medium",
+      "observed-hair",
+      "Rightmost hair bulge at temple/back (hair)."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "hairline_R": [
+      "medium",
+      "visible",
+      "Forehead-skin dome into left hair curtain."
+     ],
+     "hairline_L": [
+      "medium",
+      "visible",
+      "Forehead-skin dome into right hair curtain."
+     ],
+     "hairline_temple_R": [
+      "low",
+      "occluded-approx",
+      "Lower visible skin edge; hair curtain overlaps."
+     ],
+     "hairline_temple_L": [
+      "medium",
+      "visible",
+      "Lower visible skin edge at right temple."
+     ],
+     "glabella": [
+      "low",
+      "projected-approx",
+      "Midline between brows estimated at brow level."
+     ],
+     "brow_tail_R": [
+      "low",
+      "occluded-approx",
+      "Merges with hair lock."
+     ],
+     "brow_outer_upper_R": [
+      "low",
+      "visible",
+      "Hair lock overlaps outer brow."
+     ],
+     "brow_outer_lower_R": [
+      "low",
+      "visible",
+      "Hair lock overlaps outer brow."
+     ],
+     "eye_center_L": [
+      "medium",
+      "visible",
+      "Foreshortened far eye."
+     ],
+     "eye_inner_L": [
+      "medium",
+      "visible",
+      "Foreshortened far eye."
+     ],
+     "eye_outer_L": [
+      "medium",
+      "visible",
+      "Foreshortened far eye near face contour."
+     ],
+     "nose_alar_L": [
+      "medium",
+      "visible",
+      "Far ala, partly foreshortened."
+     ],
+     "jaw_gonion_R": [
+      "low",
+      "visible",
+      "Soft jaw corner where cheek edge turns into jawline."
+     ],
+     "jaw_gonion_L": [
+      "low",
+      "occluded-approx",
+      "Far-side jaw corner on silhouette, foreshortened."
+     ],
+     "chin_pogonion": [
+      "low",
+      "projected-approx",
+      "Chin prominence in 3/4; foreshortened."
+     ],
+     "chin_menton": [
+      "medium",
+      "visible",
+      "Lowest chin contour before submental shadow."
+     ],
+     "ear_top_R": [
+      "high",
+      "visible",
+      "Helix apex."
+     ],
+     "ear_outer_R": [
+      "high",
+      "visible",
+      "Posterior helix rim."
+     ],
+     "ear_tragus_R": [
+      "medium",
+      "visible",
+      "Front attachment / tragus."
+     ],
+     "ear_lobe_R": [
+      "high",
+      "visible",
+      "Lobule bottom."
+     ]
+    },
+    "consistency_notes": [
+     "3/4 view: subject turned toward viewer's right (yaw approx +25-30 deg); subject's left ear hidden behind head.",
+     "Distances along x are foreshortened by cos(yaw); use front/side views for metric ratios.",
+     "Scale check: hair-top to menton = 616 px, consistent with front 630 px."
+    ]
+   },
+   "back": {
+    "manual": {
+     "skull_top": [
+      390,
+      84
+     ],
+     "skull_top_est": [
+      390,
+      112
+     ],
+     "skull_left": [
+      100,
+      300
+     ],
+     "skull_left_est": [
+      150,
+      340
+     ],
+     "skull_right": [
+      647,
+      360
+     ],
+     "skull_right_est": [
+      600,
+      350
+     ],
+     "crown_center": [
+      386,
+      112
+     ],
+     "occiput_center": [
+      390,
+      360
+     ],
+     "nape_hairline_center": [
+      388,
+      688
+     ],
+     "nape_hairline_left": [
+      205,
+      657
+     ],
+     "nape_hairline_right": [
+      508,
+      660
+     ],
+     "ear_top_L": [
+      152,
+      429
+     ],
+     "ear_outer_L": [
+      146,
+      460
+     ],
+     "ear_lobe_L": [
+      176,
+      566
+     ],
+     "ear_top_R": [
+      590,
+      431
+     ],
+     "ear_outer_R": [
+      600,
+      455
+     ],
+     "ear_lobe_R": [
+      579,
+      563
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "high",
+      "observed-hair",
+      "Top of hair at centre part; flyaway wisps to y~78."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "skull_left": [
+      "medium",
+      "observed-hair",
+      "Leftmost hair tip spike (subject's left side)."
+     ],
+     "skull_right": [
+      "medium",
+      "observed-hair",
+      "Rightmost hair tip spike (subject's right side)."
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "crown_center": [
+      "low",
+      "projected-approx",
+      "Hair part/whorl region at crown (hair surface)."
+     ],
+     "occiput_center": [
+      "medium",
+      "observed-hair",
+      "Centre of back of head on hair surface."
+     ],
+     "nape_hairline_center": [
+      "medium",
+      "visible",
+      "Lowest central hair tip at nape."
+     ],
+     "nape_hairline_left": [
+      "medium",
+      "visible",
+      "Lateral end of visible nape hairline (subject's left, viewer-left)."
+     ],
+     "nape_hairline_right": [
+      "medium",
+      "visible",
+      "Lateral end of visible nape hairline (subject's right, viewer-right)."
+     ],
+     "ear_top_L": [
+      "low",
+      "occluded-approx",
+      "Subject's LEFT ear viewed from behind; top under hair."
+     ],
+     "ear_outer_L": [
+      "medium",
+      "visible",
+      "Outer rim of left ear (earrings below)."
+     ],
+     "ear_lobe_L": [
+      "low",
+      "occluded-approx",
+      "Lobe hidden by hoops/studs."
+     ],
+     "ear_top_R": [
+      "low",
+      "occluded-approx",
+      "Subject's RIGHT ear viewed from behind; top under hair."
+     ],
+     "ear_outer_R": [
+      "medium",
+      "visible",
+      "Outer rim of right ear."
+     ],
+     "ear_lobe_R": [
+      "medium",
+      "visible",
+      "Lobe bottom."
+     ]
+    },
+    "consistency_notes": [
+     "Back view: viewer's LEFT = subject's LEFT (mirror of front view).",
+     "Head rotated 180 deg from front; hair silhouette asymmetric (left extreme x=100, right x=647)."
+    ]
+   }
+  },
+  "sunghoon": {
+   "front": {
+    "manual": {
+     "skull_top": [
+      478,
+      205
+     ],
+     "skull_top_est": [
+      495,
+      178
+     ],
+     "skull_left": [
+      266,
+      400
+     ],
+     "skull_left_est": [
+      305,
+      390
+     ],
+     "skull_right": [
+      736,
+      358
+     ],
+     "skull_right_est": [
+      700,
+      385
+     ],
+     "hairline_center": [
+      498,
+      315
+     ],
+     "hairline_R": [
+      424,
+      333
+     ],
+     "hairline_L": [
+      580,
+      342
+     ],
+     "hairline_temple_R": [
+      418,
+      392
+     ],
+     "hairline_temple_L": [
+      609,
+      392
+     ],
+     "brow_inner_upper_R": [
+      480,
+      446
+     ],
+     "brow_inner_lower_R": [
+      478,
+      453
+     ],
+     "brow_peak_upper_R": [
+      432,
+      432
+     ],
+     "brow_peak_lower_R": [
+      434,
+      450
+     ],
+     "brow_outer_upper_R": [
+      402,
+      437
+     ],
+     "brow_outer_lower_R": [
+      400,
+      448
+     ],
+     "brow_tail_R": [
+      376,
+      453
+     ],
+     "brow_inner_upper_L": [
+      518,
+      446
+     ],
+     "brow_inner_lower_L": [
+      517,
+      452
+     ],
+     "brow_peak_upper_L": [
+      588,
+      428
+     ],
+     "brow_peak_lower_L": [
+      588,
+      443
+     ],
+     "brow_outer_upper_L": [
+      622,
+      436
+     ],
+     "brow_outer_lower_L": [
+      622,
+      449
+     ],
+     "brow_tail_L": [
+      643,
+      451
+     ],
+     "chin_pogonion": [
+      497,
+      720
+     ],
+     "jaw_gonion_R": [
+      383,
+      662
+     ],
+     "jaw_gonion_L": [
+      625,
+      659
+     ],
+     "ear_top_R": [
+      286,
+      456
+     ],
+     "ear_outer_R": [
+      285,
+      480
+     ],
+     "ear_tragus_R": [
+      310,
+      515
+     ],
+     "ear_lobe_R": [
+      326,
+      586
+     ],
+     "ear_top_L": [
+      707,
+      451
+     ],
+     "ear_outer_L": [
+      718,
+      475
+     ],
+     "ear_tragus_L": [
+      692,
+      505
+     ],
+     "ear_lobe_L": [
+      678,
+      585
+     ]
+    },
+    "overrides": {
+     "nose_tip": {
+      "xy": [
+       498.0,
+       587.0
+      ],
+      "note": "MP #4 (497.8,573.6) sits on supratip above the tip ball and MP #1 (498.1,588.6) on the lower tip/columella junction; centre of tip ball set at (498.0,587.0) (verified on 4x nose crop)."
+     }
+    },
+    "meta": {
+     "skull_top": [
+      "medium",
+      "observed-hair",
+      "Topmost visible hair at the crown front rim (hair emerges below the crown band at x~430-520, y~205-225); the crown hides the vertex."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony vertex under the crown; not visible."
+     ],
+     "skull_left": [
+      "medium",
+      "observed-hair",
+      "Leftmost hair silhouette (hair bulge beside left temple, x=266 at y=400); hair, not bone."
+     ],
+     "skull_right": [
+      "medium",
+      "observed-hair",
+      "Rightmost hair silhouette (hair tuft at right temple, x=736 at y~358); hair, not bone."
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      "Estimated lateral bony skull beneath hair."
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      "Estimated lateral bony skull beneath hair."
+     ],
+     "hairline_center": [
+      "high",
+      "visible",
+      "Apex of forehead skin dome at midline."
+     ],
+     "hairline_R": [
+      "medium",
+      "visible",
+      "Subject's right (viewer-left) corner where forehead dome turns down into hair."
+     ],
+     "hairline_L": [
+      "medium",
+      "visible",
+      "Subject's left (viewer-right) corner where forehead dome turns down into hair."
+     ],
+     "hairline_temple_R": [
+      "medium",
+      "visible",
+      "Lower visible forehead-skin edge at right temple (hair curtain edge)."
+     ],
+     "hairline_temple_L": [
+      "medium",
+      "visible",
+      "Lower visible forehead-skin edge at left temple."
+     ],
+     "brow_inner_upper_R": [
+      "medium",
+      "visible",
+      "Inner end top edge of right brow."
+     ],
+     "brow_inner_lower_R": [
+      "medium",
+      "visible",
+      "Inner end bottom edge of right brow."
+     ],
+     "brow_peak_upper_R": [
+      "medium",
+      "visible",
+      "Top edge at brow arch peak."
+     ],
+     "brow_peak_lower_R": [
+      "medium",
+      "visible",
+      "Bottom edge at brow arch peak."
+     ],
+     "brow_outer_upper_R": [
+      "low",
+      "occluded-approx",
+      "Upper edge overlaps dark hair fringe; approximate."
+     ],
+     "brow_outer_lower_R": [
+      "medium",
+      "visible",
+      "Bottom edge of outer brow."
+     ],
+     "brow_tail_R": [
+      "low",
+      "occluded-approx",
+      "Tail merges into hair fringe."
+     ],
+     "chin_pogonion": [
+      "low",
+      "projected-approx",
+      "Chin pad prominence level (front projection of pogonion); exact AP position only in side view."
+     ],
+     "jaw_gonion_R": [
+      "medium",
+      "visible",
+      "Soft-tissue jaw corner where cheek edge turns vertical; bony gonion approximate."
+     ],
+     "jaw_gonion_L": [
+      "medium",
+      "visible",
+      "Soft-tissue jaw corner where cheek edge turns vertical; bony gonion approximate."
+     ],
+     "ear_top_R": [
+      "medium",
+      "visible",
+      "Visible helix top (upper attachment under hair)."
+     ],
+     "ear_outer_R": [
+      "medium",
+      "visible",
+      "Outer helix rim on skin/background edge."
+     ],
+     "ear_tragus_R": [
+      "low",
+      "occluded-approx",
+      "Front attachment hidden behind hair lock."
+     ],
+     "ear_lobe_R": [
+      "medium",
+      "visible",
+      "Lowest point of visible lobe."
+     ],
+     "ear_top_L": [
+      "medium",
+      "visible",
+      "Visible helix top."
+     ],
+     "ear_outer_L": [
+      "medium",
+      "visible",
+      "Outer helix rim extreme."
+     ],
+     "ear_tragus_L": [
+      "low",
+      "occluded-approx",
+      "Front attachment hidden behind dark hair lock."
+     ],
+     "ear_lobe_L": [
+      "medium",
+      "visible",
+      "Lowest point of visible lobe."
+     ]
+    },
+    "consistency_notes": [
+     "Eyes, nose, lips, menton, glabella: MediaPipe Face Landmarker on the 3x crop; verified on 4x zoom overlays (nose tip overridden).",
+     "Front view shows subject's RIGHT side on viewer's LEFT (R = viewer-left).",
+     "Crown occludes the vertex and upper forehead hair; skull_top is the topmost visible hair under the crown rim, so head_height_px is a lower bound for the true crown-to-chin height."
+    ]
+   },
+   "side": {
+    "manual": {
+     "skull_top": [
+      250,
+      186
+     ],
+     "skull_top_est": [
+      300,
+      150
+     ],
+     "skull_front": [
+      206,
+      398
+     ],
+     "skull_back": [
+      680,
+      418
+     ],
+     "skull_back_est": [
+      652,
+      420
+     ],
+     "hairline_center_est": [
+      247,
+      310
+     ],
+     "hairline_temple": [
+      262,
+      322
+     ],
+     "glabella": [
+      209,
+      421
+     ],
+     "brow_inner_upper": [
+      303,
+      424
+     ],
+     "brow_inner_lower": [
+      300,
+      432
+     ],
+     "brow_peak_upper": [
+      258,
+      404
+     ],
+     "brow_peak_lower": [
+      258,
+      423
+     ],
+     "brow_outer_upper": [
+      226,
+      418
+     ],
+     "brow_outer_lower": [
+      224,
+      437
+     ],
+     "brow_tail": [
+      212,
+      434
+     ],
+     "eye_center": [
+      262,
+      468
+     ],
+     "eye_outer": [
+      247,
+      460
+     ],
+     "eye_inner": [
+      298,
+      463
+     ],
+     "eye_upper_lid": [
+      261,
+      456
+     ],
+     "eye_lower_lid": [
+      261,
+      475
+     ],
+     "nose_nasion": [
+      216,
+      460
+     ],
+     "nose_bridge_mid": [
+      202,
+      505
+     ],
+     "nose_tip": [
+      177,
+      554
+     ],
+     "nostril_anterior": [
+      200,
+      564
+     ],
+     "nostril_posterior": [
+      222,
+      566
+     ],
+     "nostril_top": [
+      213,
+      558
+     ],
+     "nostril_bottom": [
+      214,
+      570
+     ],
+     "nose_alar_base": [
+      238,
+      575
+     ],
+     "nose_subnasale": [
+      218,
+      578
+     ],
+     "mouth_corner": [
+      264,
+      625
+     ],
+     "lip_upper_top_center": [
+      214,
+      607
+     ],
+     "cupid_bow_center": [
+      212,
+      611
+     ],
+     "lip_seam_center": [
+      215,
+      620
+     ],
+     "lip_lower_bottom_center": [
+      230,
+      650
+     ],
+     "chin_pogonion": [
+      241,
+      678
+     ],
+     "chin_menton": [
+      302,
+      726
+     ],
+     "jaw_gonion": [
+      425,
+      618
+     ],
+     "ear_top": [
+      487,
+      411
+     ],
+     "ear_outer": [
+      523,
+      442
+     ],
+     "ear_tragus": [
+      452,
+      486
+     ],
+     "ear_lobe": [
+      462,
+      535
+     ],
+     "nape_hairline": [
+      575,
+      642
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "medium",
+      "observed-hair",
+      "Top of front hair tuft that rises in front of the crown (x~250, y~182); crown covers the vertex behind it."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony vertex beneath crown; not visible."
+     ],
+     "skull_front": [
+      "high",
+      "visible",
+      "Most anterior forehead skin contour (smooth convex arc between fringe and glabella)."
+     ],
+     "skull_back": [
+      "high",
+      "observed-hair",
+      "Posterior extreme of hair silhouette at occiput level (x=680 at y~418)."
+     ],
+     "skull_back_est": [
+      "low",
+      "projected-approx",
+      "Estimated occipital bone contour beneath hair."
+     ],
+     "hairline_center_est": [
+      "low",
+      "occluded-approx",
+      "Frontal hairline hidden by fringe; estimated at visible forehead skin top."
+     ],
+     "hairline_temple": [
+      "low",
+      "occluded-approx",
+      "Temple hairline under fringe; approximate."
+     ],
+     "glabella": [
+      "medium",
+      "visible",
+      "Most prominent skin point between the brows on the profile contour."
+     ],
+     "brow_inner_upper": [
+      "medium",
+      "visible",
+      "Inner (nose-side) end of brow, top edge."
+     ],
+     "brow_inner_lower": [
+      "medium",
+      "visible",
+      "Inner end bottom edge."
+     ],
+     "brow_peak_upper": [
+      "medium",
+      "visible",
+      "Top of brow arch."
+     ],
+     "brow_peak_lower": [
+      "medium",
+      "visible",
+      "Bottom of brow arch."
+     ],
+     "brow_outer_upper": [
+      "medium",
+      "visible",
+      "Outer (ear-side) third top edge."
+     ],
+     "brow_outer_lower": [
+      "medium",
+      "visible",
+      "Outer third bottom edge."
+     ],
+     "brow_tail": [
+      "medium",
+      "visible",
+      "Tail near temple contour."
+     ],
+     "eye_center": [
+      "medium",
+      "visible",
+      "Iris/pupil blob centre in profile."
+     ],
+     "eye_outer": [
+      "medium",
+      "visible",
+      "Canthus toward ear (left end of lash line)."
+     ],
+     "eye_inner": [
+      "medium",
+      "visible",
+      "Canthus toward nose (tapering end of lash line)."
+     ],
+     "eye_upper_lid": [
+      "medium",
+      "visible",
+      "Upper lash line above iris."
+     ],
+     "eye_lower_lid": [
+      "medium",
+      "visible",
+      "Lower lid margin below iris."
+     ],
+     "nose_nasion": [
+      "medium",
+      "visible",
+      "Most recessed point of nasal root on skin contour."
+     ],
+     "nose_bridge_mid": [
+      "medium",
+      "visible",
+      "Skin contour midway nasion to tip."
+     ],
+     "nose_tip": [
+      "high",
+      "visible",
+      "Most anterior point of nose on skin contour."
+     ],
+     "nostril_anterior": [
+      "medium",
+      "visible",
+      "Anterior end of nostril opening (toward tip)."
+     ],
+     "nostril_posterior": [
+      "medium",
+      "visible",
+      "Posterior end of nostril opening (toward cheek)."
+     ],
+     "nostril_top": [
+      "medium",
+      "visible",
+      "Upper margin of nostril opening."
+     ],
+     "nostril_bottom": [
+      "medium",
+      "visible",
+      "Lower margin of nostril opening."
+     ],
+     "nose_alar_base": [
+      "medium",
+      "visible",
+      "Alar wing base / crease at cheek-lip junction."
+     ],
+     "nose_subnasale": [
+      "medium",
+      "visible",
+      "Columella base at philtrum junction on profile contour (apex of nasolabial angle)."
+     ],
+     "mouth_corner": [
+      "medium",
+      "visible",
+      "Near-side mouth corner; far corner occluded."
+     ],
+     "lip_upper_top_center": [
+      "medium",
+      "visible",
+      "Upper vermilion border at profile edge (colour change skin->vermilion at x~214, y~607)."
+     ],
+     "cupid_bow_center": [
+      "low",
+      "projected-approx",
+      "Cupid's bow peak projected onto profile edge."
+     ],
+     "lip_seam_center": [
+      "medium",
+      "visible",
+      "Lip seam at profile edge."
+     ],
+     "lip_lower_bottom_center": [
+      "medium",
+      "visible",
+      "Lower vermilion border on profile edge."
+     ],
+     "chin_pogonion": [
+      "medium",
+      "visible",
+      "Most anterior chin contour."
+     ],
+     "chin_menton": [
+      "medium",
+      "visible",
+      "Lowest point of chin silhouette against background."
+     ],
+     "jaw_gonion": [
+      "low",
+      "projected-approx",
+      "Jaw/neck soft shadow edge below ear; bony angle approximate."
+     ],
+     "ear_top": [
+      "high",
+      "visible",
+      "Helix apex."
+     ],
+     "ear_outer": [
+      "high",
+      "visible",
+      "Posterior helix rim extreme."
+     ],
+     "ear_tragus": [
+      "medium",
+      "visible",
+      "Tragus/front attachment at ear canal."
+     ],
+     "ear_lobe": [
+      "high",
+      "visible",
+      "Lowest point of earlobe."
+     ],
+     "nape_hairline": [
+      "low",
+      "occluded-approx",
+      "Hair tips end at high collar; true nape hairline hidden."
+     ]
+    },
+    "consistency_notes": [
+     "Profile faces LEFT (-x is anterior); visible side is the subject's LEFT side; ear shown is left ear.",
+     "Crown covers the vertex: skull_top is top of the front hair tuft (255,182); head height 547 px here vs 541 px in front view (hair top to menton) - consistent.",
+     "Large gold collar hides the neck and nape hairline."
+    ]
+   },
+   "threequarter": {
+    "manual": {
+     "skull_top": [
+      285,
+      72
+     ],
+     "skull_top_est": [
+      300,
+      48
+     ],
+     "skull_left": [
+      160,
+      220
+     ],
+     "skull_left_est": [
+      208,
+      245
+     ],
+     "skull_right": [
+      650,
+      270
+     ],
+     "skull_right_est": [
+      612,
+      290
+     ],
+     "hairline_center": [
+      352,
+      204
+     ],
+     "hairline_R": [
+      262,
+      226
+     ],
+     "hairline_L": [
+      452,
+      242
+     ],
+     "hairline_temple_R": [
+      246,
+      290
+     ],
+     "hairline_temple_L": [
+      475,
+      288
+     ],
+     "glabella": [
+      326,
+      336
+     ],
+     "brow_inner_upper_R": [
+      309,
+      329
+     ],
+     "brow_inner_lower_R": [
+      307,
+      340
+     ],
+     "brow_peak_upper_R": [
+      277,
+      315
+     ],
+     "brow_peak_lower_R": [
+      279,
+      337
+     ],
+     "brow_outer_upper_R": [
+      246,
+      321
+     ],
+     "brow_outer_lower_R": [
+      246,
+      334
+     ],
+     "brow_tail_R": [
+      233,
+      326
+     ],
+     "brow_inner_upper_L": [
+      345,
+      330
+     ],
+     "brow_inner_lower_L": [
+      348,
+      338
+     ],
+     "brow_peak_upper_L": [
+      423,
+      308
+     ],
+     "brow_peak_lower_L": [
+      423,
+      330
+     ],
+     "brow_outer_upper_L": [
+      460,
+      316
+     ],
+     "brow_outer_lower_L": [
+      459,
+      334
+     ],
+     "brow_tail_L": [
+      474,
+      330
+     ],
+     "eye_center_R": [
+      277,
+      371
+     ],
+     "eye_inner_R": [
+      298,
+      376
+     ],
+     "eye_outer_R": [
+      243,
+      373
+     ],
+     "eye_upper_lid_R": [
+      272,
+      360
+     ],
+     "eye_lower_lid_R": [
+      279,
+      384
+     ],
+     "eye_center_L": [
+      415,
+      370
+     ],
+     "eye_inner_L": [
+      382,
+      373
+     ],
+     "eye_outer_L": [
+      461,
+      370
+     ],
+     "eye_upper_lid_L": [
+      415,
+      358
+     ],
+     "eye_lower_lid_L": [
+      418,
+      381
+     ],
+     "nose_nasion": [
+      336,
+      384
+     ],
+     "nose_bridge_mid": [
+      326,
+      424
+     ],
+     "nose_tip": [
+      316,
+      458
+     ],
+     "nose_alar_R": [
+      297,
+      472
+     ],
+     "nose_alar_L": [
+      368,
+      473
+     ],
+     "nostril_bottom_R": [
+      306,
+      478
+     ],
+     "nostril_bottom_L": [
+      346,
+      482
+     ],
+     "nose_subnasale": [
+      330,
+      487
+     ],
+     "mouth_corner_R": [
+      291,
+      531
+     ],
+     "cupid_bow_R": [
+      311,
+      509
+     ],
+     "lip_upper_top_center": [
+      332,
+      509
+     ],
+     "cupid_bow_L": [
+      355,
+      509
+     ],
+     "mouth_corner_L": [
+      397,
+      522
+     ],
+     "lip_seam_center": [
+      331,
+      526
+     ],
+     "lip_lower_bottom_center": [
+      331,
+      549
+     ],
+     "chin_pogonion": [
+      365,
+      611
+     ],
+     "chin_menton": [
+      382,
+      632
+     ],
+     "jaw_gonion_R": [
+      303,
+      597
+     ],
+     "jaw_gonion_L": [
+      565,
+      566
+     ],
+     "ear_top_L": [
+      598,
+      325
+     ],
+     "ear_outer_L": [
+      626,
+      360
+     ],
+     "ear_tragus_L": [
+      568,
+      380
+     ],
+     "ear_lobe_L": [
+      578,
+      454
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "medium",
+      "observed-hair",
+      "Topmost visible hair where the front tuft meets the crown rim (crown hides vertex above/right)."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated vertex under crown."
+     ],
+     "skull_left": [
+      "medium",
+      "observed-hair",
+      "Leftmost hair bulge (upper-left tuft side)."
+     ],
+     "skull_right": [
+      "medium",
+      "observed-hair",
+      "Rightmost hair at back of head; hair, not bone."
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony skull beneath hair."
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      "Estimated bony skull beneath hair."
+     ],
+     "hairline_R": [
+      "medium",
+      "visible",
+      "Subject's right (viewer-left) corner of forehead dome into hair."
+     ],
+     "hairline_L": [
+      "medium",
+      "visible",
+      "Subject's left (viewer-right) corner of forehead dome into hair."
+     ],
+     "hairline_temple_R": [
+      "medium",
+      "visible",
+      "Lower visible skin edge at viewer-left temple."
+     ],
+     "hairline_temple_L": [
+      "medium",
+      "visible",
+      "Lower visible skin edge at viewer-right temple."
+     ],
+     "glabella": [
+      "low",
+      "projected-approx",
+      "Midline between brows estimated."
+     ],
+     "brow_outer_upper_R": [
+      "low",
+      "visible",
+      "Outer brow near face contour; foreshortened (far side)."
+     ],
+     "brow_outer_lower_R": [
+      "low",
+      "visible",
+      "Outer brow near face contour; foreshortened (far side)."
+     ],
+     "brow_tail_R": [
+      "low",
+      "occluded-approx",
+      "Tail at hair/face contour; foreshortened."
+     ],
+     "eye_center_R": [
+      "medium",
+      "visible",
+      "Far eye (subject right), foreshortened."
+     ],
+     "eye_outer_R": [
+      "medium",
+      "visible",
+      "Far eye outer corner at face contour."
+     ],
+     "nose_alar_R": [
+      "medium",
+      "visible",
+      "Ala on viewer-left (far side); foreshortened."
+     ],
+     "mouth_corner_R": [
+      "medium",
+      "visible",
+      "Far-side (subject right) mouth corner, foreshortened."
+     ],
+     "chin_pogonion": [
+      "low",
+      "projected-approx",
+      "Chin prominence in 3/4; foreshortened."
+     ],
+     "chin_menton": [
+      "medium",
+      "visible",
+      "Lowest lit chin contour above shadow."
+     ],
+     "jaw_gonion_R": [
+      "low",
+      "occluded-approx",
+      "Far-side jaw corner on left silhouette; foreshortened."
+     ],
+     "jaw_gonion_L": [
+      "low",
+      "visible",
+      "Near-side jawline turn below left ear; soft."
+     ],
+     "ear_top_L": [
+      "high",
+      "visible",
+      "Helix apex of visible (left) ear."
+     ],
+     "ear_outer_L": [
+      "high",
+      "visible",
+      "Posterior helix rim extreme."
+     ],
+     "ear_tragus_L": [
+      "medium",
+      "visible",
+      "Tragus/front attachment at ear canal."
+     ],
+     "ear_lobe_L": [
+      "high",
+      "visible",
+      "Lobule bottom."
+     ]
+    },
+    "consistency_notes": [
+     "3/4 view: subject yawed toward viewer-left (approx -27 deg); visible ear on viewer-right is the subject's LEFT ear; subject's right ear hidden.",
+     "x-distances foreshortened; use front/side for metric ratios.",
+     "Crown hides vertex: head height (visible hair top to menton) = 560 px vs front 541 px (hair tuft rises higher in 3/4)."
+    ]
+   },
+   "back": {
+    "manual": {
+     "skull_top": [
+      452,
+      214
+     ],
+     "skull_top_est": [
+      440,
+      155
+     ],
+     "skull_left": [
+      69,
+      320
+     ],
+     "skull_left_est": [
+      112,
+      340
+     ],
+     "skull_right": [
+      545,
+      378
+     ],
+     "skull_right_est": [
+      505,
+      350
+     ],
+     "crown_center": [
+      430,
+      250
+     ],
+     "occiput_center": [
+      315,
+      400
+     ],
+     "nape_hairline_center": [
+      320,
+      650
+     ],
+     "nape_hairline_left": [
+      178,
+      659
+     ],
+     "nape_hairline_right": [
+      440,
+      650
+     ],
+     "ear_top_L": [
+      90,
+      421
+     ],
+     "ear_outer_L": [
+      84,
+      465
+     ],
+     "ear_lobe_L": [
+      150,
+      556
+     ],
+     "ear_top_R": [
+      503,
+      417
+     ],
+     "ear_outer_R": [
+      512,
+      446
+     ],
+     "ear_lobe_R": [
+      460,
+      545
+     ]
+    },
+    "meta": {
+     "skull_top": [
+      "low",
+      "occluded-approx",
+      "Topmost visible hair at the crown's lower-right rim; the crown hides the vertex."
+     ],
+     "skull_top_est": [
+      "low",
+      "projected-approx",
+      "Estimated vertex under crown; not measurable."
+     ],
+     "skull_left": [
+      "medium",
+      "observed-hair",
+      "Leftmost hair spike (subject's left, viewer-left); x=69 at y=320."
+     ],
+     "skull_right": [
+      "medium",
+      "observed-hair",
+      "Rightmost hair spike (subject's right, viewer-right); x=545 at y~378."
+     ],
+     "skull_left_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "skull_right_est": [
+      "low",
+      "projected-approx",
+      ""
+     ],
+     "crown_center": [
+      "low",
+      "occluded-approx",
+      "Crown region covered by crown object; placed on visible hair just below crown rim."
+     ],
+     "occiput_center": [
+      "medium",
+      "observed-hair",
+      "Centre of back of head on hair surface."
+     ],
+     "nape_hairline_center": [
+      "low",
+      "occluded-approx",
+      "Hair tips meet high gold collar; true hairline hidden."
+     ],
+     "nape_hairline_left": [
+      "low",
+      "occluded-approx",
+      "Visible lateral hairline above collar (subject's left)."
+     ],
+     "nape_hairline_right": [
+      "low",
+      "occluded-approx",
+      "Visible lateral hairline above collar (subject's right)."
+     ],
+     "ear_top_L": [
+      "low",
+      "occluded-approx",
+      "Subject's LEFT ear (viewer-left), mostly covered by hair; top of visible pink strip."
+     ],
+     "ear_outer_L": [
+      "medium",
+      "visible",
+      "Outer rim of left ear (visible strip)."
+     ],
+     "ear_lobe_L": [
+      "low",
+      "occluded-approx",
+      "Lobe hidden by hair; small visible pink patch."
+     ],
+     "ear_top_R": [
+      "medium",
+      "visible",
+      "Subject's RIGHT ear (viewer-right); pink helix top."
+     ],
+     "ear_outer_R": [
+      "medium",
+      "visible",
+      "Right ear outer rim extreme."
+     ],
+     "ear_lobe_R": [
+      "low",
+      "occluded-approx",
+      "Lobe lower part overlapped by hair strands."
+     ]
+    },
+    "consistency_notes": [
+     "Back view: viewer's LEFT = subject's LEFT.",
+     "Crown object covers top of head (x 37-455, y 0-290); head silhouette shifted left in frame (head centre x~310).",
+     "High gold collar hides neck and central nape hairline."
+    ]
+   }
+  }
+ }
+}

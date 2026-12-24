@@ -1,0 +1,802 @@
+{
+  "tool": "reconstruction/qa/compare.py",
+  "created_unix": 1798132006.9216332,
+  "character": "sunghoon",
+  "renders_dir": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\renders",
+  "out_dir": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\compare",
+  "references_root": "F:\\jayhooncse\\character-production\\blender-model\\references\\views",
+  "work_size": 768,
+  "alignment_method": {
+    "summary": "scale + translation only; contour/silhouette matching (moment init -> multi-start grid -> Nelder-Mead soft-IoU refinement)",
+    "reported_iou": "binary silhouette IoU after warping the clay mask with the best scale+translation transform",
+    "warp": "p_ref_common = scale * p_clay_common + [tx_px, ty_px]; no rotation, shear or mirror",
+    "edge_metric": "Canny on aligned clay and reference in the common canvas; symmetric 2px tolerance; precision=clay edges near ref, recall=ref edges near clay"
+  },
+  "landmarks_file": {
+    "path": "F:\\jayhooncse\\character-production\\blender-model\\landmarks\\sunghoon.json",
+    "present": true,
+    "parsed": true,
+    "error": null,
+    "note": null
+  },
+  "render_meta_present": true,
+  "render_meta_side_orientation": "left",
+  "render_meta_frame": {
+    "mode": "auto",
+    "center": [
+      0.0,
+      -0.043136,
+      1.448204
+    ],
+    "ortho_scale": 0.401637,
+    "resolution": 900,
+    "margin": 0.07,
+    "auto_bbox_center": [
+      0.0,
+      -0.043136,
+      1.448204
+    ],
+    "auto_ortho_scale": 0.401637,
+    "isolated_bbox_min": [
+      -0.126883,
+      -0.158729,
+      1.2755
+    ],
+    "isolated_bbox_max": [
+      0.126883,
+      0.072456,
+      1.620908
+    ]
+  },
+  "warnings": [],
+  "disclaimer": "Geometric / visual-similarity QA metrics only. Not artistic approval, identity certification, or a substitute for human review.",
+  "views": {
+    "front": {
+      "reference": "F:\\jayhooncse\\character-production\\blender-model\\references\\views\\sunghoon\\ref_head_front.png",
+      "clay": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\renders\\sunghoon_front_clay.png",
+      "segmentation": {
+        "reference": {
+          "method": "robust quadratic Lab background model + residual threshold + holes + component filter",
+          "threshold_lab": 15.0,
+          "border_residual_mad": 0.651,
+          "area_frac": 0.38366,
+          "components_kept": [
+            {
+              "area_px": 250340,
+              "area_frac": 0.38366283524904216,
+              "centroid": [
+                512.1,
+                405.9
+              ]
+            }
+          ],
+          "components_dropped": []
+        },
+        "clay": {
+          "method": "flat background colour-distance threshold + holes + largest component(s)",
+          "background_bgr_median": [
+            117.0,
+            117.0,
+            117.0
+          ],
+          "threshold_rgb": 14.0,
+          "area_frac": 0.29421,
+          "n_components": 1
+        }
+      },
+      "canvas": {
+        "reference": {
+          "orig_w": 870,
+          "orig_h": 750,
+          "square_size": 870,
+          "pad_left": 0,
+          "pad_top": 60,
+          "pad_right": 0,
+          "pad_bottom": 60,
+          "scale_orig_to_common": 0.8827586206896552,
+          "fill_bgr": [
+            124.0,
+            125.0,
+            125.0
+          ]
+        },
+        "clay": {
+          "orig_w": 900,
+          "orig_h": 900,
+          "square_size": 900,
+          "pad_left": 0,
+          "pad_top": 0,
+          "pad_right": 0,
+          "pad_bottom": 0,
+          "scale_orig_to_common": 0.8533333333333334,
+          "fill_bgr": [
+            117.0,
+            117.0,
+            117.0
+          ]
+        }
+      },
+      "alignment": {
+        "method": "contour/silhouette matching: moment init + multi-start scale/translation grid + Nelder-Mead soft-IoU refinement",
+        "transform": "p_ref = s * p_clay + t  (scale + translation only; no rotation/shear/mirror)",
+        "canvas_size": 768,
+        "optimizer": "scipy.optimize.minimize Nelder-Mead",
+        "success": true,
+        "scale": 1.126883,
+        "tx_px": 22.382,
+        "ty_px": 37.547,
+        "tx_norm": 0.029144,
+        "ty_norm": 0.04889,
+        "matrix_clay_to_ref_px": [
+          [
+            1.126883,
+            0.0,
+            22.382
+          ],
+          [
+            0.0,
+            1.126883,
+            37.547
+          ]
+        ],
+        "soft_iou_final": 0.809217,
+        "iou_final_binary": 0.809141,
+        "initial_scale_from_area": 1.060608,
+        "bbox_scale_candidates": {
+          "width": 0.964211,
+          "height": 0.992424,
+          "geomean": 0.978216
+        },
+        "coarse_candidates_tested": 225,
+        "refined_starts": 4,
+        "refine_nfev_best": 125,
+        "iou_unaligned": 0.593965,
+        "iou_area_centroid_init": 0.725352
+      },
+      "silhouette": {
+        "iou": 0.809141,
+        "dice": 0.894503,
+        "intersection_px": 174785,
+        "union_px": 216013,
+        "ref_area_px": 195077,
+        "clay_area_px_aligned": 195721,
+        "ref_area_frac": 0.330738,
+        "clay_area_frac_aligned": 0.331829,
+        "area_ratio_clay_over_ref": 1.003301
+      },
+      "edges": {
+        "low_threshold": 45,
+        "high_threshold": 120,
+        "gaussian_blur_sigma": 1.2,
+        "tolerance_px": 2.0,
+        "roi_dilate_kernel_px": 13,
+        "ref_edge_px": 11320,
+        "clay_edge_px": 12077,
+        "ref_edges_matched": 2043,
+        "clay_edges_matched": 2190,
+        "precision": 0.181336,
+        "recall": 0.180477,
+        "f1": 0.180906,
+        "chamfer_mean_px": 18.8382,
+        "chamfer_ref_to_clay_px": 20.8845,
+        "chamfer_clay_to_ref_px": 16.7919,
+        "chamfer_ref_to_clay_p95_px": 74.3074,
+        "chamfer_clay_to_ref_p95_px": 46.3035
+      },
+      "landmarks": {
+        "status": "ok",
+        "landmark_source": "reference JSON + auto MediaPipe Face Landmarker on raw clay render",
+        "n_points_ref_in_file": 63,
+        "n_points_clay_in_file": 478,
+        "n_points_matched": 26,
+        "coordinate_space": "original_pixels",
+        "clay_alignment_applied": true,
+        "interocular_px_common": 132.0608,
+        "interocular_source": "named:eye_center_r-eye_center_l",
+        "mean_error_px": 24.2633,
+        "rms_error_px": 24.5264,
+        "median_error_px": 24.5892,
+        "max_error_px": 30.1288,
+        "p95_error_px": 28.7736,
+        "mean_error_norm_iod": 0.183728,
+        "rms_error_norm_iod": 0.185721,
+        "median_error_norm_iod": 0.186196,
+        "max_error_norm_iod": 0.228144,
+        "p95_error_norm_iod": 0.217881,
+        "auto_fallback": {
+          "source": "reference landmarks from JSON + MediaPipe Face Landmarker auto-detected on the raw clay render",
+          "model": "tools/facefit-mpfb/testdata/face_landmarker.task",
+          "clay_detected_points": 478,
+          "reference_points_in_file": 63,
+          "mapped_points": 26,
+          "mediapipe_indices": {
+            "glabella": 9,
+            "eye_center_R": 468,
+            "eye_center_L": 473,
+            "eye_inner_R": 133,
+            "eye_outer_R": 33,
+            "eye_upper_lid_R": 159,
+            "eye_lower_lid_R": 145,
+            "eye_inner_L": 362,
+            "eye_outer_L": 263,
+            "eye_upper_lid_L": 386,
+            "eye_lower_lid_L": 374,
+            "nose_nasion": 168,
+            "nose_bridge_mid": 6,
+            "nose_alar_R": 98,
+            "nose_alar_L": 327,
+            "nostril_bottom_R": 97,
+            "nostril_bottom_L": 326,
+            "nose_subnasale": 2,
+            "mouth_corner_R": 61,
+            "mouth_corner_L": 291,
+            "cupid_bow_R": 37,
+            "lip_upper_top_center": 0,
+            "cupid_bow_L": 267,
+            "lip_seam_center": 13,
+            "lip_lower_bottom_center": 17,
+            "chin_menton": 152
+          },
+          "selection_rule": "point_meta.method contains 'auto-facemesh' and note contains 'MP #index'; manual/occluded/projected points excluded"
+        },
+        "per_point_error_px": [
+          27.0207,
+          26.6502,
+          25.525,
+          25.5106,
+          26.9906,
+          27.9376,
+          27.749,
+          24.6444,
+          24.245,
+          25.2175,
+          24.0534,
+          29.0522,
+          30.1288,
+          23.3129,
+          23.9588,
+          22.8798,
+          24.7723,
+          24.0668,
+          17.8925,
+          24.5341,
+          23.6376,
+          24.1503,
+          25.3821,
+          20.0327,
+          18.7074,
+          12.7931
+        ],
+        "per_point_error_norm_iod": [
+          0.204608,
+          0.201803,
+          0.193282,
+          0.193173,
+          0.20438,
+          0.211551,
+          0.210123,
+          0.186614,
+          0.18359,
+          0.190954,
+          0.182139,
+          0.219991,
+          0.228144,
+          0.176531,
+          0.181423,
+          0.173252,
+          0.187583,
+          0.18224,
+          0.135487,
+          0.185779,
+          0.17899,
+          0.182873,
+          0.1922,
+          0.151693,
+          0.141657,
+          0.096873
+        ],
+        "point_names": [
+          "glabella",
+          "eye_center_R",
+          "eye_center_L",
+          "eye_inner_R",
+          "eye_outer_R",
+          "eye_upper_lid_R",
+          "eye_lower_lid_R",
+          "eye_inner_L",
+          "eye_outer_L",
+          "eye_upper_lid_L",
+          "eye_lower_lid_L",
+          "nose_nasion",
+          "nose_bridge_mid",
+          "nose_alar_R",
+          "nose_alar_L",
+          "nostril_bottom_R",
+          "nostril_bottom_L",
+          "nose_subnasale",
+          "mouth_corner_R",
+          "mouth_corner_L",
+          "cupid_bow_R",
+          "lip_upper_top_center",
+          "cupid_bow_L",
+          "lip_seam_center",
+          "lip_lower_bottom_center",
+          "chin_menton"
+        ]
+      },
+      "artifacts": {
+        "side_by_side": "front_side_by_side.png",
+        "overlay50": "front_overlay50.png",
+        "edges": "front_edges.png",
+        "silhouette": "front_silhouette.png",
+        "landmarks": "front_landmarks.png"
+      }
+    },
+    "threequarter": {
+      "reference": "F:\\jayhooncse\\character-production\\blender-model\\references\\views\\sunghoon\\ref_head_threequarter.png",
+      "clay": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\renders\\sunghoon_threequarter_clay.png",
+      "segmentation": {
+        "reference": {
+          "method": "robust quadratic Lab background model + residual threshold + holes + component filter",
+          "threshold_lab": 15.0,
+          "border_residual_mad": 0.621,
+          "area_frac": 0.50034,
+          "components_kept": [
+            {
+              "area_px": 264106,
+              "area_frac": 0.5003429004452022,
+              "centroid": [
+                426.0,
+                331.2
+              ]
+            }
+          ],
+          "components_dropped": []
+        },
+        "clay": {
+          "method": "flat background colour-distance threshold + holes + largest component(s)",
+          "background_bgr_median": [
+            117.0,
+            117.0,
+            117.0
+          ],
+          "threshold_rgb": 14.0,
+          "area_frac": 0.3293,
+          "n_components": 1
+        }
+      },
+      "canvas": {
+        "reference": {
+          "orig_w": 765,
+          "orig_h": 690,
+          "square_size": 765,
+          "pad_left": 0,
+          "pad_top": 37,
+          "pad_right": 0,
+          "pad_bottom": 38,
+          "scale_orig_to_common": 1.003921568627451,
+          "fill_bgr": [
+            124.0,
+            125.0,
+            125.0
+          ]
+        },
+        "clay": {
+          "orig_w": 900,
+          "orig_h": 900,
+          "square_size": 900,
+          "pad_left": 0,
+          "pad_top": 0,
+          "pad_right": 0,
+          "pad_bottom": 0,
+          "scale_orig_to_common": 0.8533333333333334,
+          "fill_bgr": [
+            117.0,
+            117.0,
+            117.0
+          ]
+        }
+      },
+      "alignment": {
+        "method": "contour/silhouette matching: moment init + multi-start scale/translation grid + Nelder-Mead soft-IoU refinement",
+        "transform": "p_ref = s * p_clay + t  (scale + translation only; no rotation/shear/mirror)",
+        "canvas_size": 768,
+        "optimizer": "scipy.optimize.minimize Nelder-Mead",
+        "success": true,
+        "scale": 1.145094,
+        "tx_px": -26.572,
+        "ty_px": -87.46,
+        "tx_norm": -0.034599,
+        "ty_norm": -0.11388,
+        "matrix_clay_to_ref_px": [
+          [
+            1.145094,
+            0.0,
+            -26.572
+          ],
+          [
+            0.0,
+            1.145094,
+            -87.46
+          ]
+        ],
+        "soft_iou_final": 0.823796,
+        "iou_final_binary": 0.8238,
+        "initial_scale_from_area": 1.170904,
+        "bbox_scale_candidates": {
+          "width": 1.228311,
+          "height": 1.05,
+          "geomean": 1.135661
+        },
+        "coarse_candidates_tested": 225,
+        "refined_starts": 4,
+        "refine_nfev_best": 89,
+        "iou_unaligned": 0.704078,
+        "iou_area_centroid_init": 0.794149
+      },
+      "silhouette": {
+        "iou": 0.8238,
+        "dice": 0.903389,
+        "intersection_px": 234278,
+        "union_px": 284387,
+        "ref_area_px": 266169,
+        "clay_area_px_aligned": 252496,
+        "ref_area_frac": 0.451269,
+        "clay_area_frac_aligned": 0.428087,
+        "area_ratio_clay_over_ref": 0.94863
+      },
+      "edges": {
+        "low_threshold": 45,
+        "high_threshold": 120,
+        "gaussian_blur_sigma": 1.2,
+        "tolerance_px": 2.0,
+        "roi_dilate_kernel_px": 13,
+        "ref_edge_px": 12401,
+        "clay_edge_px": 11782,
+        "ref_edges_matched": 2089,
+        "clay_edges_matched": 2140,
+        "precision": 0.181633,
+        "recall": 0.168454,
+        "f1": 0.174796,
+        "chamfer_mean_px": 27.2204,
+        "chamfer_ref_to_clay_px": 27.4138,
+        "chamfer_clay_to_ref_px": 27.027,
+        "chamfer_ref_to_clay_p95_px": 137.0564,
+        "chamfer_clay_to_ref_p95_px": 88.4355
+      },
+      "landmarks": {
+        "status": "reference_landmarks_only",
+        "reason": "clay/render landmarks missing in JSON; automatic MediaPipe fallback is implemented for the front view only",
+        "n_points_ref_in_file": 59,
+        "n_clay_points_in_file": 0,
+        "auto_fallback_attempted": false
+      },
+      "artifacts": {
+        "side_by_side": "threequarter_side_by_side.png",
+        "overlay50": "threequarter_overlay50.png",
+        "edges": "threequarter_edges.png",
+        "silhouette": "threequarter_silhouette.png"
+      }
+    },
+    "side": {
+      "reference": "F:\\jayhooncse\\character-production\\blender-model\\references\\views\\sunghoon\\ref_head_side.png",
+      "clay": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\renders\\sunghoon_side_clay.png",
+      "segmentation": {
+        "reference": {
+          "method": "robust quadratic Lab background model + residual threshold + holes + component filter",
+          "threshold_lab": 15.0,
+          "border_residual_mad": 0.6,
+          "area_frac": 0.53367,
+          "components_kept": [
+            {
+              "area_px": 281697,
+              "area_frac": 0.5336686558681444,
+              "centroid": [
+                429.9,
+                420.6
+              ]
+            }
+          ],
+          "components_dropped": []
+        },
+        "clay": {
+          "method": "flat background colour-distance threshold + holes + largest component(s)",
+          "background_bgr_median": [
+            117.0,
+            117.0,
+            117.0
+          ],
+          "threshold_rgb": 14.0,
+          "area_frac": 0.32474,
+          "n_components": 1
+        }
+      },
+      "canvas": {
+        "reference": {
+          "orig_w": 690,
+          "orig_h": 765,
+          "square_size": 765,
+          "pad_left": 37,
+          "pad_top": 0,
+          "pad_right": 38,
+          "pad_bottom": 0,
+          "scale_orig_to_common": 1.003921568627451,
+          "fill_bgr": [
+            124.0,
+            125.0,
+            125.0
+          ]
+        },
+        "clay": {
+          "orig_w": 900,
+          "orig_h": 900,
+          "square_size": 900,
+          "pad_left": 0,
+          "pad_top": 0,
+          "pad_right": 0,
+          "pad_bottom": 0,
+          "scale_orig_to_common": 0.8533333333333334,
+          "fill_bgr": [
+            117.0,
+            117.0,
+            117.0
+          ]
+        }
+      },
+      "alignment": {
+        "method": "contour/silhouette matching: moment init + multi-start scale/translation grid + Nelder-Mead soft-IoU refinement",
+        "transform": "p_ref = s * p_clay + t  (scale + translation only; no rotation/shear/mirror)",
+        "canvas_size": 768,
+        "optimizer": "scipy.optimize.minimize Nelder-Mead",
+        "success": true,
+        "scale": 1.229429,
+        "tx_px": 11.435,
+        "ty_px": -34.162,
+        "tx_norm": 0.014889,
+        "ty_norm": -0.044482,
+        "matrix_clay_to_ref_px": [
+          [
+            1.229429,
+            0.0,
+            11.435
+          ],
+          [
+            0.0,
+            1.229429,
+            -34.162
+          ]
+        ],
+        "soft_iou_final": 0.832221,
+        "iou_final_binary": 0.832041,
+        "initial_scale_from_area": 1.217924,
+        "bbox_scale_candidates": {
+          "width": 1.204082,
+          "height": 1.163636,
+          "geomean": 1.183686
+        },
+        "coarse_candidates_tested": 225,
+        "refined_starts": 4,
+        "refine_nfev_best": 109,
+        "iou_unaligned": 0.571096,
+        "iou_area_centroid_init": 0.800813
+      },
+      "silhouette": {
+        "iou": 0.832041,
+        "dice": 0.908321,
+        "intersection_px": 252080,
+        "union_px": 302966,
+        "ref_area_px": 284070,
+        "clay_area_px_aligned": 270976,
+        "ref_area_frac": 0.481618,
+        "clay_area_frac_aligned": 0.459418,
+        "area_ratio_clay_over_ref": 0.953906
+      },
+      "edges": {
+        "low_threshold": 45,
+        "high_threshold": 120,
+        "gaussian_blur_sigma": 1.2,
+        "tolerance_px": 2.0,
+        "roi_dilate_kernel_px": 13,
+        "ref_edge_px": 11561,
+        "clay_edge_px": 10965,
+        "ref_edges_matched": 2014,
+        "clay_edges_matched": 1992,
+        "precision": 0.181669,
+        "recall": 0.174206,
+        "f1": 0.177859,
+        "chamfer_mean_px": 26.3876,
+        "chamfer_ref_to_clay_px": 28.9296,
+        "chamfer_clay_to_ref_px": 23.8457,
+        "chamfer_ref_to_clay_p95_px": 133.3911,
+        "chamfer_clay_to_ref_p95_px": 77.303
+      },
+      "landmarks": {
+        "status": "reference_landmarks_only",
+        "reason": "clay/render landmarks missing in JSON; automatic MediaPipe fallback is implemented for the front view only",
+        "n_points_ref_in_file": 42,
+        "n_clay_points_in_file": 0,
+        "auto_fallback_attempted": false
+      },
+      "artifacts": {
+        "side_by_side": "side_side_by_side.png",
+        "overlay50": "side_overlay50.png",
+        "edges": "side_edges.png",
+        "silhouette": "side_silhouette.png"
+      }
+    },
+    "back": {
+      "reference": "F:\\jayhooncse\\character-production\\blender-model\\references\\views\\sunghoon\\ref_head_back.png",
+      "clay": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\renders\\sunghoon_back_clay.png",
+      "segmentation": {
+        "reference": {
+          "method": "robust quadratic Lab background model + residual threshold + holes + component filter",
+          "threshold_lab": 15.0,
+          "border_residual_mad": 0.58,
+          "area_frac": 0.39748,
+          "components_kept": [
+            {
+              "area_px": 240397,
+              "area_frac": 0.39748181216931217,
+              "centroid": [
+                297.8,
+                382.7
+              ]
+            }
+          ],
+          "components_dropped": []
+        },
+        "clay": {
+          "method": "flat background colour-distance threshold + holes + largest component(s)",
+          "background_bgr_median": [
+            117.0,
+            117.0,
+            117.0
+          ],
+          "threshold_rgb": 14.0,
+          "area_frac": 0.29428,
+          "n_components": 1
+        }
+      },
+      "canvas": {
+        "reference": {
+          "orig_w": 840,
+          "orig_h": 720,
+          "square_size": 840,
+          "pad_left": 0,
+          "pad_top": 60,
+          "pad_right": 0,
+          "pad_bottom": 60,
+          "scale_orig_to_common": 0.9142857142857143,
+          "fill_bgr": [
+            124.0,
+            125.0,
+            125.0
+          ]
+        },
+        "clay": {
+          "orig_w": 900,
+          "orig_h": 900,
+          "square_size": 900,
+          "pad_left": 0,
+          "pad_top": 0,
+          "pad_right": 0,
+          "pad_bottom": 0,
+          "scale_orig_to_common": 0.8533333333333334,
+          "fill_bgr": [
+            117.0,
+            117.0,
+            117.0
+          ]
+        }
+      },
+      "alignment": {
+        "method": "contour/silhouette matching: moment init + multi-start scale/translation grid + Nelder-Mead soft-IoU refinement",
+        "transform": "p_ref = s * p_clay + t  (scale + translation only; no rotation/shear/mirror)",
+        "canvas_size": 768,
+        "optimizer": "scipy.optimize.minimize Nelder-Mead",
+        "success": true,
+        "scale": 1.135343,
+        "tx_px": -160.171,
+        "ty_px": 24.126,
+        "tx_norm": -0.208556,
+        "ty_norm": 0.031414,
+        "matrix_clay_to_ref_px": [
+          [
+            1.135343,
+            0.0,
+            -160.171
+          ],
+          [
+            0.0,
+            1.135343,
+            24.126
+          ]
+        ],
+        "soft_iou_final": 0.814478,
+        "iou_final_binary": 0.814425,
+        "initial_scale_from_area": 1.076134,
+        "bbox_scale_candidates": {
+          "width": 0.995763,
+          "height": 0.99697,
+          "geomean": 0.996366
+        },
+        "coarse_candidates_tested": 225,
+        "refined_starts": 4,
+        "refine_nfev_best": 110,
+        "iou_unaligned": 0.45756,
+        "iou_area_centroid_init": 0.724633
+      },
+      "silhouette": {
+        "iou": 0.814425,
+        "dice": 0.897723,
+        "intersection_px": 179944,
+        "union_px": 220946,
+        "ref_area_px": 200849,
+        "clay_area_px_aligned": 200041,
+        "ref_area_frac": 0.340524,
+        "clay_area_frac_aligned": 0.339154,
+        "area_ratio_clay_over_ref": 0.995977
+      },
+      "edges": {
+        "low_threshold": 45,
+        "high_threshold": 120,
+        "gaussian_blur_sigma": 1.2,
+        "tolerance_px": 2.0,
+        "roi_dilate_kernel_px": 13,
+        "ref_edge_px": 10781,
+        "clay_edge_px": 16625,
+        "ref_edges_matched": 2132,
+        "clay_edges_matched": 2229,
+        "precision": 0.134075,
+        "recall": 0.197755,
+        "f1": 0.159805,
+        "chamfer_mean_px": 28.8771,
+        "chamfer_ref_to_clay_px": 18.4621,
+        "chamfer_clay_to_ref_px": 39.2921,
+        "chamfer_ref_to_clay_p95_px": 67.5662,
+        "chamfer_clay_to_ref_p95_px": 126.0602
+      },
+      "landmarks": {
+        "status": "reference_landmarks_only",
+        "reason": "clay/render landmarks missing in JSON; automatic MediaPipe fallback is implemented for the front view only",
+        "n_points_ref_in_file": 17,
+        "n_clay_points_in_file": 0,
+        "auto_fallback_attempted": false
+      },
+      "artifacts": {
+        "side_by_side": "back_side_by_side.png",
+        "overlay50": "back_overlay50.png",
+        "edges": "back_edges.png",
+        "silhouette": "back_silhouette.png"
+      }
+    }
+  },
+  "summary": {
+    "views_evaluated": [
+      "front",
+      "threequarter",
+      "side",
+      "back"
+    ],
+    "views_missing": [],
+    "mean_silhouette_iou": 0.819852,
+    "mean_silhouette_dice": 0.900984,
+    "mean_alignment_scale": 1.159187,
+    "mean_edge_f1": 0.173341,
+    "mean_edge_precision": 0.169678,
+    "mean_edge_recall": 0.180223,
+    "mean_edge_chamfer_px": 25.330825,
+    "landmark_views_evaluated": [
+      "front"
+    ],
+    "mean_landmark_error_norm_iod": 0.183728,
+    "mean_landmark_rms_norm_iod": 0.185721,
+    "mean_landmark_error_px": 24.2633
+  },
+  "artifacts": {
+    "metrics_json": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\metrics.json",
+    "contact_sheet": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\contact_sheet.png",
+    "per_view_dir": "F:\\jayhooncse\\character-production\\blender-model\\reconstruction\\qa\\runs\\sunghoon\\iter_04\\compare"
+  },
+  "elapsed_seconds": 5.4
+}
