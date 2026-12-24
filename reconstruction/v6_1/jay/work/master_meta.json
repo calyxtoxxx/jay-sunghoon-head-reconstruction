@@ -1,0 +1,9 @@
+{
+ "guide_verts": 4412,
+ "dense_verts": 164438,
+ "dense_faces": 164260,
+ "components_before": 8,
+ "voxel_size_m": 0.00125,
+ "topology": "new voxel-remeshed quad shell (MPFB only initial volume guide); eye/mouth/nostril windows cut later + explicit loop patches",
+ "elapsed_s": 1.0
+}

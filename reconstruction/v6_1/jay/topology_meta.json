@@ -1,0 +1,195 @@
+{
+ "character": "jay",
+ "milestone": "v6.1 custom facial topology prototype v1",
+ "file": "reconstruction/v6_1/jay/jay_face_topology_v1.blend",
+ "guide": "v6 FFD optimized skin + extra custom sculpt -> voxel quad shell (new topology, not MPFB); MPFB only volume guide",
+ "topology": {
+  "face_shell": "custom voxel-remeshed quad shell; orbital/mouth/nostril windows cut",
+  "eyelid_patches": "explicit radial quad grids (63 columns x 12 contour loops per eye incl. lid margin, lid thickness crest, double-eyelid groove, orbital blend ring)",
+  "lip_patch": "explicit concentric quad loops around mouth aperture: 2 rolled inner margin rows + 12 contour rows from lip margin/vermilion crest to perioral blend ring; 66 angular columns",
+  "nostril_patches": "explicit 5-ring x 28 angular quad rim loops + recessed cavity cups",
+  "brows": "3D stroke meshes (360 tapered strands each)",
+  "lashes": "curved lash strands (38 each)",
+  "eyeballs": "separate UV spheres + glints"
+ },
+ "objects": {
+  "GUIDE_volume_v6_ffd_plus_custom": {
+   "type": "MESH",
+   "verts": 4412,
+   "faces": 4384
+  },
+  "JAY_Brow_L": {
+   "type": "MESH",
+   "verts": 8160,
+   "faces": 4080
+  },
+  "JAY_Brow_R": {
+   "type": "MESH",
+   "verts": 8160,
+   "faces": 4080
+  },
+  "JAY_BrowPad_L": {
+   "type": "MESH",
+   "verts": 224,
+   "faces": 186
+  },
+  "JAY_BrowPad_R": {
+   "type": "MESH",
+   "verts": 224,
+   "faces": 186
+  },
+  "JAY_Eyeball_L": {
+   "type": "MESH",
+   "verts": 1986,
+   "faces": 2048
+  },
+  "JAY_Eyeball_R": {
+   "type": "MESH",
+   "verts": 1986,
+   "faces": 2048
+  },
+  "JAY_EyeGlint_L": {
+   "type": "MESH",
+   "verts": 182,
+   "faces": 200
+  },
+  "JAY_EyeGlint_R": {
+   "type": "MESH",
+   "verts": 182,
+   "faces": 200
+  },
+  "JAY_Eyelid_Loops_L": {
+   "type": "MESH",
+   "verts": 696,
+   "faces": 638
+  },
+  "JAY_Eyelid_Loops_R": {
+   "type": "MESH",
+   "verts": 696,
+   "faces": 638
+  },
+  "JAY_Face_Skin_CustomQuad": {
+   "type": "MESH",
+   "verts": 159434,
+   "faces": 158871
+  },
+  "JAY_Face_Skin_Uncut": {
+   "type": "MESH",
+   "verts": 164438,
+   "faces": 164260
+  },
+  "JAY_Fang_L": {
+   "type": "MESH",
+   "verts": 20,
+   "faces": 12
+  },
+  "JAY_Fang_R": {
+   "type": "MESH",
+   "verts": 20,
+   "faces": 12
+  },
+  "JAY_Iris_L": {
+   "type": "MESH",
+   "verts": 337,
+   "faces": 336
+  },
+  "JAY_Iris_R": {
+   "type": "MESH",
+   "verts": 337,
+   "faces": 336
+  },
+  "JAY_Lash_L": {
+   "type": "MESH",
+   "verts": 456,
+   "faces": 228
+  },
+  "JAY_Lash_R": {
+   "type": "MESH",
+   "verts": 456,
+   "faces": 228
+  },
+  "JAY_Lip_Loops": {
+   "type": "MESH",
+   "verts": 924,
+   "faces": 858
+  },
+  "JAY_Master_DenseVoxel": {
+   "type": "MESH",
+   "verts": 164438,
+   "faces": 164260
+  },
+  "JAY_MouthCavity": {
+   "type": "MESH",
+   "verts": 422,
+   "faces": 448
+  },
+  "JAY_Nostril_BowlLoop_L": {
+   "type": "MESH",
+   "verts": 288,
+   "faces": 252
+  },
+  "JAY_Nostril_BowlLoop_R": {
+   "type": "MESH",
+   "verts": 288,
+   "faces": 252
+  },
+  "JAY_Pupil_L": {
+   "type": "MESH",
+   "verts": 181,
+   "faces": 180
+  },
+  "JAY_Pupil_R": {
+   "type": "MESH",
+   "verts": 181,
+   "faces": 180
+  },
+  "JAY_UpperTeeth": {
+   "type": "MESH",
+   "verts": 64,
+   "faces": 48
+  }
+ },
+ "eyes": {
+  "R": {
+   "center": [
+    -0.03102617710828781,
+    -0.1288084435224533,
+    1.4320358830451965
+   ],
+   "radius": 0.0137
+  },
+  "L": {
+   "center": [
+    0.02994287572801113,
+    -0.12705966187119483,
+    1.4307434755325317
+   ],
+   "radius": 0.0137
+  }
+ },
+ "nostrils": {
+  "R": {
+   "center": [
+    -0.0086,
+    -0.14028722047805786,
+    1.3848568983480751
+   ],
+   "outer": [
+    0.0064,
+    0.0044
+   ]
+  },
+  "L": {
+   "center": [
+    0.0086,
+    -0.14050522446632385,
+    1.3849008714665352
+   ],
+   "outer": [
+    0.0064,
+    0.0044
+   ]
+  }
+ },
+ "elapsed_s": 1.2
+}
