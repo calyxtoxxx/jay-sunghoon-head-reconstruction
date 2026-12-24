@@ -1,0 +1,6134 @@
+{
+ "character": "jay",
+ "schema": "v6-camera-calibration-v1",
+ "coordinate_system": "MPFB head metres, +X subject-left, +Y back, +Z up; camera model u=cx+s*Xc_x/(1+k*Xc_z), v=cy+s*Xc_y/(1+k*Xc_z)",
+ "target": [
+  0.0,
+  0.0,
+  1.43
+ ],
+ "views": {
+  "front": {
+   "view": "front",
+   "image": "references/views/jay/ref_head_front.png",
+   "width": 825,
+   "height": 780,
+   "yaw_prior": 0.0,
+   "orientation_note": "camera front; +u = subject left (+X)",
+   "selected": {
+    "yaw": -0.6904834192611543,
+    "pitch": 1.8455071401004344,
+    "roll": -0.4664422009946016,
+    "scale": 2682.8752058827054,
+    "k": 0.0,
+    "cx": 398.48750833062047,
+    "cy": 440.90202485772215,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 43,
+    "rms_weighted_px": 10.94928828698929,
+    "rms_px": 11.910363816203574,
+    "mean_px": 9.183396065143407,
+    "max_px": 33.383451353527654,
+    "cost": 1804.7443931855141,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       392.3,
+       375.7
+      ],
+      "projected_px": [
+       393.4394660298263,
+       385.99257541728093
+      ],
+      "error_px": 10.355457090517254,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       309.5,
+       420.2
+      ],
+      "projected_px": [
+       311.17405850474006,
+       423.9870041658015
+      ],
+      "error_px": 4.140515961699785,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       476.2,
+       420.0
+      ],
+      "projected_px": [
+       473.15057204805345,
+       424.30822812495614
+      ],
+      "error_px": 5.278242170531398,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       345.6,
+       431.8
+      ],
+      "projected_px": [
+       348.1997859360913,
+       434.8005466012819
+      ],
+      "error_px": 3.97015954590773,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       273.9,
+       420.4
+      ],
+      "projected_px": [
+       274.2443812630071,
+       424.97159855774726
+      ],
+      "error_px": 4.584551431438781,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       303.8,
+       408.9
+      ],
+      "projected_px": [
+       309.8605552689152,
+       410.1624169721288
+      ],
+      "error_px": 6.190640255990883,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       307.6,
+       433.6
+      ],
+      "projected_px": [
+       311.5616730835078,
+       438.70142828981636
+      ],
+      "error_px": 6.4590575331644535,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       439.9,
+       432.8
+      ],
+      "projected_px": [
+       439.84757378046845,
+       436.3874370278675
+      ],
+      "error_px": 3.5878200815271146,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       512.5,
+       420.3
+      ],
+      "projected_px": [
+       506.5496205052568,
+       424.0271560494708
+      ],
+      "error_px": 7.021303892338436,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       482.2,
+       408.9
+      ],
+      "projected_px": [
+       478.01575793225294,
+       408.74409685265067
+      ],
+      "error_px": 4.187145504142116,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       478.5,
+       433.2
+      ],
+      "projected_px": [
+       476.83086676558247,
+       437.29315002272875
+      ],
+      "error_px": 4.420393971446619,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       392.3,
+       418.1
+      ],
+      "projected_px": [
+       393.89046818778684,
+       422.1693281975177
+      ],
+      "error_px": 4.369098423642385,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       392.5,
+       439.9
+      ],
+      "projected_px": [
+       393.95877846043174,
+       441.4454795726462
+      ],
+      "error_px": 2.1252156846038908,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       393.4,
+       523.0
+      ],
+      "projected_px": [
+       394.33921811258506,
+       531.006806992365
+      ],
+      "error_px": 8.061705084905608,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       353.8,
+       540.1
+      ],
+      "projected_px": [
+       359.48565716064525,
+       537.7767835736269
+      ],
+      "error_px": 6.14198924715491,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       434.6,
+       540.0
+      ],
+      "projected_px": [
+       434.2667426923895,
+       540.1712118779528
+      ],
+      "error_px": 0.37466510409688575,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       375.8,
+       545.4
+      ],
+      "projected_px": [
+       377.08523473847197,
+       559.6670361864445
+      ],
+      "error_px": 14.324808895000782,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       412.4,
+       545.2
+      ],
+      "projected_px": [
+       412.7939115792645,
+       559.3624668040452
+      ],
+      "error_px": 14.167943827809298,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       394.1,
+       546.7
+      ],
+      "projected_px": [
+       394.7610364197456,
+       544.6495796214531
+      ],
+      "error_px": 2.1543427946802525,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       330.3,
+       584.5
+      ],
+      "projected_px": [
+       324.815918546222,
+       583.0982903011403
+      ],
+      "error_px": 5.660383332562308,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       463.2,
+       583.5
+      ],
+      "projected_px": [
+       456.6836028486946,
+       581.8033229129406
+      ],
+      "error_px": 6.7336576220723705,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       377.3,
+       575.6
+      ],
+      "projected_px": [
+       374.0750309355305,
+       573.6605642697227
+      ],
+      "error_px": 3.7632215479109963,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       395.9,
+       579.2
+      ],
+      "projected_px": [
+       394.97199581264925,
+       576.4557993308485
+      ],
+      "error_px": 2.8968653894014467,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       414.7,
+       575.3
+      ],
+      "projected_px": [
+       409.7428388114111,
+       573.381330758065
+      ],
+      "error_px": 5.315518667975792,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       396.0,
+       594.9
+      ],
+      "projected_px": [
+       395.22227119920876,
+       590.4046764711902
+      ],
+      "error_px": 4.562104307909984,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       396.2,
+       620.8
+      ],
+      "projected_px": [
+       395.4928809010876,
+       616.945148296374
+      ],
+      "error_px": 3.91917071291807,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       394.2,
+       697.6
+      ],
+      "projected_px": [
+       396.48578346107416,
+       692.2055859257872
+      ],
+      "error_px": 5.858712250570561,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       360.0,
+       381.0
+      ],
+      "projected_px": [
+       361.5953198540684,
+       373.01599547570305
+      ],
+      "error_px": 8.141828644768877,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       363.0,
+       393.0
+      ],
+      "projected_px": [
+       362.4038794785029,
+       383.4558805051501
+      ],
+      "error_px": 9.562718055454933,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       298.0,
+       358.0
+      ],
+      "projected_px": [
+       307.01627354167846,
+       363.8497850324275
+      ],
+      "error_px": 10.74770549950007,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       300.0,
+       380.0
+      ],
+      "projected_px": [
+       308.006236731574,
+       370.91372431169617
+      ],
+      "error_px": 12.110335770979518,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       272.0,
+       377.0
+      ],
+      "projected_px": [
+       256.20024025246835,
+       379.53139625234826
+      ],
+      "error_px": 16.0012616710722,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       431.0,
+       377.0
+      ],
+      "projected_px": [
+       424.88938672438593,
+       372.4761425166532
+      ],
+      "error_px": 7.602952132806278,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       427.0,
+       392.0
+      ],
+      "projected_px": [
+       424.4648560344301,
+       382.9263383436162
+      ],
+      "error_px": 9.42116185938313,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       485.0,
+       356.0
+      ],
+      "projected_px": [
+       479.506030799687,
+       362.3785712130909
+      ],
+      "error_px": 8.4184243356141,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       487.0,
+       381.0
+      ],
+      "projected_px": [
+       478.77748607029207,
+       369.45716813139734
+      ],
+      "error_px": 14.17203947465114,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       500.0,
+       360.0
+      ],
+      "projected_px": [
+       532.9933858107929,
+       365.08835110949667
+      ],
+      "error_px": 33.383451353527654,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       499.0,
+       384.0
+      ],
+      "projected_px": [
+       531.1934640224162,
+       377.18064984500506
+      ],
+      "error_px": 32.90779029802871,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       268.0,
+       634.0
+      ],
+      "projected_px": [
+       262.23077147345316,
+       613.2078873789394
+      ],
+      "error_px": 21.57767237304314,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_L",
+      "raw_name": "jaw_gonion_L",
+      "target_px": [
+       523.0,
+       635.0
+      ],
+      "projected_px": [
+       529.393687933049,
+       611.984579816911
+      ],
+      "error_px": 23.887000891475587,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       163.0,
+       438.0
+      ],
+      "projected_px": [
+       150.82462374309574,
+       444.3738146555241
+      ],
+      "error_px": 13.742827229510002,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       212.0,
+       541.0
+      ],
+      "projected_px": [
+       211.34723714186356,
+       540.7313704039188
+      ],
+      "error_px": 0.7058761993814354,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       622.0,
+       442.0
+      ],
+      "projected_px": [
+       643.801547949725,
+       440.16907534209344
+      ],
+      "error_px": 21.878294680049624,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 7.144789331855773
+   },
+   "orthographic": {
+    "yaw": -0.6904834192611543,
+    "pitch": 1.8455071401004344,
+    "roll": -0.4664422009946016,
+    "scale": 2682.8752058827054,
+    "k": 0.0,
+    "cx": 398.48750833062047,
+    "cy": 440.90202485772215,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 43,
+    "rms_weighted_px": 10.94928828698929,
+    "rms_px": 11.910363816203574,
+    "mean_px": 9.183396065143407,
+    "max_px": 33.383451353527654,
+    "cost": 1804.7443931855141,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       392.3,
+       375.7
+      ],
+      "projected_px": [
+       393.4394660298263,
+       385.99257541728093
+      ],
+      "error_px": 10.355457090517254,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       309.5,
+       420.2
+      ],
+      "projected_px": [
+       311.17405850474006,
+       423.9870041658015
+      ],
+      "error_px": 4.140515961699785,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       476.2,
+       420.0
+      ],
+      "projected_px": [
+       473.15057204805345,
+       424.30822812495614
+      ],
+      "error_px": 5.278242170531398,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       345.6,
+       431.8
+      ],
+      "projected_px": [
+       348.1997859360913,
+       434.8005466012819
+      ],
+      "error_px": 3.97015954590773,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       273.9,
+       420.4
+      ],
+      "projected_px": [
+       274.2443812630071,
+       424.97159855774726
+      ],
+      "error_px": 4.584551431438781,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       303.8,
+       408.9
+      ],
+      "projected_px": [
+       309.8605552689152,
+       410.1624169721288
+      ],
+      "error_px": 6.190640255990883,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       307.6,
+       433.6
+      ],
+      "projected_px": [
+       311.5616730835078,
+       438.70142828981636
+      ],
+      "error_px": 6.4590575331644535,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       439.9,
+       432.8
+      ],
+      "projected_px": [
+       439.84757378046845,
+       436.3874370278675
+      ],
+      "error_px": 3.5878200815271146,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       512.5,
+       420.3
+      ],
+      "projected_px": [
+       506.5496205052568,
+       424.0271560494708
+      ],
+      "error_px": 7.021303892338436,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       482.2,
+       408.9
+      ],
+      "projected_px": [
+       478.01575793225294,
+       408.74409685265067
+      ],
+      "error_px": 4.187145504142116,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       478.5,
+       433.2
+      ],
+      "projected_px": [
+       476.83086676558247,
+       437.29315002272875
+      ],
+      "error_px": 4.420393971446619,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       392.3,
+       418.1
+      ],
+      "projected_px": [
+       393.89046818778684,
+       422.1693281975177
+      ],
+      "error_px": 4.369098423642385,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       392.5,
+       439.9
+      ],
+      "projected_px": [
+       393.95877846043174,
+       441.4454795726462
+      ],
+      "error_px": 2.1252156846038908,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       393.4,
+       523.0
+      ],
+      "projected_px": [
+       394.33921811258506,
+       531.006806992365
+      ],
+      "error_px": 8.061705084905608,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       353.8,
+       540.1
+      ],
+      "projected_px": [
+       359.48565716064525,
+       537.7767835736269
+      ],
+      "error_px": 6.14198924715491,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       434.6,
+       540.0
+      ],
+      "projected_px": [
+       434.2667426923895,
+       540.1712118779528
+      ],
+      "error_px": 0.37466510409688575,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       375.8,
+       545.4
+      ],
+      "projected_px": [
+       377.08523473847197,
+       559.6670361864445
+      ],
+      "error_px": 14.324808895000782,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       412.4,
+       545.2
+      ],
+      "projected_px": [
+       412.7939115792645,
+       559.3624668040452
+      ],
+      "error_px": 14.167943827809298,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       394.1,
+       546.7
+      ],
+      "projected_px": [
+       394.7610364197456,
+       544.6495796214531
+      ],
+      "error_px": 2.1543427946802525,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       330.3,
+       584.5
+      ],
+      "projected_px": [
+       324.815918546222,
+       583.0982903011403
+      ],
+      "error_px": 5.660383332562308,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       463.2,
+       583.5
+      ],
+      "projected_px": [
+       456.6836028486946,
+       581.8033229129406
+      ],
+      "error_px": 6.7336576220723705,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       377.3,
+       575.6
+      ],
+      "projected_px": [
+       374.0750309355305,
+       573.6605642697227
+      ],
+      "error_px": 3.7632215479109963,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       395.9,
+       579.2
+      ],
+      "projected_px": [
+       394.97199581264925,
+       576.4557993308485
+      ],
+      "error_px": 2.8968653894014467,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       414.7,
+       575.3
+      ],
+      "projected_px": [
+       409.7428388114111,
+       573.381330758065
+      ],
+      "error_px": 5.315518667975792,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       396.0,
+       594.9
+      ],
+      "projected_px": [
+       395.22227119920876,
+       590.4046764711902
+      ],
+      "error_px": 4.562104307909984,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       396.2,
+       620.8
+      ],
+      "projected_px": [
+       395.4928809010876,
+       616.945148296374
+      ],
+      "error_px": 3.91917071291807,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       394.2,
+       697.6
+      ],
+      "projected_px": [
+       396.48578346107416,
+       692.2055859257872
+      ],
+      "error_px": 5.858712250570561,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       360.0,
+       381.0
+      ],
+      "projected_px": [
+       361.5953198540684,
+       373.01599547570305
+      ],
+      "error_px": 8.141828644768877,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       363.0,
+       393.0
+      ],
+      "projected_px": [
+       362.4038794785029,
+       383.4558805051501
+      ],
+      "error_px": 9.562718055454933,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       298.0,
+       358.0
+      ],
+      "projected_px": [
+       307.01627354167846,
+       363.8497850324275
+      ],
+      "error_px": 10.74770549950007,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       300.0,
+       380.0
+      ],
+      "projected_px": [
+       308.006236731574,
+       370.91372431169617
+      ],
+      "error_px": 12.110335770979518,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       272.0,
+       377.0
+      ],
+      "projected_px": [
+       256.20024025246835,
+       379.53139625234826
+      ],
+      "error_px": 16.0012616710722,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       431.0,
+       377.0
+      ],
+      "projected_px": [
+       424.88938672438593,
+       372.4761425166532
+      ],
+      "error_px": 7.602952132806278,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       427.0,
+       392.0
+      ],
+      "projected_px": [
+       424.4648560344301,
+       382.9263383436162
+      ],
+      "error_px": 9.42116185938313,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       485.0,
+       356.0
+      ],
+      "projected_px": [
+       479.506030799687,
+       362.3785712130909
+      ],
+      "error_px": 8.4184243356141,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       487.0,
+       381.0
+      ],
+      "projected_px": [
+       478.77748607029207,
+       369.45716813139734
+      ],
+      "error_px": 14.17203947465114,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       500.0,
+       360.0
+      ],
+      "projected_px": [
+       532.9933858107929,
+       365.08835110949667
+      ],
+      "error_px": 33.383451353527654,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       499.0,
+       384.0
+      ],
+      "projected_px": [
+       531.1934640224162,
+       377.18064984500506
+      ],
+      "error_px": 32.90779029802871,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       268.0,
+       634.0
+      ],
+      "projected_px": [
+       262.23077147345316,
+       613.2078873789394
+      ],
+      "error_px": 21.57767237304314,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_L",
+      "raw_name": "jaw_gonion_L",
+      "target_px": [
+       523.0,
+       635.0
+      ],
+      "projected_px": [
+       529.393687933049,
+       611.984579816911
+      ],
+      "error_px": 23.887000891475587,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       163.0,
+       438.0
+      ],
+      "projected_px": [
+       150.82462374309574,
+       444.3738146555241
+      ],
+      "error_px": 13.742827229510002,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       212.0,
+       541.0
+      ],
+      "projected_px": [
+       211.34723714186356,
+       540.7313704039188
+      ],
+      "error_px": 0.7058761993814354,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       622.0,
+       442.0
+      ],
+      "projected_px": [
+       643.801547949725,
+       440.16907534209344
+      ],
+      "error_px": 21.878294680049624,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 7.144789331855773
+   },
+   "perspective": {
+    "yaw": -0.20991163446515504,
+    "pitch": 2.1080595727720954,
+    "roll": -0.4946452026350417,
+    "scale": 2585.5371932878493,
+    "k": 0.2947206962293722,
+    "cx": 395.42550748598234,
+    "cy": 442.4248173354192,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 43,
+    "rms_weighted_px": 10.8258236422353,
+    "rms_px": 11.67500198766736,
+    "mean_px": 8.952816150095847,
+    "max_px": 33.590984844422415,
+    "cost": 1771.780718363235,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       392.3,
+       375.7
+      ],
+      "projected_px": [
+       393.5266613033483,
+       385.42497134645134
+      ],
+      "error_px": 9.802028649337442,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       309.5,
+       420.2
+      ],
+      "projected_px": [
+       310.84412353353616,
+       423.9010752511925
+      ],
+      "error_px": 3.9375914069892155,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       476.2,
+       420.0
+      ],
+      "projected_px": [
+       472.6071538201587,
+       424.3699712010691
+      ],
+      "error_px": 5.657313140544151,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       345.6,
+       431.8
+      ],
+      "projected_px": [
+       347.9555002904842,
+       434.67496432076734
+      ],
+      "error_px": 3.716692274611436,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       273.9,
+       420.4
+      ],
+      "projected_px": [
+       273.9021071677999,
+       424.9502997639125
+      ],
+      "error_px": 4.550300251809581,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       303.8,
+       408.9
+      ],
+      "projected_px": [
+       309.50964276825664,
+       409.96104637834844
+      ],
+      "error_px": 5.807395281717235,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       307.6,
+       433.6
+      ],
+      "projected_px": [
+       311.222295644912,
+       438.5864118081627
+      ],
+      "error_px": 6.163223869026059,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       439.9,
+       432.8
+      ],
+      "projected_px": [
+       439.84649911186733,
+       436.24230687416804
+      ],
+      "error_px": 3.442722608775709,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       512.5,
+       420.3
+      ],
+      "projected_px": [
+       505.20321375108347,
+       424.32397672374753
+      ],
+      "error_px": 8.332795343439034,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       482.2,
+       408.9
+      ],
+      "projected_px": [
+       478.15739095365507,
+       408.49567627240776
+      ],
+      "error_px": 4.062778061657301,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       478.5,
+       433.2
+      ],
+      "projected_px": [
+       476.95363194158455,
+       437.1342868355618
+      ],
+      "error_px": 4.22727655548611,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       392.3,
+       418.1
+      ],
+      "projected_px": [
+       393.8911370422924,
+       421.8900753396509
+      ],
+      "error_px": 4.110521641785213,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       392.5,
+       439.9
+      ],
+      "projected_px": [
+       394.02960841231777,
+       441.2115083316915
+      ],
+      "error_px": 2.0148836192518877,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       393.4,
+       523.0
+      ],
+      "projected_px": [
+       394.69635522211456,
+       531.4247372978593
+      ],
+      "error_px": 8.523892033563424,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       353.8,
+       540.1
+      ],
+      "projected_px": [
+       359.39902222888765,
+       538.072182355451
+      ],
+      "error_px": 5.954921856676394,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       434.6,
+       540.0
+      ],
+      "projected_px": [
+       434.5428810142216,
+       540.4368676320662
+      ],
+      "error_px": 0.44058586732154564,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       375.8,
+       545.4
+      ],
+      "projected_px": [
+       377.1048612658532,
+       560.0858716483583
+      ],
+      "error_px": 14.743727106643655,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       412.4,
+       545.2
+      ],
+      "projected_px": [
+       413.0156079060052,
+       559.7727608759664
+      ],
+      "error_px": 14.585757869991895,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       394.1,
+       546.7
+      ],
+      "projected_px": [
+       394.9130408107171,
+       545.0107872242338
+      ],
+      "error_px": 1.8746933513786699,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       330.3,
+       584.5
+      ],
+      "projected_px": [
+       324.53991432836796,
+       583.3965906035141
+      ],
+      "error_px": 5.86481877305635,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       463.2,
+       583.5
+      ],
+      "projected_px": [
+       456.80694373010806,
+       582.0728190652522
+      ],
+      "error_px": 6.550420894149625,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       377.3,
+       575.6
+      ],
+      "projected_px": [
+       374.104899348649,
+       574.2015127621103
+      ],
+      "error_px": 3.487754969432954,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       395.9,
+       579.2
+      ],
+      "projected_px": [
+       395.17427755694933,
+       577.0662156130024
+      ],
+      "error_px": 2.2538209499740955,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       414.7,
+       575.3
+      ],
+      "projected_px": [
+       410.01159847413203,
+       573.9347139626517
+      ],
+      "error_px": 4.883145997360627,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       396.0,
+       594.9
+      ],
+      "projected_px": [
+       395.3378971414555,
+       590.9743743109132
+      ],
+      "error_px": 3.9810698619982903,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       396.2,
+       620.8
+      ],
+      "projected_px": [
+       395.58502676126074,
+       617.6044340317617
+      ],
+      "error_px": 3.2542025047203254,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       394.2,
+       697.6
+      ],
+      "projected_px": [
+       396.35231710935057,
+       692.5527184932878
+      ],
+      "error_px": 5.48703194333718,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       360.0,
+       381.0
+      ],
+      "projected_px": [
+       361.52830953613767,
+       372.29486966158623
+      ],
+      "error_px": 8.838270433010132,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       363.0,
+       393.0
+      ],
+      "projected_px": [
+       362.3048933076762,
+       382.9004329418414
+      ],
+      "error_px": 10.123459293934825,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       298.0,
+       358.0
+      ],
+      "projected_px": [
+       306.6073906612876,
+       363.2001580287095
+      ],
+      "error_px": 10.056282490044346,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       300.0,
+       380.0
+      ],
+      "projected_px": [
+       307.61385247260966,
+       370.3778512563475
+      ],
+      "error_px": 12.270146532117586,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       272.0,
+       377.0
+      ],
+      "projected_px": [
+       255.71142804626675,
+       379.2883713268054
+      ],
+      "error_px": 16.448532445822963,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       431.0,
+       377.0
+      ],
+      "projected_px": [
+       425.2374394154089,
+       371.7343841027005
+      ],
+      "error_px": 7.8060114827596685,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       427.0,
+       392.0
+      ],
+      "projected_px": [
+       424.7118498051175,
+       382.3514564839055
+      ],
+      "error_px": 9.916149620508454,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       485.0,
+       356.0
+      ],
+      "projected_px": [
+       480.0606187516506,
+       361.67349766150704
+      ],
+      "error_px": 7.52237082519011,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       487.0,
+       381.0
+      ],
+      "projected_px": [
+       479.2246616897669,
+       368.86792179394604
+      ],
+      "error_px": 14.409830236209869,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       500.0,
+       360.0
+      ],
+      "projected_px": [
+       533.2580613603053,
+       364.7175859687327
+      ],
+      "error_px": 33.590984844422415,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       499.0,
+       384.0
+      ],
+      "projected_px": [
+       531.4266791065089,
+       376.85833273177434
+      ],
+      "error_px": 33.203808956903536,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       268.0,
+       634.0
+      ],
+      "projected_px": [
+       262.55522673476673,
+       611.9236828394594
+      ],
+      "error_px": 22.737839283506663,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_L",
+      "raw_name": "jaw_gonion_L",
+      "target_px": [
+       523.0,
+       635.0
+      ],
+      "projected_px": [
+       528.3106496206918,
+       611.437702253982
+      ],
+      "error_px": 24.15336155622563,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       163.0,
+       438.0
+      ],
+      "projected_px": [
+       154.94741030249727,
+       445.4182452217346
+      ],
+      "error_px": 10.948724263863584,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       212.0,
+       541.0
+      ],
+      "projected_px": [
+       213.33121495016846,
+       539.581262806704
+      ],
+      "error_px": 1.9454944017378855,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       622.0,
+       442.0
+      ],
+      "projected_px": [
+       635.2647734366619,
+       441.206914770036
+      ],
+      "error_px": 13.288461103828347,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ]
+   }
+  },
+  "threequarter": {
+   "view": "threequarter",
+   "image": "references/views/jay/ref_head_threequarter.png",
+   "width": 765,
+   "height": 735,
+   "yaw_prior": 28.0,
+   "orientation_note": "near side = R",
+   "selected": {
+    "yaw": 27.64364573073488,
+    "pitch": 4.710238706959211,
+    "roll": -2.1700752619108616,
+    "scale": 2646.2628518001134,
+    "k": 0.0,
+    "cx": 310.07829174325525,
+    "cy": 428.65189861993764,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 44,
+    "rms_weighted_px": 19.008630806111796,
+    "rms_px": 22.35046395875595,
+    "mean_px": 15.938364932970371,
+    "max_px": 85.81218687106629,
+    "cost": 4191.4274955798355,
+    "constraints": [
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       468.0,
+       351.0
+      ],
+      "projected_px": [
+       457.24997402210784,
+       339.1539305008922
+      ],
+      "error_px": 15.996637806209408,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       465.0,
+       364.0
+      ],
+      "projected_px": [
+       454.1205657892278,
+       349.9344295659412
+      ],
+      "error_px": 17.78207975412299,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       383.0,
+       320.0
+      ],
+      "projected_px": [
+       405.46039087895394,
+       329.9068448081305
+      ],
+      "error_px": 24.548212409211782,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       384.0,
+       336.0
+      ],
+      "projected_px": [
+       403.7090478675713,
+       337.20957008444276
+      ],
+      "error_px": 19.74612943428145,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_R",
+      "raw_name": "brow_outer_upper_R",
+      "target_px": [
+       342.0,
+       325.0
+      ],
+      "projected_px": [
+       347.8419226689852,
+       334.1860689594208
+      ],
+      "error_px": 10.886318174554608,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       344.0,
+       347.0
+      ],
+      "projected_px": [
+       349.21018011022994,
+       346.1723888734137
+      ],
+      "error_px": 5.275501583535459,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       512.0,
+       347.0
+      ],
+      "projected_px": [
+       512.6103254221869,
+       339.4367001774492
+      ],
+      "error_px": 7.587885168264235,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       507.0,
+       358.0
+      ],
+      "projected_px": [
+       508.4030204961159,
+       350.2114091805571
+      ],
+      "error_px": 7.913950559943599,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       560.0,
+       333.0
+      ],
+      "projected_px": [
+       556.3290906937834,
+       330.67745215382496
+      ],
+      "error_px": 4.343938723352317,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       560.0,
+       345.0
+      ],
+      "projected_px": [
+       553.07464941427,
+       337.9724999028035
+      ],
+      "error_px": 9.866419733184262,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       578.0,
+       335.0
+      ],
+      "projected_px": [
+       591.7008781979897,
+       335.44213393444596
+      ],
+      "error_px": 13.708010279108285,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       575.0,
+       346.0
+      ],
+      "projected_px": [
+       589.7277975446976,
+       347.39649998359687
+      ],
+      "error_px": 14.793857939083631,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_tail_L",
+      "raw_name": "brow_tail_L",
+      "target_px": [
+       585.0,
+       340.0
+      ],
+      "projected_px": [
+       591.4980207583994,
+       348.34606185918074
+      ],
+      "error_px": 10.577382584262581,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       403.0,
+       386.0
+      ],
+      "projected_px": [
+       393.83333397743405,
+       391.1593553536503
+      ],
+      "error_px": 10.518874161929363,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       428.0,
+       394.0
+      ],
+      "projected_px": [
+       430.3451045688656,
+       401.7961038529812
+      ],
+      "error_px": 8.141176249497551,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       345.0,
+       379.0
+      ],
+      "projected_px": [
+       357.760968158221,
+       392.1185177376869
+      ],
+      "error_px": 18.301306400613456,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       398.0,
+       371.0
+      ],
+      "projected_px": [
+       397.7628266417346,
+       376.8808582829764
+      ],
+      "error_px": 5.885638907232013,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       404.0,
+       400.0
+      ],
+      "projected_px": [
+       399.0944042197625,
+       405.07449827666625
+      ],
+      "error_px": 7.058002742913366,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       550.0,
+       391.0
+      ],
+      "projected_px": [
+       522.5466986928122,
+       395.15568631169594
+      ],
+      "error_px": 27.766049077685757,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       516.0,
+       400.0
+      ],
+      "projected_px": [
+       510.6529804512753,
+       404.52387467975103
+      ],
+      "error_px": 7.004003153378536,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       577.0,
+       386.0
+      ],
+      "projected_px": [
+       534.8798217065677,
+       397.3834088270083
+      ],
+      "error_px": 43.631312334071936,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       549.0,
+       380.0
+      ],
+      "projected_px": [
+       544.8553946601058,
+       377.6459521756963
+      ],
+      "error_px": 4.766476117908074,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       549.0,
+       403.0
+      ],
+      "projected_px": [
+       543.6476079211095,
+       405.81417938119426
+      ],
+      "error_px": 6.047123825068293,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       469.0,
+       402.0
+      ],
+      "projected_px": [
+       477.4762620534451,
+       389.0434798002143
+      ],
+      "error_px": 15.482843217126769,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       475.0,
+       446.0
+      ],
+      "projected_px": [
+       481.5458278410797,
+       407.566585898171
+      ],
+      "error_px": 38.986859089284444,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       486.0,
+       492.0
+      ],
+      "projected_px": [
+       498.0691648314177,
+       493.9298158417634
+      ],
+      "error_px": 12.222476382102403,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       451.0,
+       499.0
+      ],
+      "projected_px": [
+       453.57885444229873,
+       501.8806596558145
+      ],
+      "error_px": 3.866353616419638,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       521.0,
+       501.0
+      ],
+      "projected_px": [
+       517.0337636927684,
+       505.4459469508113
+      ],
+      "error_px": 5.957975724541879,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       473.0,
+       504.0
+      ],
+      "projected_px": [
+       469.58637391655253,
+       523.62569357967
+      ],
+      "error_px": 19.920358719679093,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       511.0,
+       506.0
+      ],
+      "projected_px": [
+       500.81907858677806,
+       523.7852240301506
+      ],
+      "error_px": 20.49305625388386,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       492.0,
+       511.0
+      ],
+      "projected_px": [
+       486.82444585464054,
+       508.8207721878044
+      ],
+      "error_px": 5.615638393717526,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       412.0,
+       553.0
+      ],
+      "projected_px": [
+       413.5623165070343,
+       547.3331693252416
+      ],
+      "error_px": 5.878248273468481,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       468.0,
+       544.0
+      ],
+      "projected_px": [
+       469.06686333240566,
+       537.1311667018911
+      ],
+      "error_px": 6.951191858037141,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       490.0,
+       540.0
+      ],
+      "projected_px": [
+       489.8236340509855,
+       539.8529955519201
+      ],
+      "error_px": 0.22959803075604746,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       510.0,
+       544.0
+      ],
+      "projected_px": [
+       501.19411778062135,
+       537.2008147292471
+      ],
+      "error_px": 11.125308175848081,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       523.0,
+       553.0
+      ],
+      "projected_px": [
+       528.8564233966318,
+       547.7598240035749
+      ],
+      "error_px": 7.858571083481206,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       490.0,
+       557.0
+      ],
+      "projected_px": [
+       485.1724482829078,
+       554.2148046647915
+      ],
+      "error_px": 5.573380359931237,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       492.0,
+       575.0
+      ],
+      "projected_px": [
+       484.0981583424126,
+       580.5604719768658
+      ],
+      "error_px": 9.662191790018086,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       460.0,
+       662.0
+      ],
+      "projected_px": [
+       472.5217747884807,
+       656.344140053804
+      ],
+      "error_px": 13.739854278136077,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       242.0,
+       640.0
+      ],
+      "projected_px": [
+       305.90778719475446,
+       582.7328527734725
+      ],
+      "error_px": 85.81218687106629,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       166.0,
+       370.0
+      ],
+      "projected_px": [
+       178.27722944766685,
+       313.27880199122626
+      ],
+      "error_px": 58.034685029395796,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       146.0,
+       388.0
+      ],
+      "projected_px": [
+       139.37658765979015,
+       423.2424373276368
+      ],
+      "error_px": 35.85943362381583,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus_R",
+      "target_px": [
+       213.0,
+       432.0
+      ],
+      "projected_px": [
+       192.65294773264355,
+       418.502296183069
+      ],
+      "error_px": 24.417013418928377,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       211.0,
+       506.0
+      ],
+      "projected_px": [
+       216.37037408671063,
+       516.1175936030377
+      ],
+      "error_px": 11.454545741645187,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 13.407596855882394
+   },
+   "orthographic": {
+    "yaw": 27.64364573073488,
+    "pitch": 4.710238706959211,
+    "roll": -2.1700752619108616,
+    "scale": 2646.2628518001134,
+    "k": 0.0,
+    "cx": 310.07829174325525,
+    "cy": 428.65189861993764,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 44,
+    "rms_weighted_px": 19.008630806111796,
+    "rms_px": 22.35046395875595,
+    "mean_px": 15.938364932970371,
+    "max_px": 85.81218687106629,
+    "cost": 4191.4274955798355,
+    "constraints": [
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       468.0,
+       351.0
+      ],
+      "projected_px": [
+       457.24997402210784,
+       339.1539305008922
+      ],
+      "error_px": 15.996637806209408,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       465.0,
+       364.0
+      ],
+      "projected_px": [
+       454.1205657892278,
+       349.9344295659412
+      ],
+      "error_px": 17.78207975412299,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       383.0,
+       320.0
+      ],
+      "projected_px": [
+       405.46039087895394,
+       329.9068448081305
+      ],
+      "error_px": 24.548212409211782,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       384.0,
+       336.0
+      ],
+      "projected_px": [
+       403.7090478675713,
+       337.20957008444276
+      ],
+      "error_px": 19.74612943428145,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_R",
+      "raw_name": "brow_outer_upper_R",
+      "target_px": [
+       342.0,
+       325.0
+      ],
+      "projected_px": [
+       347.8419226689852,
+       334.1860689594208
+      ],
+      "error_px": 10.886318174554608,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       344.0,
+       347.0
+      ],
+      "projected_px": [
+       349.21018011022994,
+       346.1723888734137
+      ],
+      "error_px": 5.275501583535459,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       512.0,
+       347.0
+      ],
+      "projected_px": [
+       512.6103254221869,
+       339.4367001774492
+      ],
+      "error_px": 7.587885168264235,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       507.0,
+       358.0
+      ],
+      "projected_px": [
+       508.4030204961159,
+       350.2114091805571
+      ],
+      "error_px": 7.913950559943599,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       560.0,
+       333.0
+      ],
+      "projected_px": [
+       556.3290906937834,
+       330.67745215382496
+      ],
+      "error_px": 4.343938723352317,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       560.0,
+       345.0
+      ],
+      "projected_px": [
+       553.07464941427,
+       337.9724999028035
+      ],
+      "error_px": 9.866419733184262,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       578.0,
+       335.0
+      ],
+      "projected_px": [
+       591.7008781979897,
+       335.44213393444596
+      ],
+      "error_px": 13.708010279108285,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       575.0,
+       346.0
+      ],
+      "projected_px": [
+       589.7277975446976,
+       347.39649998359687
+      ],
+      "error_px": 14.793857939083631,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_tail_L",
+      "raw_name": "brow_tail_L",
+      "target_px": [
+       585.0,
+       340.0
+      ],
+      "projected_px": [
+       591.4980207583994,
+       348.34606185918074
+      ],
+      "error_px": 10.577382584262581,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       403.0,
+       386.0
+      ],
+      "projected_px": [
+       393.83333397743405,
+       391.1593553536503
+      ],
+      "error_px": 10.518874161929363,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       428.0,
+       394.0
+      ],
+      "projected_px": [
+       430.3451045688656,
+       401.7961038529812
+      ],
+      "error_px": 8.141176249497551,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       345.0,
+       379.0
+      ],
+      "projected_px": [
+       357.760968158221,
+       392.1185177376869
+      ],
+      "error_px": 18.301306400613456,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       398.0,
+       371.0
+      ],
+      "projected_px": [
+       397.7628266417346,
+       376.8808582829764
+      ],
+      "error_px": 5.885638907232013,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       404.0,
+       400.0
+      ],
+      "projected_px": [
+       399.0944042197625,
+       405.07449827666625
+      ],
+      "error_px": 7.058002742913366,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       550.0,
+       391.0
+      ],
+      "projected_px": [
+       522.5466986928122,
+       395.15568631169594
+      ],
+      "error_px": 27.766049077685757,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       516.0,
+       400.0
+      ],
+      "projected_px": [
+       510.6529804512753,
+       404.52387467975103
+      ],
+      "error_px": 7.004003153378536,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       577.0,
+       386.0
+      ],
+      "projected_px": [
+       534.8798217065677,
+       397.3834088270083
+      ],
+      "error_px": 43.631312334071936,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       549.0,
+       380.0
+      ],
+      "projected_px": [
+       544.8553946601058,
+       377.6459521756963
+      ],
+      "error_px": 4.766476117908074,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       549.0,
+       403.0
+      ],
+      "projected_px": [
+       543.6476079211095,
+       405.81417938119426
+      ],
+      "error_px": 6.047123825068293,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       469.0,
+       402.0
+      ],
+      "projected_px": [
+       477.4762620534451,
+       389.0434798002143
+      ],
+      "error_px": 15.482843217126769,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       475.0,
+       446.0
+      ],
+      "projected_px": [
+       481.5458278410797,
+       407.566585898171
+      ],
+      "error_px": 38.986859089284444,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       486.0,
+       492.0
+      ],
+      "projected_px": [
+       498.0691648314177,
+       493.9298158417634
+      ],
+      "error_px": 12.222476382102403,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       451.0,
+       499.0
+      ],
+      "projected_px": [
+       453.57885444229873,
+       501.8806596558145
+      ],
+      "error_px": 3.866353616419638,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       521.0,
+       501.0
+      ],
+      "projected_px": [
+       517.0337636927684,
+       505.4459469508113
+      ],
+      "error_px": 5.957975724541879,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       473.0,
+       504.0
+      ],
+      "projected_px": [
+       469.58637391655253,
+       523.62569357967
+      ],
+      "error_px": 19.920358719679093,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       511.0,
+       506.0
+      ],
+      "projected_px": [
+       500.81907858677806,
+       523.7852240301506
+      ],
+      "error_px": 20.49305625388386,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       492.0,
+       511.0
+      ],
+      "projected_px": [
+       486.82444585464054,
+       508.8207721878044
+      ],
+      "error_px": 5.615638393717526,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       412.0,
+       553.0
+      ],
+      "projected_px": [
+       413.5623165070343,
+       547.3331693252416
+      ],
+      "error_px": 5.878248273468481,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       468.0,
+       544.0
+      ],
+      "projected_px": [
+       469.06686333240566,
+       537.1311667018911
+      ],
+      "error_px": 6.951191858037141,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       490.0,
+       540.0
+      ],
+      "projected_px": [
+       489.8236340509855,
+       539.8529955519201
+      ],
+      "error_px": 0.22959803075604746,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       510.0,
+       544.0
+      ],
+      "projected_px": [
+       501.19411778062135,
+       537.2008147292471
+      ],
+      "error_px": 11.125308175848081,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       523.0,
+       553.0
+      ],
+      "projected_px": [
+       528.8564233966318,
+       547.7598240035749
+      ],
+      "error_px": 7.858571083481206,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       490.0,
+       557.0
+      ],
+      "projected_px": [
+       485.1724482829078,
+       554.2148046647915
+      ],
+      "error_px": 5.573380359931237,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       492.0,
+       575.0
+      ],
+      "projected_px": [
+       484.0981583424126,
+       580.5604719768658
+      ],
+      "error_px": 9.662191790018086,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       460.0,
+       662.0
+      ],
+      "projected_px": [
+       472.5217747884807,
+       656.344140053804
+      ],
+      "error_px": 13.739854278136077,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       242.0,
+       640.0
+      ],
+      "projected_px": [
+       305.90778719475446,
+       582.7328527734725
+      ],
+      "error_px": 85.81218687106629,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       166.0,
+       370.0
+      ],
+      "projected_px": [
+       178.27722944766685,
+       313.27880199122626
+      ],
+      "error_px": 58.034685029395796,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       146.0,
+       388.0
+      ],
+      "projected_px": [
+       139.37658765979015,
+       423.2424373276368
+      ],
+      "error_px": 35.85943362381583,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus_R",
+      "target_px": [
+       213.0,
+       432.0
+      ],
+      "projected_px": [
+       192.65294773264355,
+       418.502296183069
+      ],
+      "error_px": 24.417013418928377,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       211.0,
+       506.0
+      ],
+      "projected_px": [
+       216.37037408671063,
+       516.1175936030377
+      ],
+      "error_px": 11.454545741645187,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 13.407596855882394
+   },
+   "perspective": {
+    "yaw": 27.452617610927106,
+    "pitch": 4.762843438916751,
+    "roll": -2.1495876263139433,
+    "scale": 2609.307107796301,
+    "k": 0.1355181732570625,
+    "cx": 310.7603025292842,
+    "cy": 428.80173576262337,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 44,
+    "rms_weighted_px": 18.96720542012028,
+    "rms_px": 22.31609798075951,
+    "mean_px": 15.886106494254324,
+    "max_px": 85.61017428813359,
+    "cost": 4185.440870175864,
+    "constraints": [
+     {
+      "name": "brow_inner_upper_R",
+      "raw_name": "brow_inner_upper_R",
+      "target_px": [
+       468.0,
+       351.0
+      ],
+      "projected_px": [
+       457.35120389855376,
+       338.68095320710074
+      ],
+      "error_px": 16.283604401231873,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_R",
+      "raw_name": "brow_inner_lower_R",
+      "target_px": [
+       465.0,
+       364.0
+      ],
+      "projected_px": [
+       454.1787687145552,
+       349.5397727136093
+      ],
+      "error_px": 18.06093075417676,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper_R",
+      "target_px": [
+       383.0,
+       320.0
+      ],
+      "projected_px": [
+       405.38178547143764,
+       329.29148298801255
+      ],
+      "error_px": 24.233777604946024,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower_R",
+      "target_px": [
+       384.0,
+       336.0
+      ],
+      "projected_px": [
+       403.61374612568585,
+       336.6583798026527
+      ],
+      "error_px": 19.624793019224374,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_R",
+      "raw_name": "brow_outer_upper_R",
+      "target_px": [
+       342.0,
+       325.0
+      ],
+      "projected_px": [
+       347.4776141842806,
+       333.5709011534136
+      ],
+      "error_px": 10.171755194331933,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower_R",
+      "target_px": [
+       344.0,
+       347.0
+      ],
+      "projected_px": [
+       348.8535383817939,
+       345.62407868284663
+      ],
+      "error_px": 5.044798736772715,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_upper_L",
+      "raw_name": "brow_inner_upper_L",
+      "target_px": [
+       512.0,
+       347.0
+      ],
+      "projected_px": [
+       512.7273768807773,
+       339.1264503554495
+      ],
+      "error_px": 7.907076648919675,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_inner_lower_L",
+      "raw_name": "brow_inner_lower_L",
+      "target_px": [
+       507.0,
+       358.0
+      ],
+      "projected_px": [
+       508.4625892534864,
+       349.9602557020815
+      ],
+      "error_px": 8.171698458724903,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_L",
+      "raw_name": "brow_peak_upper_L",
+      "target_px": [
+       560.0,
+       333.0
+      ],
+      "projected_px": [
+       556.249124789295,
+       330.54165231021415
+      ],
+      "error_px": 4.4847004593569615,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_L",
+      "raw_name": "brow_peak_lower_L",
+      "target_px": [
+       560.0,
+       345.0
+      ],
+      "projected_px": [
+       552.9514175220877,
+       337.86618593675547
+      ],
+      "error_px": 10.028649861116788,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_upper_L",
+      "raw_name": "brow_outer_upper_L",
+      "target_px": [
+       578.0,
+       335.0
+      ],
+      "projected_px": [
+       591.139373742009,
+       335.5692178747333
+      ],
+      "error_px": 13.151697659279973,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_L",
+      "raw_name": "brow_outer_lower_L",
+      "target_px": [
+       575.0,
+       346.0
+      ],
+      "projected_px": [
+       589.173146742681,
+       347.5025963897825
+      ],
+      "error_px": 14.252574662149827,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "brow_tail_L",
+      "raw_name": "brow_tail_L",
+      "target_px": [
+       585.0,
+       340.0
+      ],
+      "projected_px": [
+       590.4509927630604,
+       348.6679651536889
+      ],
+      "error_px": 10.239479577034272,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center_R",
+      "target_px": [
+       403.0,
+       386.0
+      ],
+      "projected_px": [
+       393.6656714346167,
+       390.92102190992364
+      ],
+      "error_px": 10.55206834722366,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner_R",
+      "target_px": [
+       428.0,
+       394.0
+      ],
+      "projected_px": [
+       430.27518300553163,
+       401.61617351928925
+      ],
+      "error_px": 7.948745610760399,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer_R",
+      "target_px": [
+       345.0,
+       379.0
+      ],
+      "projected_px": [
+       357.46197952119024,
+       391.8539471191703
+      ],
+      "error_px": 17.90320893384735,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid_R",
+      "target_px": [
+       398.0,
+       371.0
+      ],
+      "projected_px": [
+       397.62083605391035,
+       376.5606046526966
+      ],
+      "error_px": 5.573516789389395,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid_R",
+      "target_px": [
+       404.0,
+       400.0
+      ],
+      "projected_px": [
+       398.95503375419355,
+       404.864393160666
+      ],
+      "error_px": 7.008138500547814,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_L",
+      "raw_name": "eye_center_L",
+      "target_px": [
+       550.0,
+       391.0
+      ],
+      "projected_px": [
+       522.0690812575441,
+       395.19001453005114
+      ],
+      "error_px": 28.24344956905431,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_L",
+      "raw_name": "eye_inner_L",
+      "target_px": [
+       516.0,
+       400.0
+      ],
+      "projected_px": [
+       510.52807915065364,
+       404.44364746171607
+      ],
+      "error_px": 7.048965920298315,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_L",
+      "raw_name": "eye_outer_L",
+      "target_px": [
+       577.0,
+       386.0
+      ],
+      "projected_px": [
+       533.9978712822647,
+       397.5274400489298
+      ],
+      "error_px": 44.52038800749998,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_L",
+      "raw_name": "eye_upper_lid_L",
+      "target_px": [
+       549.0,
+       380.0
+      ],
+      "projected_px": [
+       544.6135887506543,
+       377.6049632692527
+      ],
+      "error_px": 4.997679920724689,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_L",
+      "raw_name": "eye_lower_lid_L",
+      "target_px": [
+       549.0,
+       403.0
+      ],
+      "projected_px": [
+       543.4128556378981,
+       405.7685998848046
+      ],
+      "error_px": 6.235489350893532,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       469.0,
+       402.0
+      ],
+      "projected_px": [
+       477.5044471894448,
+       388.85236676590097
+      ],
+      "error_px": 15.658412488385956,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       475.0,
+       446.0
+      ],
+      "projected_px": [
+       481.62713207140143,
+       407.4072322225906
+      ],
+      "error_px": 39.15763787836092,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       486.0,
+       492.0
+      ],
+      "projected_px": [
+       498.4014099980817,
+       494.11090146431366
+      ],
+      "error_px": 12.57978040080837,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_R",
+      "raw_name": "nose_alar_R",
+      "target_px": [
+       451.0,
+       499.0
+      ],
+      "projected_px": [
+       453.66201182171346,
+       502.06432536413917
+      ],
+      "error_px": 4.059112818861883,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_L",
+      "raw_name": "nose_alar_L",
+      "target_px": [
+       521.0,
+       501.0
+      ],
+      "projected_px": [
+       517.1015306548093,
+       505.52959337396686
+      ],
+      "error_px": 5.976226181201341,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom_R",
+      "target_px": [
+       473.0,
+       504.0
+      ],
+      "projected_px": [
+       469.703358847391,
+       523.8745265246849
+      ],
+      "error_px": 20.146082682980346,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_L",
+      "raw_name": "nostril_bottom_L",
+      "target_px": [
+       511.0,
+       506.0
+      ],
+      "projected_px": [
+       500.9487784476044,
+       523.9698628949878
+      ],
+      "error_px": 20.589876812647578,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       492.0,
+       511.0
+      ],
+      "projected_px": [
+       486.97826406930017,
+       508.9974881707412
+      ],
+      "error_px": 5.406282029639523,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner_R",
+      "target_px": [
+       412.0,
+       553.0
+      ],
+      "projected_px": [
+       413.47471057795724,
+       547.695093407345
+      ],
+      "error_px": 5.506069854763343,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_R",
+      "raw_name": "cupid_bow_R",
+      "target_px": [
+       468.0,
+       544.0
+      ],
+      "projected_px": [
+       469.20874453933254,
+       537.4590399451214
+      ],
+      "error_px": 6.651708186690381,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       490.0,
+       540.0
+      ],
+      "projected_px": [
+       490.02191597428794,
+       540.1698930550676
+      ],
+      "error_px": 0.17130078834962492,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "cupid_bow_L",
+      "raw_name": "cupid_bow_L",
+      "target_px": [
+       510.0,
+       544.0
+      ],
+      "projected_px": [
+       501.3728690095238,
+       537.4613854453922
+      ],
+      "error_px": 10.825011289627513,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_L",
+      "raw_name": "mouth_corner_L",
+      "target_px": [
+       523.0,
+       553.0
+      ],
+      "projected_px": [
+       528.759222049927,
+       547.8093477904022
+      ],
+      "error_px": 7.753161225033808,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       490.0,
+       557.0
+      ],
+      "projected_px": [
+       485.30131553529753,
+       554.5359463530868
+      ],
+      "error_px": 5.305581596177967,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       492.0,
+       575.0
+      ],
+      "projected_px": [
+       484.2111197155432,
+       580.9579821090299
+      ],
+      "error_px": 9.806335039000063,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       460.0,
+       662.0
+      ],
+      "projected_px": [
+       472.48193299012235,
+       656.7526126165566
+      ],
+      "error_px": 13.54007849023874,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "jaw_gonion_R",
+      "raw_name": "jaw_gonion_R",
+      "target_px": [
+       242.0,
+       640.0
+      ],
+      "projected_px": [
+       305.63158307019756,
+       582.7276368775903
+      ],
+      "error_px": 85.61017428813359,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       166.0,
+       370.0
+      ],
+      "projected_px": [
+       179.5284588163755,
+       314.18009389641537
+      ],
+      "error_px": 57.43588699897802,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       146.0,
+       388.0
+      ],
+      "projected_px": [
+       140.05740724901818,
+       423.24279410977033
+      ],
+      "error_px": 35.74029861749457,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus_R",
+      "target_px": [
+       213.0,
+       432.0
+      ],
+      "projected_px": [
+       193.06089012931506,
+       418.51599498553946
+      ],
+      "error_px": 24.070448555547166,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       211.0,
+       506.0
+      ],
+      "projected_px": [
+       216.57957025561453,
+       515.840246605213
+      ],
+      "error_px": 11.312031536764042,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ]
+   }
+  },
+  "side": {
+   "view": "side",
+   "image": "references/views/jay/ref_head_side.png",
+   "width": 735,
+   "height": 780,
+   "yaw_prior": 90.0,
+   "orientation_note": "faces right (camera at subject right side)",
+   "selected": {
+    "yaw": 85.00018111066369,
+    "pitch": -2.517155569641898,
+    "roll": 0.9305459417546994,
+    "scale": 2644.239107956977,
+    "k": 0.0,
+    "cx": 206.6805367598114,
+    "cy": 401.36179272334255,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 28,
+    "rms_weighted_px": 26.591821417429,
+    "rms_px": 22.596169663533182,
+    "mean_px": 16.392245234623566,
+    "max_px": 81.44651107521103,
+    "cost": 2687.6552195820914,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       578.0,
+       373.0
+      ],
+      "projected_px": [
+       582.145710418406,
+       366.8738871250752
+      ],
+      "error_px": 7.397038179541813,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper",
+      "target_px": [
+       556.0,
+       358.0
+      ],
+      "projected_px": [
+       574.396702877588,
+       347.9020025844
+      ],
+      "error_px": 20.985905474191963,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower",
+      "target_px": [
+       558.0,
+       373.0
+      ],
+      "projected_px": [
+       568.403270871634,
+       354.5201892856284
+      ],
+      "error_px": 21.206872680043897,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower",
+      "target_px": [
+       524.0,
+       386.0
+      ],
+      "projected_px": [
+       543.9131543242938,
+       363.7073043138823
+      ],
+      "error_px": 29.891436835605507,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center",
+      "target_px": [
+       544.0,
+       402.0
+      ],
+      "projected_px": [
+       537.7861146813505,
+       405.1533514293633
+      ],
+      "error_px": 6.968213256667439,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer",
+      "target_px": [
+       517.0,
+       404.0
+      ],
+      "projected_px": [
+       526.5905622452983,
+       406.9398364083412
+      ],
+      "error_px": 10.03102797766759,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner",
+      "target_px": [
+       551.0,
+       412.0
+      ],
+      "projected_px": [
+       548.7928983026658,
+       414.98875949903885
+      ],
+      "error_px": 3.715370943185965,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid",
+      "target_px": [
+       540.0,
+       389.0
+      ],
+      "projected_px": [
+       549.4771868646376,
+       392.17554899611497
+      ],
+      "error_px": 9.995057893478458,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid",
+      "target_px": [
+       542.0,
+       414.0
+      ],
+      "projected_px": [
+       547.0068899625128,
+       420.1282737939123
+      ],
+      "error_px": 7.913576106278588,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       573.0,
+       400.0
+      ],
+      "projected_px": [
+       568.8270454250724,
+       401.8435739566959
+      ],
+      "error_px": 4.562051601880107,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       598.0,
+       448.0
+      ],
+      "projected_px": [
+       575.7334794551014,
+       421.2093101240976
+      ],
+      "error_px": 34.835886686047935,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       616.0,
+       501.0
+      ],
+      "projected_px": [
+       602.6887882571374,
+       510.9182420772392
+      ],
+      "error_px": 16.599996505000885,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_anterior_R",
+      "raw_name": "nostril_anterior",
+      "target_px": [
+       601.0,
+       518.0
+      ],
+      "projected_px": [
+       586.7299715028539,
+       516.0520696429332
+      ],
+      "error_px": 14.402365985675534,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_posterior_R",
+      "raw_name": "nostril_posterior",
+      "target_px": [
+       571.0,
+       518.0
+      ],
+      "projected_px": [
+       561.8484437895474,
+       527.803778260451
+      ],
+      "error_px": 13.411377604599961,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_top_R",
+      "raw_name": "nostril_top",
+      "target_px": [
+       586.0,
+       508.0
+      ],
+      "projected_px": [
+       581.7910603813,
+       512.0234872622596
+      ],
+      "error_px": 5.8226817243798825,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom",
+      "target_px": [
+       585.0,
+       520.0
+      ],
+      "projected_px": [
+       570.7044190473459,
+       538.1764040842872
+      ],
+      "error_px": 23.124560540887682,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_base_R",
+      "raw_name": "nose_alar_base",
+      "target_px": [
+       565.0,
+       526.0
+      ],
+      "projected_px": [
+       555.4844602742323,
+       526.1179633242336
+      ],
+      "error_px": 9.51627088824855,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       583.0,
+       525.0
+      ],
+      "projected_px": [
+       577.1710881576406,
+       523.0333525852564
+      ],
+      "error_px": 6.151740836536875,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner",
+      "target_px": [
+       528.0,
+       568.0
+      ],
+      "projected_px": [
+       542.6284650533057,
+       561.8042054779132
+      ],
+      "error_px": 15.886467813069936,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       581.0,
+       557.0
+      ],
+      "projected_px": [
+       580.5683681595701,
+       554.5688438875785
+      ],
+      "error_px": 2.4691751838695555,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       571.0,
+       574.0
+      ],
+      "projected_px": [
+       569.2146302647609,
+       567.726911397927
+      ],
+      "error_px": 6.522207118833787,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       557.0,
+       592.0
+      ],
+      "projected_px": [
+       564.3496555744057,
+       593.6385617511355
+      ],
+      "error_px": 7.530094400117231,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_pogonion",
+      "raw_name": "chin_pogonion",
+      "target_px": [
+       555.0,
+       622.0
+      ],
+      "projected_px": [
+       557.3582776875328,
+       623.5105173042323
+      ],
+      "error_px": 2.8005599757727317,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       516.0,
+       671.0
+      ],
+      "projected_px": [
+       532.1921547004986,
+       666.1550183776337
+      ],
+      "error_px": 16.901470964562378,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top",
+      "target_px": [
+       297.0,
+       371.0
+      ],
+      "projected_px": [
+       255.46232254140844,
+       300.9417705214406
+      ],
+      "error_px": 81.44651107521103,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer",
+      "target_px": [
+       247.0,
+       405.0
+      ],
+      "projected_px": [
+       281.8356667999343,
+       418.04631522824934
+      ],
+      "error_px": 37.198521777496694,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus",
+      "target_px": [
+       318.0,
+       436.0
+      ],
+      "projected_px": [
+       316.7177125245603,
+       414.67375382913434
+      ],
+      "error_px": 21.36476156922964,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe",
+      "target_px": [
+       311.0,
+       506.0
+      ],
+      "projected_px": [
+       329.98244703134264,
+       513.2830834960639
+      ],
+      "error_px": 20.33166497137821,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 13.554990799959917
+   },
+   "orthographic": {
+    "yaw": 85.00018111066369,
+    "pitch": -2.517155569641898,
+    "roll": 0.9305459417546994,
+    "scale": 2644.239107956977,
+    "k": 0.0,
+    "cx": 206.6805367598114,
+    "cy": 401.36179272334255,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 28,
+    "rms_weighted_px": 26.591821417429,
+    "rms_px": 22.596169663533182,
+    "mean_px": 16.392245234623566,
+    "max_px": 81.44651107521103,
+    "cost": 2687.6552195820914,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       578.0,
+       373.0
+      ],
+      "projected_px": [
+       582.145710418406,
+       366.8738871250752
+      ],
+      "error_px": 7.397038179541813,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper",
+      "target_px": [
+       556.0,
+       358.0
+      ],
+      "projected_px": [
+       574.396702877588,
+       347.9020025844
+      ],
+      "error_px": 20.985905474191963,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower",
+      "target_px": [
+       558.0,
+       373.0
+      ],
+      "projected_px": [
+       568.403270871634,
+       354.5201892856284
+      ],
+      "error_px": 21.206872680043897,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower",
+      "target_px": [
+       524.0,
+       386.0
+      ],
+      "projected_px": [
+       543.9131543242938,
+       363.7073043138823
+      ],
+      "error_px": 29.891436835605507,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center",
+      "target_px": [
+       544.0,
+       402.0
+      ],
+      "projected_px": [
+       537.7861146813505,
+       405.1533514293633
+      ],
+      "error_px": 6.968213256667439,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer",
+      "target_px": [
+       517.0,
+       404.0
+      ],
+      "projected_px": [
+       526.5905622452983,
+       406.9398364083412
+      ],
+      "error_px": 10.03102797766759,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner",
+      "target_px": [
+       551.0,
+       412.0
+      ],
+      "projected_px": [
+       548.7928983026658,
+       414.98875949903885
+      ],
+      "error_px": 3.715370943185965,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid",
+      "target_px": [
+       540.0,
+       389.0
+      ],
+      "projected_px": [
+       549.4771868646376,
+       392.17554899611497
+      ],
+      "error_px": 9.995057893478458,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid",
+      "target_px": [
+       542.0,
+       414.0
+      ],
+      "projected_px": [
+       547.0068899625128,
+       420.1282737939123
+      ],
+      "error_px": 7.913576106278588,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       573.0,
+       400.0
+      ],
+      "projected_px": [
+       568.8270454250724,
+       401.8435739566959
+      ],
+      "error_px": 4.562051601880107,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       598.0,
+       448.0
+      ],
+      "projected_px": [
+       575.7334794551014,
+       421.2093101240976
+      ],
+      "error_px": 34.835886686047935,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       616.0,
+       501.0
+      ],
+      "projected_px": [
+       602.6887882571374,
+       510.9182420772392
+      ],
+      "error_px": 16.599996505000885,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_anterior_R",
+      "raw_name": "nostril_anterior",
+      "target_px": [
+       601.0,
+       518.0
+      ],
+      "projected_px": [
+       586.7299715028539,
+       516.0520696429332
+      ],
+      "error_px": 14.402365985675534,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_posterior_R",
+      "raw_name": "nostril_posterior",
+      "target_px": [
+       571.0,
+       518.0
+      ],
+      "projected_px": [
+       561.8484437895474,
+       527.803778260451
+      ],
+      "error_px": 13.411377604599961,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_top_R",
+      "raw_name": "nostril_top",
+      "target_px": [
+       586.0,
+       508.0
+      ],
+      "projected_px": [
+       581.7910603813,
+       512.0234872622596
+      ],
+      "error_px": 5.8226817243798825,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom",
+      "target_px": [
+       585.0,
+       520.0
+      ],
+      "projected_px": [
+       570.7044190473459,
+       538.1764040842872
+      ],
+      "error_px": 23.124560540887682,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_base_R",
+      "raw_name": "nose_alar_base",
+      "target_px": [
+       565.0,
+       526.0
+      ],
+      "projected_px": [
+       555.4844602742323,
+       526.1179633242336
+      ],
+      "error_px": 9.51627088824855,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       583.0,
+       525.0
+      ],
+      "projected_px": [
+       577.1710881576406,
+       523.0333525852564
+      ],
+      "error_px": 6.151740836536875,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner",
+      "target_px": [
+       528.0,
+       568.0
+      ],
+      "projected_px": [
+       542.6284650533057,
+       561.8042054779132
+      ],
+      "error_px": 15.886467813069936,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       581.0,
+       557.0
+      ],
+      "projected_px": [
+       580.5683681595701,
+       554.5688438875785
+      ],
+      "error_px": 2.4691751838695555,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       571.0,
+       574.0
+      ],
+      "projected_px": [
+       569.2146302647609,
+       567.726911397927
+      ],
+      "error_px": 6.522207118833787,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       557.0,
+       592.0
+      ],
+      "projected_px": [
+       564.3496555744057,
+       593.6385617511355
+      ],
+      "error_px": 7.530094400117231,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_pogonion",
+      "raw_name": "chin_pogonion",
+      "target_px": [
+       555.0,
+       622.0
+      ],
+      "projected_px": [
+       557.3582776875328,
+       623.5105173042323
+      ],
+      "error_px": 2.8005599757727317,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       516.0,
+       671.0
+      ],
+      "projected_px": [
+       532.1921547004986,
+       666.1550183776337
+      ],
+      "error_px": 16.901470964562378,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top",
+      "target_px": [
+       297.0,
+       371.0
+      ],
+      "projected_px": [
+       255.46232254140844,
+       300.9417705214406
+      ],
+      "error_px": 81.44651107521103,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer",
+      "target_px": [
+       247.0,
+       405.0
+      ],
+      "projected_px": [
+       281.8356667999343,
+       418.04631522824934
+      ],
+      "error_px": 37.198521777496694,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus",
+      "target_px": [
+       318.0,
+       436.0
+      ],
+      "projected_px": [
+       316.7177125245603,
+       414.67375382913434
+      ],
+      "error_px": 21.36476156922964,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe",
+      "target_px": [
+       311.0,
+       506.0
+      ],
+      "projected_px": [
+       329.98244703134264,
+       513.2830834960639
+      ],
+      "error_px": 20.33166497137821,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 13.554990799959917
+   },
+   "perspective": {
+    "yaw": 85.00000000000001,
+    "pitch": -3.819978916948841,
+    "roll": 1.5722614058922886,
+    "scale": 2661.6766498807892,
+    "k": -0.29999999999999993,
+    "cx": 207.71914161802354,
+    "cy": 395.8592401533013,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 28,
+    "rms_weighted_px": 25.97634548405946,
+    "rms_px": 21.90678239385851,
+    "mean_px": 15.781225212048083,
+    "max_px": 80.18736269178537,
+    "cost": 2591.0670260895167,
+    "constraints": [
+     {
+      "name": "glabella",
+      "raw_name": "glabella",
+      "target_px": [
+       578.0,
+       373.0
+      ],
+      "projected_px": [
+       584.4847686477527,
+       366.3005248699887
+      ],
+      "error_px": 9.323904301981912,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_upper_R",
+      "raw_name": "brow_peak_upper",
+      "target_px": [
+       556.0,
+       358.0
+      ],
+      "projected_px": [
+       573.3247931452274,
+       349.597712443038
+      ],
+      "error_px": 19.25478885147271,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_peak_lower_R",
+      "raw_name": "brow_peak_lower",
+      "target_px": [
+       558.0,
+       373.0
+      ],
+      "projected_px": [
+       567.374714417035,
+       356.05461795338437
+      ],
+      "error_px": 19.365723407782284,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "brow_outer_lower_R",
+      "raw_name": "brow_outer_lower",
+      "target_px": [
+       524.0,
+       386.0
+      ],
+      "projected_px": [
+       541.0998002713343,
+       366.17275684709324
+      ],
+      "error_px": 26.18248919342873,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "eye_center_R",
+      "raw_name": "eye_center",
+      "target_px": [
+       544.0,
+       402.0
+      ],
+      "projected_px": [
+       536.7199415470781,
+       405.82899709973873
+      ],
+      "error_px": 8.225598450433118,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_outer_R",
+      "raw_name": "eye_outer",
+      "target_px": [
+       517.0,
+       404.0
+      ],
+      "projected_px": [
+       524.2884479056024,
+       408.23489121239385
+      ],
+      "error_px": 8.429458847013313,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_inner_R",
+      "raw_name": "eye_inner",
+      "target_px": [
+       551.0,
+       412.0
+      ],
+      "projected_px": [
+       548.9627554514183,
+       414.98696537360695
+      ],
+      "error_px": 3.615567382009753,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_upper_lid_R",
+      "raw_name": "eye_upper_lid",
+      "target_px": [
+       540.0,
+       389.0
+      ],
+      "projected_px": [
+       548.3715046361567,
+       393.12323916649837
+      ],
+      "error_px": 9.331837498442603,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "eye_lower_lid_R",
+      "raw_name": "eye_lower_lid",
+      "target_px": [
+       542.0,
+       414.0
+      ],
+      "projected_px": [
+       545.7391643804995,
+       420.8095492957448
+      ],
+      "error_px": 7.768610678594599,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_nasion",
+      "raw_name": "nose_nasion",
+      "target_px": [
+       573.0,
+       400.0
+      ],
+      "projected_px": [
+       570.884275988776,
+       401.1400393089172
+      ],
+      "error_px": 2.403326385979656,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_bridge_mid",
+      "raw_name": "nose_bridge_mid",
+      "target_px": [
+       598.0,
+       448.0
+      ],
+      "projected_px": [
+       577.6206093223518,
+       420.63114884185967
+      ],
+      "error_px": 34.12291866339474,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_tip",
+      "raw_name": "nose_tip",
+      "target_px": [
+       616.0,
+       501.0
+      ],
+      "projected_px": [
+       603.8045605019875,
+       510.89736580078534
+      ],
+      "error_px": 15.70625971847657,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_anterior_R",
+      "raw_name": "nostril_anterior",
+      "target_px": [
+       601.0,
+       518.0
+      ],
+      "projected_px": [
+       587.2737411521457,
+       515.9680693593033
+      ],
+      "error_px": 13.875839581333468,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_posterior_R",
+      "raw_name": "nostril_posterior",
+      "target_px": [
+       571.0,
+       518.0
+      ],
+      "projected_px": [
+       561.3216763172024,
+       527.6412015277784
+      ],
+      "error_px": 13.660992504508494,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_top_R",
+      "raw_name": "nostril_top",
+      "target_px": [
+       586.0,
+       508.0
+      ],
+      "projected_px": [
+       582.0317718403322,
+       511.95046042618395
+      ],
+      "error_px": 5.599372492166045,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nostril_bottom_R",
+      "raw_name": "nostril_bottom",
+      "target_px": [
+       585.0,
+       520.0
+      ],
+      "projected_px": [
+       570.8616817170778,
+       537.9826401626184
+      ],
+      "error_px": 22.87503860297134,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "nose_alar_base_R",
+      "raw_name": "nose_alar_base",
+      "target_px": [
+       565.0,
+       526.0
+      ],
+      "projected_px": [
+       554.90541358343,
+       525.8991065182314
+      ],
+      "error_px": 10.095090609611331,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "visible"
+     },
+     {
+      "name": "nose_subnasale",
+      "raw_name": "nose_subnasale",
+      "target_px": [
+       583.0,
+       525.0
+      ],
+      "projected_px": [
+       578.1949261130771,
+       522.743717124124
+      ],
+      "error_px": 5.308441152990118,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "mouth_corner_R",
+      "raw_name": "mouth_corner",
+      "target_px": [
+       528.0,
+       568.0
+      ],
+      "projected_px": [
+       540.6258588770937,
+       561.5418188676331
+      ],
+      "error_px": 14.181692985068683,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_upper_top_center",
+      "raw_name": "lip_upper_top_center",
+      "target_px": [
+       581.0,
+       557.0
+      ],
+      "projected_px": [
+       581.3253760405689,
+       554.433571616436
+      ],
+      "error_px": 2.58697201680639,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_seam_center",
+      "raw_name": "lip_seam_center",
+      "target_px": [
+       571.0,
+       574.0
+      ],
+      "projected_px": [
+       569.856944702771,
+       567.5123619786493
+      ],
+      "error_px": 6.587565749850109,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "lip_lower_bottom_center",
+      "raw_name": "lip_lower_bottom_center",
+      "target_px": [
+       557.0,
+       592.0
+      ],
+      "projected_px": [
+       564.767467260279,
+       593.4815100585015
+      ],
+      "error_px": 7.907491365341281,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_pogonion",
+      "raw_name": "chin_pogonion",
+      "target_px": [
+       555.0,
+       622.0
+      ],
+      "projected_px": [
+       557.512770799845,
+       623.4200431381585
+      ],
+      "error_px": 2.8862674177533916,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "chin_menton",
+      "raw_name": "chin_menton",
+      "target_px": [
+       516.0,
+       671.0
+      ],
+      "projected_px": [
+       531.9368793707064,
+       666.0293397522428
+      ],
+      "error_px": 16.694058445299646,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top",
+      "target_px": [
+       297.0,
+       371.0
+      ],
+      "projected_px": [
+       256.78598167447365,
+       301.6253225911777
+      ],
+      "error_px": 80.18736269178537,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer",
+      "target_px": [
+       247.0,
+       405.0
+      ],
+      "projected_px": [
+       280.94539257705543,
+       418.57336297582634
+      ],
+      "error_px": 36.55852649771245,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     },
+     {
+      "name": "ear_tragus_R",
+      "raw_name": "ear_tragus",
+      "target_px": [
+       318.0,
+       436.0
+      ],
+      "projected_px": [
+       315.63670151333145,
+       414.83016954683166
+      ],
+      "error_px": 21.301335665938502,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe",
+      "target_px": [
+       311.0,
+       506.0
+      ],
+      "projected_px": [
+       327.88210424711724,
+       511.7602747558534
+      ],
+      "error_px": 17.837774779199783,
+      "weight": 1.0,
+      "confidence": "high",
+      "status": "visible"
+     }
+    ]
+   }
+  },
+  "back": {
+   "view": "back",
+   "image": "references/views/jay/ref_head_back.png",
+   "width": 780,
+   "height": 720,
+   "yaw_prior": 180.0,
+   "orientation_note": "camera behind; +u = subject right (-X); calibrated from ear landmarks",
+   "selected": {
+    "yaw": 179.99680358799,
+    "pitch": -0.00394275350573003,
+    "roll": -0.8407288615321661,
+    "scale": 2593.496034896131,
+    "k": 0.0,
+    "cx": 378.6753889857031,
+    "cy": 463.8580800828421,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 6,
+    "rms_weighted_px": 36.831075655610476,
+    "rms_px": 52.52877949892641,
+    "mean_px": 41.54253648823681,
+    "max_px": 87.01294671026415,
+    "cost": 927.9657974127915,
+    "constraints": [
+     {
+      "name": "ear_top_L",
+      "raw_name": "ear_top_L",
+      "target_px": [
+       152.0,
+       429.0
+      ],
+      "projected_px": [
+       204.001095315814,
+       359.2351164183664
+      ],
+      "error_px": 87.01294671026415,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       146.0,
+       460.0
+      ],
+      "projected_px": [
+       140.46778079584908,
+       471.7267960247331
+      ],
+      "error_px": 12.96623285031056,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_L",
+      "raw_name": "ear_lobe_L",
+      "target_px": [
+       176.0,
+       566.0
+      ],
+      "projected_px": [
+       200.13776006848673,
+       565.9621198744599
+      ],
+      "error_px": 24.137789791688537,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       590.0,
+       431.0
+      ],
+      "projected_px": [
+       550.2114108833989,
+       354.15464063632857
+      ],
+      "error_px": 86.53520139007888,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       600.0,
+       455.0
+      ],
+      "projected_px": [
+       617.0219265415901,
+       464.73358499830346
+      ],
+      "error_px": 19.60838239392756,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       579.0,
+       563.0
+      ],
+      "projected_px": [
+       560.1476541181295,
+       560.6791416795015
+      ],
+      "error_px": 18.994665793151174,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 31.510965506254596
+   },
+   "orthographic": {
+    "yaw": 179.99680358799,
+    "pitch": -0.00394275350573003,
+    "roll": -0.8407288615321661,
+    "scale": 2593.496034896131,
+    "k": 0.0,
+    "cx": 378.6753889857031,
+    "cy": 463.8580800828421,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 6,
+    "rms_weighted_px": 36.831075655610476,
+    "rms_px": 52.52877949892641,
+    "mean_px": 41.54253648823681,
+    "max_px": 87.01294671026415,
+    "cost": 927.9657974127915,
+    "constraints": [
+     {
+      "name": "ear_top_L",
+      "raw_name": "ear_top_L",
+      "target_px": [
+       152.0,
+       429.0
+      ],
+      "projected_px": [
+       204.001095315814,
+       359.2351164183664
+      ],
+      "error_px": 87.01294671026415,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       146.0,
+       460.0
+      ],
+      "projected_px": [
+       140.46778079584908,
+       471.7267960247331
+      ],
+      "error_px": 12.96623285031056,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_L",
+      "raw_name": "ear_lobe_L",
+      "target_px": [
+       176.0,
+       566.0
+      ],
+      "projected_px": [
+       200.13776006848673,
+       565.9621198744599
+      ],
+      "error_px": 24.137789791688537,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       590.0,
+       431.0
+      ],
+      "projected_px": [
+       550.2114108833989,
+       354.15464063632857
+      ],
+      "error_px": 86.53520139007888,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       600.0,
+       455.0
+      ],
+      "projected_px": [
+       617.0219265415901,
+       464.73358499830346
+      ],
+      "error_px": 19.60838239392756,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       579.0,
+       563.0
+      ],
+      "projected_px": [
+       560.1476541181295,
+       560.6791416795015
+      ],
+      "error_px": 18.994665793151174,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ],
+    "selected_model": "orthographic",
+    "rms_iod_pct": 31.510965506254596
+   },
+   "perspective": {
+    "yaw": 179.9900000003605,
+    "pitch": -0.00999999882212017,
+    "roll": -0.8429177129654691,
+    "scale": 2590.4201047361485,
+    "k": -0.029104222756916417,
+    "cx": 378.64954511286896,
+    "cy": 463.8655303866793,
+    "target": [
+     0.0,
+     0.0,
+     1.43
+    ],
+    "n_points": 6,
+    "rms_weighted_px": 36.81241272831177,
+    "rms_px": 52.51583361167658,
+    "mean_px": 41.51189628652428,
+    "max_px": 87.00360858884105,
+    "cost": 927.5402727266994,
+    "constraints": [
+     {
+      "name": "ear_top_L",
+      "raw_name": "ear_top_L",
+      "target_px": [
+       152.0,
+       429.0
+      ],
+      "projected_px": [
+       204.06499898945526,
+       359.29444937662225
+      ],
+      "error_px": 87.00360858884105,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_L",
+      "raw_name": "ear_outer_L",
+      "target_px": [
+       146.0,
+       460.0
+      ],
+      "projected_px": [
+       140.48160132590786,
+       471.732189185648
+      ],
+      "error_px": 12.965222212289989,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_L",
+      "raw_name": "ear_lobe_L",
+      "target_px": [
+       176.0,
+       566.0
+      ],
+      "projected_px": [
+       200.06531731296158,
+       565.9996493229611
+      ],
+      "error_px": 24.065317315516594,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_top_R",
+      "raw_name": "ear_top_R",
+      "target_px": [
+       590.0,
+       431.0
+      ],
+      "projected_px": [
+       550.1034941961956,
+       354.20335445496846
+      ],
+      "error_px": 86.5416428219514,
+      "weight": 0.15,
+      "confidence": "low",
+      "status": "occluded-approx"
+     },
+     {
+      "name": "ear_outer_R",
+      "raw_name": "ear_outer_R",
+      "target_px": [
+       600.0,
+       455.0
+      ],
+      "projected_px": [
+       616.9787973950317,
+       464.72161508835626
+      ],
+      "error_px": 19.565003473234867,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     },
+     {
+      "name": "ear_lobe_R",
+      "raw_name": "ear_lobe_R",
+      "target_px": [
+       579.0,
+       563.0
+      ],
+      "projected_px": [
+       560.2095497460455,
+       560.70087764381
+      ],
+      "error_px": 18.930583307311807,
+      "weight": 0.55,
+      "confidence": "medium",
+      "status": "visible"
+     }
+    ]
+   }
+  }
+ },
+ "notes": "Orthographic camera is the selected model unless perspective reduced weighted RMS by >2%; all selected cameras are frozen for geometry optimization and acceptance.",
+ "front_interocular_px": 166.7
+}

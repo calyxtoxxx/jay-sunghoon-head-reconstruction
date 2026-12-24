@@ -1,0 +1,17 @@
+{
+ "character": "jay",
+ "schema": "v6-head-project-v1",
+ "skin_verts": 4412,
+ "skin_faces": 4384,
+ "hair_objects": 167,
+ "skin_source": "reconstruction/v6/optimization/work/jay_final_ffd.npz",
+ "features": "v6 eyes/brows/lashes generated from deformed anchors + skin BVH",
+ "hair_status": "WIP baseline: v5 hair generators imported read-only and rebuilt on the v6 optimized head; dedicated v6 silhouette-fit hair redesign pending",
+ "collections": {
+  "JAY_V6_Head": 1,
+  "JAY_V6_Eyes": 4,
+  "JAY_V6_Brows": 2,
+  "JAY_V6_Lashes": 2,
+  "JAY_V6_Hair": 167
+ }
+}
