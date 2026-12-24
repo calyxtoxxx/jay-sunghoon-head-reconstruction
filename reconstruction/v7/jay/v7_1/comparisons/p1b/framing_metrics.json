@@ -1,0 +1,95 @@
+{
+ "stage": "p1b",
+ "tag": "jay_v71_p1b",
+ "framing_fix": "padded bottom canvas; same calibrated camera scale/principal point; reference crop anchored top-left",
+ "views": {
+  "front": {
+   "ref_w": 825,
+   "ref_h": 780,
+   "canvas_w": 825,
+   "canvas_h": 980,
+   "pad_bottom_px": 200,
+   "mask_bbox_xyxy_exclusive": [
+    22,
+    165,
+    781,
+    884
+   ],
+   "mask_area_px": 237791,
+   "mask_px_in_ref_crop": 189194,
+   "mask_px_below_ref_crop": 48597,
+   "bottom_margin_px": 96,
+   "top_margin_px": 165,
+   "left_margin_px": 22,
+   "right_margin_px": 44,
+   "touches_canvas_edge": false,
+   "xtent_below_ref_crop_px": 104
+  },
+  "threequarter": {
+   "ref_w": 765,
+   "ref_h": 735,
+   "canvas_w": 765,
+   "canvas_h": 935,
+   "pad_bottom_px": 200,
+   "mask_bbox_xyxy_exclusive": [
+    4,
+    149,
+    685,
+    871
+   ],
+   "mask_area_px": 254563,
+   "mask_px_in_ref_crop": 203017,
+   "mask_px_below_ref_crop": 51546,
+   "bottom_margin_px": 64,
+   "top_margin_px": 149,
+   "left_margin_px": 4,
+   "right_margin_px": 80,
+   "touches_canvas_edge": false,
+   "xtent_below_ref_crop_px": 136
+  },
+  "side": {
+   "ref_w": 735,
+   "ref_h": 780,
+   "canvas_w": 735,
+   "canvas_h": 980,
+   "pad_bottom_px": 200,
+   "mask_bbox_xyxy_exclusive": [
+    52,
+    136,
+    611,
+    848
+   ],
+   "mask_area_px": 278933,
+   "mask_px_in_ref_crop": 263366,
+   "mask_px_below_ref_crop": 15567,
+   "bottom_margin_px": 132,
+   "top_margin_px": 136,
+   "left_margin_px": 52,
+   "right_margin_px": 124,
+   "touches_canvas_edge": false,
+   "xtent_below_ref_crop_px": 68
+  },
+  "back": {
+   "ref_w": 780,
+   "ref_h": 720,
+   "canvas_w": 780,
+   "canvas_h": 920,
+   "pad_bottom_px": 200,
+   "mask_bbox_xyxy_exclusive": [
+    18,
+    201,
+    752,
+    891
+   ],
+   "mask_area_px": 220626,
+   "mask_px_in_ref_crop": 162865,
+   "mask_px_below_ref_crop": 57761,
+   "bottom_margin_px": 29,
+   "top_margin_px": 201,
+   "left_margin_px": 18,
+   "right_margin_px": 28,
+   "touches_canvas_edge": false,
+   "xtent_below_ref_crop_px": 171
+  }
+ }
+}

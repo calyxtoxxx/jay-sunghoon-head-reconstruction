@@ -1,0 +1,212 @@
+{
+ "label": "p3",
+ "blend": "F:/jayhooncse/character-production/blender-model/public-repo/reconstruction/v7/jay/v7_1/work/jay_v7_1_work.blend",
+ "side": {
+  "forehead_top*": {
+   "v": 245,
+   "cur_u": 563.0,
+   "target_u": 568,
+   "delta_px": 5.0,
+   "delta_mm": 1.9
+  },
+  "forehead_up*": {
+   "v": 270,
+   "cur_u": 571.2,
+   "target_u": 570,
+   "delta_px": -1.2,
+   "delta_mm": -0.4
+  },
+  "forehead_mid*": {
+   "v": 291,
+   "cur_u": 576.4,
+   "target_u": 575,
+   "delta_px": -1.4,
+   "delta_mm": -0.5
+  },
+  "brow_top*": {
+   "v": 320,
+   "cur_u": 586.8,
+   "target_u": 578,
+   "delta_px": -8.8,
+   "delta_mm": -3.3
+  },
+  "glabella": {
+   "v": 345,
+   "cur_u": 588.8,
+   "target_u": 574,
+   "delta_px": -14.8,
+   "delta_mm": -5.6
+  },
+  "brow_in": {
+   "v": 380,
+   "cur_u": 572.0,
+   "target_u": 573,
+   "delta_px": 1.0,
+   "delta_mm": 0.4
+  },
+  "nasion": {
+   "v": 410,
+   "cur_u": 573.5,
+   "target_u": 570,
+   "delta_px": -3.5,
+   "delta_mm": -1.3
+  },
+  "bridge_up": {
+   "v": 430,
+   "cur_u": 585.4,
+   "target_u": 580,
+   "delta_px": -5.4,
+   "delta_mm": -2.1
+  },
+  "bridge": {
+   "v": 455,
+   "cur_u": 599.3,
+   "target_u": 592,
+   "delta_px": -7.3,
+   "delta_mm": -2.7
+  },
+  "tip_up": {
+   "v": 475,
+   "cur_u": 608.9,
+   "target_u": 600,
+   "delta_px": -8.9,
+   "delta_mm": -3.4
+  },
+  "nose_tip": {
+   "v": 497,
+   "cur_u": 612.8,
+   "target_u": 613,
+   "delta_px": 0.2,
+   "delta_mm": 0.1
+  },
+  "tip_under": {
+   "v": 505,
+   "cur_u": 610.1,
+   "target_u": 600,
+   "delta_px": -10.1,
+   "delta_mm": -3.8
+  },
+  "subnasale": {
+   "v": 516,
+   "cur_u": 600.5,
+   "target_u": 560,
+   "delta_px": -40.5,
+   "delta_mm": -15.3
+  },
+  "philtrum": {
+   "v": 530,
+   "cur_u": 566.8,
+   "target_u": 556,
+   "delta_px": -10.8,
+   "delta_mm": -4.1
+  },
+  "upper_lip_top": {
+   "v": 545,
+   "cur_u": 573.4,
+   "target_u": 555,
+   "delta_px": -18.4,
+   "delta_mm": -7.0
+  },
+  "upper_lip": {
+   "v": 558,
+   "cur_u": 575.1,
+   "target_u": 554,
+   "delta_px": -21.1,
+   "delta_mm": -8.0
+  },
+  "mouth": {
+   "v": 575,
+   "cur_u": 567.7,
+   "target_u": 557,
+   "delta_px": -10.7,
+   "delta_mm": -4.1
+  },
+  "lower_lip": {
+   "v": 590,
+   "cur_u": 560.1,
+   "target_u": 551,
+   "delta_px": -9.1,
+   "delta_mm": -3.5
+  },
+  "lip_under": {
+   "v": 605,
+   "cur_u": 553.3,
+   "target_u": 547,
+   "delta_px": -6.3,
+   "delta_mm": -2.4
+  },
+  "mentolabial": {
+   "v": 614,
+   "cur_u": 551.6,
+   "target_u": 541,
+   "delta_px": -10.6,
+   "delta_mm": -4.0
+  },
+  "chin": {
+   "v": 628,
+   "cur_u": 550.7,
+   "target_u": 543,
+   "delta_px": -7.7,
+   "delta_mm": -2.9
+  },
+  "chin_low": {
+   "v": 640,
+   "cur_u": 550.8,
+   "target_u": 544,
+   "delta_px": -6.8,
+   "delta_mm": -2.6
+  }
+ },
+ "front": {
+  "1.34": {
+   "hw_mm": 28.3,
+   "ref_mm": 26,
+   "delta_mm": 2.3
+  },
+  "1.35": {
+   "hw_mm": 40.9,
+   "ref_mm": 40,
+   "delta_mm": 0.9
+  },
+  "1.36": {
+   "hw_mm": 49.0,
+   "ref_mm": 47,
+   "delta_mm": 2.0
+  },
+  "1.37": {
+   "hw_mm": 54.9,
+   "ref_mm": 54,
+   "delta_mm": 0.9
+  },
+  "1.38": {
+   "hw_mm": 59.9,
+   "ref_mm": 58,
+   "delta_mm": 1.9
+  },
+  "1.39": {
+   "hw_mm": 64.1,
+   "ref_mm": 62,
+   "delta_mm": 2.1
+  },
+  "1.4": {
+   "hw_mm": 66.2,
+   "ref_mm": 64,
+   "delta_mm": 2.2
+  },
+  "1.41": {
+   "hw_mm": 67.8,
+   "ref_mm": 66,
+   "delta_mm": 1.8
+  },
+  "1.42": {
+   "hw_mm": 69.3,
+   "ref_mm": 70,
+   "delta_mm": -0.7
+  },
+  "1.43": {
+   "hw_mm": 71.5,
+   "ref_mm": 69,
+   "delta_mm": 2.5
+  }
+ }
+}

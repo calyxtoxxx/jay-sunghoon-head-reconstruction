@@ -1,0 +1,286 @@
+{
+ "base": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\checkpoints\\v7_s0_base_volume.blend",
+ "base_verts": 70253,
+ "checkpoints": {
+  "v1_before": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\jay_head_blockout_v1.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1537,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48417,
+   "frac_moved": 0.6892,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 1.987,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.3,
+    0.0
+   ]
+  },
+  "p1a": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p1a_profile_nasal_lip.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1537,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48417,
+   "frac_moved": 0.6892,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.1,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.3,
+    0.0
+   ]
+  },
+  "p1b": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p1b_profile_silhouette.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1538,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48417,
+   "frac_moved": 0.6892,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.056,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.4,
+    0.0
+   ]
+  },
+  "p1c": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p1c_profile.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48473,
+   "frac_moved": 0.69,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.055,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "p1e": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p1e_profile.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48473,
+   "frac_moved": 0.69,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.07,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "p1f": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p1f_profile.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 48683,
+   "frac_moved": 0.693,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.106,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "p2a_tq": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p2a_tq_repair.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 49069,
+   "frac_moved": 0.6985,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.113,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "p2b_tq": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p2b_tq_shape.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 50186,
+   "frac_moved": 0.7144,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.168,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "p3_cranium": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_p3_cranium_forehead.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 51202,
+   "frac_moved": 0.7288,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.177,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  },
+  "final": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_s5_final.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 51505,
+   "frac_moved": 0.7331,
+   "max_disp_mm": 13.58,
+   "mean_disp_all_mm": 2.186,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.8,
+    0.0
+   ]
+  }
+ }
+}

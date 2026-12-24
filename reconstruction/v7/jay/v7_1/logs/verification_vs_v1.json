@@ -1,0 +1,34 @@
+{
+ "base": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\jay_head_blockout_v1.blend",
+ "base_verts": 70253,
+ "checkpoints": {
+  "final_vs_v1": {
+   "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_1\\checkpoints\\v71_s5_final.blend",
+   "verts": 70253,
+   "bounds_min": [
+    -0.1416,
+    -0.1542,
+    1.266
+   ],
+   "bounds_max": [
+    0.1416,
+    0.0506,
+    1.5313
+   ],
+   "moved_verts_gt_0.05mm": 27558,
+   "frac_moved": 0.3923,
+   "max_disp_mm": 10.48,
+   "mean_disp_all_mm": 0.407,
+   "x_symmetry_corr_of_displacement": 1.0,
+   "median_LR_displacement_diff_mm": 0.0,
+   "bounds_delta_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.6,
+    0.0
+   ]
+  }
+ }
+}
