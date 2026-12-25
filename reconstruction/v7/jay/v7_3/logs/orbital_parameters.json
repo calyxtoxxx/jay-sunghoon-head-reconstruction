@@ -1,0 +1,55 @@
+{
+ "parameters": {
+  "eye_centre_abs_x": 0.033,
+  "eye_centre_z": 1.4344,
+  "eyeball_centre_y": -0.1175,
+  "eyeball_radius": 0.0125,
+  "lid_thickness": 0.0011,
+  "aperture_u_in": -0.0162,
+  "aperture_u_out": 0.0168,
+  "aperture_v_in": -0.0041,
+  "aperture_v_out": -0.002,
+  "A_up": 0.0068,
+  "A_low": 0.0029,
+  "cut_ellipse_a": 0.024,
+  "cut_ellipse_b": 0.0166,
+  "ring_ellipse_a": 0.022,
+  "ring_ellipse_b": 0.0148,
+  "rows": [
+   0.0,
+   0.02,
+   0.05,
+   0.09,
+   0.14,
+   0.2,
+   0.27,
+   0.35,
+   0.45,
+   0.56,
+   0.68,
+   0.8,
+   0.9,
+   0.96,
+   1.0
+  ],
+  "columns": 72
+ },
+ "sides": {
+  "L": {
+   "ring_columns": 72,
+   "lid_rows": 15,
+   "grid_quads": 1008,
+   "collar_tris": 230,
+   "boundary_columns": 158,
+   "removed_body_faces": 9012
+  },
+  "R": {
+   "ring_columns": 72,
+   "lid_rows": 15,
+   "grid_quads": 1008,
+   "collar_tris": 230,
+   "boundary_columns": 158,
+   "removed_body_faces": 9012
+  }
+ }
+}
