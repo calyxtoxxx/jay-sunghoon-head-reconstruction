@@ -1,0 +1,87 @@
+{
+ "blend": "F:\\jayhooncse\\character-production\\blender-model\\public-repo\\reconstruction\\v7\\jay\\v7_4\\work\\jay_v7_4_work.blend",
+ "tag": "jay_v74_h2",
+ "pad_bottom_native_px": 200,
+ "views": {
+  "front": {
+   "W": 825,
+   "H": 780,
+   "ortho_scale_m": 0.30750591685779244,
+   "px_per_m": 2682.8752058827054,
+   "scale": 1.0,
+   "canvas_w": 825,
+   "canvas_h_framed": 980,
+   "pad_bottom_px": 200,
+   "reference_crop_rect_in_canvas": [
+    0,
+    0,
+    825,
+    780
+   ],
+   "principal_point_native": [
+    398.48750833062047,
+    440.90202485772215
+   ]
+  },
+  "threequarter": {
+   "W": 765,
+   "H": 735,
+   "ortho_scale_m": 0.2890869285640354,
+   "px_per_m": 2646.2628518001134,
+   "scale": 1.0,
+   "canvas_w": 765,
+   "canvas_h_framed": 935,
+   "pad_bottom_px": 200,
+   "reference_crop_rect_in_canvas": [
+    0,
+    0,
+    765,
+    735
+   ],
+   "principal_point_native": [
+    310.07829174325525,
+    428.65189861993764
+   ]
+  },
+  "side": {
+   "W": 735,
+   "H": 780,
+   "ortho_scale_m": 0.27796275979288587,
+   "px_per_m": 2644.239107956977,
+   "scale": 1.0,
+   "canvas_w": 735,
+   "canvas_h_framed": 980,
+   "pad_bottom_px": 200,
+   "reference_crop_rect_in_canvas": [
+    0,
+    0,
+    735,
+    780
+   ],
+   "principal_point_native": [
+    206.6805367598114,
+    401.36179272334255
+   ]
+  },
+  "back": {
+   "W": 780,
+   "H": 720,
+   "ortho_scale_m": 0.300752339508103,
+   "px_per_m": 2593.496034896131,
+   "scale": 1.0,
+   "canvas_w": 780,
+   "canvas_h_framed": 920,
+   "pad_bottom_px": 200,
+   "reference_crop_rect_in_canvas": [
+    0,
+    0,
+    780,
+    720
+   ],
+   "principal_point_native": [
+    378.6753889857031,
+    463.8580800828421
+   ]
+  }
+ }
+}

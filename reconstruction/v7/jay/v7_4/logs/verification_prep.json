@@ -1,0 +1,39 @@
+{
+ "loops_before": [
+  216,
+  90,
+  40,
+  40,
+  90,
+  72,
+  72
+ ],
+ "filled_loops": [
+  {
+   "n": 90,
+   "faces_created": 1
+  },
+  {
+   "n": 40,
+   "faces_created": 1
+  },
+  {
+   "n": 40,
+   "faces_created": 1
+  },
+  {
+   "n": 90,
+   "faces_created": 1
+  }
+ ],
+ "after_fill": {
+  "boundary_edges": 360,
+  "nonmanifold_nonboundary_edges": 0
+ },
+ "ears": {
+  "xmax_before_mm": 141.6,
+  "ear_region_xmax_before_mm": 89.9,
+  "ear_region_xmax_after_mm": 80.5,
+  "verts_moved_gt_0.1mm": 5528
+ }
+}

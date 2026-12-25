@@ -1,0 +1,33 @@
+{
+ "eyes": {
+  "L": {
+   "centre": [
+    0.033,
+    -0.1175,
+    1.4344
+   ],
+   "gaze_yaw_deg_nasal": 6.0,
+   "gaze_pitch_deg_down": 1.5
+  },
+  "R": {
+   "centre": [
+    -0.033,
+    -0.1175,
+    1.4344
+   ],
+   "gaze_yaw_deg_nasal": 6.0,
+   "gaze_pitch_deg_down": 1.5
+  }
+ },
+ "geometry": {
+  "sclera_R": 0.0125,
+  "limbal_opening_radius": 0.0056,
+  "cornea_R": 0.0082,
+  "cornea_apex_y": -0.0136,
+  "iris_Rcurv": 0.02,
+  "iris_radius": 0.0057,
+  "iris_apex_y": -0.01195,
+  "pupil_radius": 0.002,
+  "pupil_apex_y": -0.01203
+ }
+}

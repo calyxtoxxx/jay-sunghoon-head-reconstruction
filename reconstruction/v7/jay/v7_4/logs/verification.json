@@ -1,0 +1,98 @@
+{
+ "objects": {
+  "HAIR": {
+   "count": 55,
+   "verts": 16645,
+   "faces": 17076
+  },
+  "JAY_Blockout": {
+   "count": 1,
+   "verts": 54679,
+   "faces": 54600
+  },
+  "Cornea": {
+   "count": 2,
+   "verts": 1282,
+   "faces": 1280
+  },
+  "Iris": {
+   "count": 2,
+   "verts": 1282,
+   "faces": 1280
+  },
+  "Pupil": {
+   "count": 2,
+   "verts": 578,
+   "faces": 576
+  },
+  "Sclera": {
+   "count": 2,
+   "verts": 4466,
+   "faces": 4320
+  }
+ },
+ "meshes_total": 64,
+ "body_topology": {
+  "verts": 54679,
+  "polys": 54600,
+  "quads": 54136,
+  "tris": 460,
+  "ngons": 4,
+  "boundary_loops": [
+   216,
+   72,
+   72
+  ],
+  "boundary_edges": 360,
+  "nonmanifold_nonboundary_edges": 0,
+  "note": "boundary loops: 216 = neck cut; 72 + 72 = natural palpebral aperture margins (free eyelid edges). The hidden old-socket loops (90/40) were closed in prep_v74."
+ },
+ "eye_occlusion": {
+  "L": {
+   "poses_tested": 55,
+   "gaze_yaw_deg": [
+    -25,
+    25
+   ],
+   "gaze_pitch_deg": [
+    -15,
+    15
+   ],
+   "grid_px~1mm": "orbit lateral grid 61x43",
+   "worst_pose_poke_cells": 0,
+   "poses_with_poke": 0,
+   "poke_cells_by_pose_min_max": [
+    0,
+    0
+   ],
+   "verdict": "no eyeball-through-lid pokes"
+  },
+  "R": {
+   "poses_tested": 55,
+   "gaze_yaw_deg": [
+    -25,
+    25
+   ],
+   "gaze_pitch_deg": [
+    -15,
+    15
+   ],
+   "grid_px~1mm": "orbit lateral grid 61x43",
+   "worst_pose_poke_cells": 0,
+   "poses_with_poke": 0,
+   "poke_cells_by_pose_min_max": [
+    0,
+    0
+   ],
+   "verdict": "no eyeball-through-lid pokes"
+  }
+ },
+ "hair": {
+  "objects": {
+   "count": 55,
+   "verts": 16645,
+   "faces": 17076
+  },
+  "note": "scalp cap + swept lock ribbons; all rooted on/inside the cap, tips tapered to points"
+ }
+}
