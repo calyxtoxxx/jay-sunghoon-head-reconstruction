@@ -1,0 +1,69 @@
+{
+ "cfg": {
+  "atlas_res": 4096,
+  "z_lo": 1.392,
+  "z_hi": 1.56,
+  "af_max": 112.0,
+  "ear_y": [
+   -0.02,
+   0.028
+  ],
+  "ear_z": [
+   1.46,
+   1.5225
+  ],
+  "ear_xoff": [
+   0.05,
+   0.125
+  ],
+  "temple_z": 1.523,
+  "protrude": 0.0028,
+  "side_grid_th": 2.5,
+  "side_grid_z": 0.005,
+  "side_dilate_th": 2,
+  "side_dilate_z": 2,
+  "front_start": 64.0,
+  "front_end": 78.0,
+  "left_mode": "mirror",
+  "adj_radius": 0.008,
+  "adj_min_af": 46.0,
+  "island_skin_frac": 0.25,
+  "cx": 0.045,
+  "cy": 0.0,
+  "bleed_px": 0.9,
+  "ear_hits_min": 40,
+  "ear_y_max": 0.03,
+  "ear_z_min": 1.452,
+  "ear_z_max": 1.524,
+  "ear_y_min": -0.045,
+  "hairband_max_size": 600,
+  "hairband_af": [
+   46.0,
+   94.0
+  ],
+  "hairband_z": [
+   1.466,
+   1.542
+  ],
+  "hairband_y": [
+   -0.07,
+   0.012
+  ],
+  "growth_min_island": 600,
+  "feather_hair": 0.0035,
+  "feather_lo": 0.007,
+  "z_lo_band": 1.405,
+  "feather_hair_zmin": 1.465
+ },
+ "W_polys": 77213,
+ "W_front": 21996,
+ "W_side": 13041,
+ "W_ear": 10656,
+ "hair_polys": 29164,
+ "lowband_polys": 2884,
+ "lowband_islands": 42,
+ "hairband_islands": 936,
+ "ear_islands": 89,
+ "feathered": 8840,
+ "written_texels": 1867624
+}

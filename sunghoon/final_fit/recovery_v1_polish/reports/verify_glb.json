@@ -1,0 +1,119 @@
+{
+ "file": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\recovery_v1_polish\\Sunghoon_Recovery_FaceFit_Polish.glb",
+ "objects": {
+  "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+   "verts": 582409,
+   "polys": 699822,
+   "materials": [
+    "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+   ],
+   "uv_layers": [
+    "UVMap"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GEO_Neck_Clean": {
+   "verts": 240,
+   "polys": 476,
+   "materials": [
+    "MAT_SKIN_NECK_CLEAN"
+   ],
+   "uv_layers": [],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+   "verts": 357587,
+   "polys": 607057,
+   "materials": [
+    "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+   ],
+   "uv_layers": [
+    "UVMap"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "materials": {
+  "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED": {
+   "users": 1,
+   "base_tex": "SUNGHOON_POLISH_SKIN_ATLAS"
+  },
+  "MAT_SKIN_NECK_CLEAN": {
+   "users": 1,
+   "base_tex": null
+  },
+  "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR": {
+   "users": 1,
+   "base_tex": "Image_0"
+  }
+ },
+ "images": {
+  "Image_0": {
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "source": "FILE"
+  },
+  "Image_1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "source": "FILE"
+  },
+  "Image_1.001": {
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "source": "FILE"
+  },
+  "Image_2": {
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "source": "FILE"
+  },
+  "SUNGHOON_POLISH_SKIN_ATLAS": {
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "source": "FILE"
+  }
+ }
+}

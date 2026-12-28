@@ -1,5 +1,18 @@
 # Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
 
+## Latest — Recovery V1 **Polish**: geometry-aware sideburn / ear / hairline / neck refinements (2026-12-28, branch `recovery/sunghoon-face-v1-polish`, not yet merged to `main`)
+
+Recovery V1 (`c2caaf2`) is kept untouched as the baseline. The polish pass refines the remaining integration defects around the temples, ear front, sideburns, jaw and neck.
+
+- **Delivery folder:** [`sunghoon/final_fit/recovery_v1_polish/`](sunghoon/final_fit/recovery_v1_polish/) — [README.md](sunghoon/final_fit/recovery_v1_polish/README.md), [EXECUTION_LOG.md](sunghoon/final_fit/recovery_v1_polish/EXECUTION_LOG.md).
+- **Polish master:** [`Sunghoon_Recovery_FaceFit_Polish.blend`](sunghoon/final_fit/recovery_v1_polish/Sunghoon_Recovery_FaceFit_Polish.blend) — 88,111,375 bytes, SHA-256 `F19483008D15E2869E76485EB2E1A015DDF79A9B9C4C0D605C865EB7D3D411B4`; geometry/UVs/materials byte-identical to source and V1; only the head albedo atlas changed.
+- **Polish GLB:** [`Sunghoon_Recovery_FaceFit_Polish.glb`](sunghoon/final_fit/recovery_v1_polish/Sunghoon_Recovery_FaceFit_Polish.glb) — 80,078,172 bytes, SHA-256 `C82A093DC2665A36F835DC8D0FB6EA061FF0A84E3D9D88B60345BE3D98AED484`; fresh-scene re-import verified.
+- **Polish atlas:** [`textures/SUNGHOON_POLISH_SKIN_ATLAS.jpg`](sunghoon/final_fit/recovery_v1_polish/textures/SUNGHOON_POLISH_SKIN_ATLAS.jpg) — 4096² JPEG q91 4:4:4, SHA-256 `97F08144BECDFE50DE38F3A644AAF561215DFA0C16E9FC7B1B8FFCA8B2174B5A`.
+- **What changed:** the pale crinkle "fan curl" shells in front of both ears are now dark sideburn curls (hair plate); the ear uses only true ear shells (silhouette raycast) with a tightened, sharpened profile plate; pure-black under-jaw shells, garbage-texel skin-island polygons and the maroon/black flecks on the neck are re-skinned; hairline, ear boundary and under-chin boundary are one-sided feathered. Geometry untouched — a trial deletion of the curl shells was reverted after it exposed holes in the ear-front relief.
+- **QC:** [master sheet](sunghoon/final_fit/recovery_v1_polish/qc/master_sheet.jpg), [close-ups sheet](sunghoon/final_fit/recovery_v1_polish/qc/closeups_sheet.jpg), [re-imported GLB sheet](sunghoon/final_fit/recovery_v1_polish/qc/glb_sheet.jpg), [V1 vs Polish](sunghoon/final_fit/recovery_v1_polish/comparisons/v1_vs_polish_sheet.jpg), [close-up V1 vs Polish](sunghoon/final_fit/recovery_v1_polish/comparisons/closeups_v1_vs_polish_sheet.jpg).
+- **Status:** committed and pushed on `recovery/sunghoon-face-v1-polish`; `main` remains at `c2caaf2` until the polish delivery is reviewed.
+
+
 ## Latest — Face fit Recovery V1: reference-faithful skin re-bake on the preserved Flow head (2026-12-28, branch `recovery/sunghoon-face-v1`)
 
 The V3 camera-projection fit (`e8f3a60`) is superseded. V3 is kept in the repository for audit only. Recovery V1 re-bakes the skin region of the untouched source checkpoint's head atlas from the approved references and leaves every other surface (hair, crown, garment, neck, back/nape) and all geometry untouched.
