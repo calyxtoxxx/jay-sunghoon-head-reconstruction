@@ -1,0 +1,669 @@
+{
+ "files": {
+  "rejected": {
+   "path": "F:\\jhcse\\jay\\sunghoon\\archive_rejected\\face_fit_v11_failed\\Sunghoon_FACE_FITTED_FINAL_rejected_da20403.blend",
+   "sha256": "aec01b61d5a1b9fca664735ba83d7081eceb7b76fbbe8f15a3ad674ae8a4d006",
+   "size": 96965990,
+   "objects": {
+    "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+     "type": "MESH",
+     "verts": 582388,
+     "polys": 699822,
+     "loops": 2099466,
+     "geometry_sha256": "dd52ef7d9948c3448af24d7a6fd5efdd173e8a17189be9e85072e04bd132498b",
+     "materials": [
+      "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+     ],
+     "uvs": [
+      "UVMap"
+     ]
+    },
+    "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+     "type": "MESH",
+     "verts": 357547,
+     "polys": 607057,
+     "loops": 1821171,
+     "geometry_sha256": "a7396ac523ad92b5d3618204e0bb9f45513649f45d2ea09a1840fafa43592ec5",
+     "materials": [
+      "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+     ],
+     "uvs": [
+      "UVMap"
+     ]
+    },
+    "GEO_Neck_Clean": {
+     "type": "MESH",
+     "verts": 240,
+     "polys": 194,
+     "loops": 864,
+     "geometry_sha256": "1641ccea3ae708fc9e93a4805e166981fa26a5731e00131b94efb14fa57edb66",
+     "materials": [
+      "MAT_SKIN_NECK_CLEAN"
+     ],
+     "uvs": []
+    }
+   },
+   "head_material": {
+    "name": "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+    "nodes": [
+     [
+      "Principled BSDF",
+      "ShaderNodeBsdfPrincipled",
+      null
+     ],
+     [
+      "Material Output",
+      "ShaderNodeOutputMaterial",
+      null
+     ],
+     [
+      "Image Texture",
+      "ShaderNodeTexImage",
+      "atlas_C.png"
+     ],
+     [
+      "Separate Color",
+      "ShaderNodeSeparateColor",
+      null
+     ],
+     [
+      "Image Texture.001",
+      "ShaderNodeTexImage",
+      "Image_1.001"
+     ],
+     [
+      "REF_FRONT_PROJECTION",
+      "ShaderNodeTexImage",
+      "portrait_clean_forehead.png"
+     ],
+     [
+      "REF_PROFILE_L_PROJECTION",
+      "ShaderNodeTexImage",
+      "sideL_head.png"
+     ],
+     [
+      "REF_PROFILE_R_PROJECTION",
+      "ShaderNodeTexImage",
+      "sideR_head.png"
+     ],
+     [
+      "Texture Coordinate",
+      "ShaderNodeTexCoord",
+      null
+     ],
+     [
+      "Separate XYZ",
+      "ShaderNodeSeparateXYZ",
+      null
+     ],
+     [
+      "P_front_x",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_z",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_x_scale",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_px",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_z_scale",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_py",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_px_min",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_px_max",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_py_min",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_py_max",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "front_full_ref_above",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "P_front_x_diff",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_x_delta",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_px_final",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_y_diff",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_y_delta",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_py_final",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_u",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_v",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_front_vflip",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "UV_FRONT",
+      "ShaderNodeCombineXYZ",
+      null
+     ],
+     [
+      "P_side_y",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_side_px",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_side_yscale",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_side_rowz",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_side_v",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_side_vflip",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_sideL_u0",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_sideL_u",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_sideL_un",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "UV_SIDE_L",
+      "ShaderNodeCombineXYZ",
+      null
+     ],
+     [
+      "P_sideR_u0",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_sideR_u",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "P_sideR_un",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "UV_SIDE_R",
+      "ShaderNodeCombineXYZ",
+      null
+     ],
+     [
+      "Geometry",
+      "ShaderNodeNewGeometry",
+      null
+     ],
+     [
+      "Separate XYZ.001",
+      "ShaderNodeSeparateXYZ",
+      null
+     ],
+     [
+      "abs_nx",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "side_any_raw",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "side_zfade",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "side_any",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "front_1minus_side",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "neg_ny",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "front_ny",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "front_mask",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "jaw_z",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "jaw_room",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "one_minus_frontny",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "neck_skin_ny",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "neck_skin_weight",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "left_w",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "neg_nx",
+      "ShaderNodeMath",
+      null
+     ],
+     [
+      "right_w",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "back_w",
+      "ShaderNodeMapRange",
+      null
+     ],
+     [
+      "front_weighted",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "left_weighted",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "right_weighted",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "back_weighted",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "NECK_FLAT_SKIN",
+      "ShaderNodeRGB",
+      null
+     ],
+     [
+      "neck_skin_weighted",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "sum_fl",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "sum_rb",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "sum_rbn",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "sum_colors",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "w_fl",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "w_rb",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "w_rbn",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "sum_weights",
+      "ShaderNodeMixRGB",
+      null
+     ],
+     [
+      "normalized_projection",
+      "ShaderNodeMixRGB",
+      null
+     ]
+    ]
+   },
+   "packed_images": [
+    {
+     "name": "atlas_C.png",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_0",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_1",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_1.001",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_2",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "portrait_clean_forehead.png",
+     "size": [
+      1024,
+      1024
+     ],
+     "packed": true
+    },
+    {
+     "name": "sideL_head.png",
+     "size": [
+      490,
+      480
+     ],
+     "packed": true
+    },
+    {
+     "name": "sideR_head.png",
+     "size": [
+      490,
+      480
+     ],
+     "packed": true
+    },
+    {
+     "name": "SUNGHOON_PORTRAIT_RETEXTURED_basecolor",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    }
+   ]
+  },
+  "final": {
+   "path": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FITTED_FINAL.blend",
+   "sha256": "67cc4f6afd1d12940de801759156d5cb20031a368e38f0dde8acc3d996980b3e",
+   "size": 93976702,
+   "objects": {
+    "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+     "type": "MESH",
+     "verts": 582388,
+     "polys": 699822,
+     "loops": 2099466,
+     "geometry_sha256": "dd52ef7d9948c3448af24d7a6fd5efdd173e8a17189be9e85072e04bd132498b",
+     "materials": [
+      "MAT_FACE_FIT_CYLINDRICAL"
+     ],
+     "uvs": [
+      "UVMap"
+     ]
+    },
+    "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+     "type": "MESH",
+     "verts": 357547,
+     "polys": 607057,
+     "loops": 1821171,
+     "geometry_sha256": "a7396ac523ad92b5d3618204e0bb9f45513649f45d2ea09a1840fafa43592ec5",
+     "materials": [
+      "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+     ],
+     "uvs": [
+      "UVMap"
+     ]
+    },
+    "GEO_Neck_Clean": {
+     "type": "MESH",
+     "verts": 240,
+     "polys": 194,
+     "loops": 864,
+     "geometry_sha256": "1641ccea3ae708fc9e93a4805e166981fa26a5731e00131b94efb14fa57edb66",
+     "materials": [
+      "MAT_SKIN_NECK_CLEAN"
+     ],
+     "uvs": []
+    }
+   },
+   "head_material": {
+    "name": "MAT_FACE_FIT_CYLINDRICAL",
+    "nodes": [
+     [
+      "Material Output",
+      "ShaderNodeOutputMaterial",
+      null
+     ],
+     [
+      "Principled BSDF",
+      "ShaderNodeBsdfPrincipled",
+      null
+     ],
+     [
+      "Image Texture",
+      "ShaderNodeTexImage",
+      "SUNGHOON_FACE_FIT_ATLAS"
+     ]
+    ]
+   },
+   "packed_images": [
+    {
+     "name": "atlas_C.png",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_0",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_1",
+     "size": [
+      4096,
+      4096
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_1.001",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "Image_2",
+     "size": [
+      2048,
+      2048
+     ],
+     "packed": true
+    },
+    {
+     "name": "portrait_clean_forehead.png",
+     "size": [
+      1024,
+      1024
+     ],
+     "packed": true
+    },
+    {
+     "name": "sideL_head.png",
+     "size": [
+      490,
+      480
+     ],
+     "packed": true
+    },
+    {
+     "name": "sideR_head.png",
+     "size": [
+      490,
+      480
+     ],
+     "packed": true
+    },
+    {
+     "name": "SUNGHOON_FACE_FIT_ATLAS",
+     "size": [
+      4096,
+      2048
+     ],
+     "packed": true
+    }
+   ]
+  }
+ },
+ "head_geometry_preserved": true,
+ "body_geometry_preserved": true,
+ "neck_geometry_preserved": true,
+ "glb": {
+  "path": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FITTED_FINAL.glb",
+  "size": 76457936,
+  "sha256": "5ebdf2fee03a5d4447701600038d2dc836cb1e61150e8bc1acbf92d68fceb381",
+  "export_secs": 2.2368955612182617
+ }
+}

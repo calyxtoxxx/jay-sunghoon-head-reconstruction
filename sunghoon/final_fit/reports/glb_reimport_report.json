@@ -1,0 +1,120 @@
+{
+ "glb": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FITTED_FINAL.glb",
+ "size": 76457936,
+ "sha256": "5ebdf2fee03a5d4447701600038d2dc836cb1e61150e8bc1acbf92d68fceb381",
+ "objects": {
+  "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+   "type": "MESH",
+   "verts": 583359,
+   "polys": 699822,
+   "materials": [
+    "MAT_FACE_FIT_CYLINDRICAL"
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "world_min": [
+    -0.06442,
+    -0.12129,
+    1.377
+   ],
+   "world_max": [
+    0.15442,
+    0.12129,
+    1.697
+   ]
+  },
+  "GEO_Neck_Clean": {
+   "type": "MESH",
+   "verts": 240,
+   "polys": 476,
+   "materials": [
+    "MAT_SKIN_NECK_CLEAN"
+   ],
+   "uvs": [],
+   "world_min": [
+    -0.005,
+    -0.048,
+    1.395
+   ],
+   "world_max": [
+    0.095,
+    0.04,
+    1.585
+   ]
+  },
+  "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+   "type": "MESH",
+   "verts": 357587,
+   "polys": 607057,
+   "materials": [
+    "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "world_min": [
+    -0.32696,
+    -0.21913,
+    0.0
+   ],
+   "world_max": [
+    0.32696,
+    0.21913,
+    1.59637
+   ]
+  }
+ },
+ "materials": [
+  {
+   "name": "MAT_FACE_FIT_CYLINDRICAL",
+   "images": [
+    "face_panorama"
+   ]
+  },
+  {
+   "name": "MAT_SKIN_NECK_CLEAN",
+   "images": []
+  },
+  {
+   "name": "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR",
+   "images": [
+    "Image_0",
+    "Image_1",
+    "Image_2",
+    "Image_1"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "name": "face_panorama",
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  {
+   "name": "Image_0",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "Image_1",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "Image_2",
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "armatures": 0
+}

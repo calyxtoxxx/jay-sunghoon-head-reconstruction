@@ -1,16 +1,16 @@
 # Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
 
-## Latest Sunghoon delivery — final fitted face and showcase
+## Latest Sunghoon delivery — corrected reference fit on the EXISTING Flow head (2026-12-28)
 
-The new Sunghoon delivery is under **[`sunghoon/final_fit/`](sunghoon/final_fit/)**:
+The rejected projection fit (commit `da20403`) has been replaced. The corrected delivery is under **[`sunghoon/final_fit/`](sunghoon/final_fit/)**:
 
-- **[Sunghoon_FACE_FITTED_FINAL.blend](sunghoon/final_fit/Sunghoon_FACE_FITTED_FINAL.blend)** — packed editable Blender master with the approved portrait fitted directly onto the existing Flow source head through calibrated object-space projection, aligned left/right profile plates, preserved body/crown/scepter, and packed references.
-- **[sunghoon_final_clean.glb](sunghoon/final_fit/showcase/sunghoon_final_clean.glb)** — portable coherent-head showcase GLB (32 meshes, 472,384 vertices, 7 materials, fresh-process re-import verified).
-- **[Live showcase source](sunghoon/final_fit/showcase/index.html)** — Three.js viewer with Front / Three-quarter / Side / Back controls and vendored runtime.
-- **[QC contact sheet](sunghoon/final_fit/renders/sunghoon_final_clean_sheet.jpg)** — bust and full-body views, plus individual renders in `renders/final_clean_qc/` and reference-fitting checks in `renders/fit_qc_v11/`.
-- **[Execution state](sunghoon/final_fit/AGENT_EXECUTION_STATE.md)** — build/verification record and honest remaining limitations.
+- **[Sunghoon_FACE_FITTED_FINAL.blend](sunghoon/final_fit/Sunghoon_FACE_FITTED_FINAL.blend)** — packed editable master with **one coherent cylindrical face atlas** (`u`=azimuth around the existing head's vertical axis, `v`=height) baked onto a new `UVMap` and material `MAT_FACE_FIT_CYLINDRICAL`. Built from the untouched approved front reference and cleaned profile plates; no `EXTEND`, no clamped pixels, no normal-based mixing, and no reuse of the old v11 node graph. Geometry of `FACE_FLOW_TRELLIS2_SWAPPED_HEAD` (582,388 verts), the body (357,547 verts) and `GEO_Neck_Clean` is byte-identical to the rejected master (verified by vertex/topology SHA-256); only the head UVs and material changed.
+- **[Sunghoon_FACE_FITTED_FINAL.glb](sunghoon/final_fit/Sunghoon_FACE_FITTED_FINAL.glb)** — exported from that fitted master and re-imported in a fresh Blender process: head 699,822 tris, body 607,057 tris, neck 476 tris, same materials, embedded 4096×2048 face atlas; re-import renders match the master. The separate `showcase/sunghoon_final_clean.glb` remains the earlier alternative clean-head asset and is not evidence for this assignment.
+- **[QC contact sheet](sunghoon/final_fit/renders/final_fit_sheet.jpg)** — Front / Three-quarter / Left profile / Right profile of the corrected master (`renders/final_fit_qc/`), plus renders of the re-imported GLB (`renders/final_fit_glb_qc/`). The old rejected renders remain under `renders/fit_qc_v11/` for audit only.
+- **[Fit report](sunghoon/final_fit/FACE_FIT_REPORT.md)** and **[execution state](sunghoon/final_fit/AGENT_EXECUTION_STATE.md)** — root-cause analysis of the rejected fit, the corrected mapping, verification numbers and honest remaining limitations.
+- **Scripts**: `sunghoon/final_fit/scripts/face_fit/` (`build_panorama.py`, `apply_panorama_fit.py`, `config.json`, `render_qc.py`, verification scripts). The rejected `fit_face_projection.py` is archived at `scripts/archive_rejected/fit_face_projection_v11_FAILED.py`.
 
-The fitted master keeps the existing Sunghoon head geometry (582,388 vertices); the clean-head showcase GLB is the separate portable coherent reconstruction. Reference images and reconstruction scripts are included under `sunghoon/final_fit/refs/` and `sunghoon/final_fit/scripts/`.
+Honest limits: this is a texture/UV fit only; the projected eyes follow the existing narrow eye opening, profile silhouette features are derived from the front projection, a faint low-contrast tone variation remains on the right cheek where the reference sideburn was removed, and the rear hair/crown uses hair/gold fallbacks. The earlier clean replacement-head master is preserved as a separate alternative asset.
 
 ---
 

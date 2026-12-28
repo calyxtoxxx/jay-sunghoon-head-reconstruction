@@ -47,28 +47,36 @@ blender -b --factory-startup -P work_fix/hands_on/render_assembled.py -- work_fi
 node scripts/capture_final_clean.mjs
 ```
 
-## Corrected assignment — reference fit on the EXISTING Flow head (latest, 2026-12-28)
+## Corrected assignment — reference fit on the EXISTING Flow head (2026-12-28, v2 latest)
 
-The user corrected the priority after the clean replacement-head delivery: keep the existing `FACE_FLOW_TRELLIS2_SWAPPED_HEAD` and fit the approved facial reference onto it through projection / UV / material alignment. This was executed in `fit_face_projection.py`, which opens the preserved `Sunghoon_HANDS_ON_FINAL.blend` checkpoint and does not replace the head.
+**Status: corrected fit executed, verified and saved.** The first corrected-assignment delivery (v11, commit `da20403`, master SHA-256 `AEC01B61…A4D006`) was **REJECTED** after visual inspection (pale rectangular cheek patches, ghosted/overlapping facial features, stretched details, profile bands, poor three-quarter integration). That delivery is preserved for audit at `archive_rejected/face_fit_v11_failed/Sunghoon_FACE_FITTED_FINAL_rejected_da20403.blend` and is not used as evidence.
 
-### What was actually modified
-- Mesh `FACE_FLOW_TRELLIS2_SWAPPED_HEAD`: geometry unchanged, 582,388 vertices; material `MAT_FACE_SOURCE_HEADCROWN_RETEXTURED` node tree rebuilt with object-space projection.
-- New packed reference images: `portrait_clean_forehead.png` (1024²), `sideL_head.png` (490×480), `sideR_head.png` (490×480).
-- Existing packed atlas `atlas_C` retained as rear hair/crown source; existing roughness/metal texture chain retained.
-- Body `SUNGHOON_REMAKE_BODY_NO_OLD_HEAD` and clean neck `GEO_Neck_Clean` preserved unchanged.
+### Root causes found in the rejected `fit_face_projection.py`
+- Front coordinates were clamped to a rectangle and sampled with `EXTEND`, so background/border pixels were stretched across the cheeks.
+- The "cleaned" front portrait used by the fit (`portrait_clean_forehead.png`) itself contained the pale rectangular cheek infill; `portrait_square_skin.png` had similar nearest-skin patches.
+- Front/side/back references were mixed by **surface normal** across 18,792 disconnected shells, so neighbouring shards sampled different references — producing the ghosted second eyes/mouth and jelly bands.
+- Side-reference mouth/eye features and sideburn locks were sampled onto the cheeks in the transition arc; coverage holes fell back to rear-hair colour.
 
-### Calibration achieved
-- Front projection: `px = 531 + 975.2067*(x-0.045)/0.287`, `py = 536.5 - 975.2067*(z-1.537)/0.268`, converted to normalized UV. Calibrated to eyes/brows/nose/mouth/chin in front and three-quarter checks.
-- Front pixels clamped below the forehead (x pixel 350..690, row 560..960) to clean portrait skin so no portrait-background stripes appear on cheeks/neck; above z≈1.555–1.578 the full reference remains so fringe/crown keep their real appearance.
-- Side profiles use the calibrated right/left approved plates via depth axis, blended only on truly side-facing normals (|Nx| 0.58–0.93); profile detail fades below jaw z≈1.485–1.525 into uniform skin weight.
-- Version iterations v1–v11 inspected; v1 had wrong vertical scale (pale/oversized face), v2–v3 had side-plate white cheek blocks, v4–v10 corrected scale and blend weights, v11 removed rectangular jaw glitches.
+### Corrected method (v2, only UVs + material changed)
+- One cylindrical `UVMap` on the existing head: `u = azimuth about the vertical head axis`, `v = height`. One 4096×2048 `SUNGHOON_FACE_FIT_ATLAS` built for the actual outer radius of the head (radius map from the head's own vertices), so the approved image follows the 3D surface. Colour depends only on (azimuth, height) → all overlapping/hidden shells agree; no second face possible.
+- Front reference = untouched `sunghoon_portrait_square_1024.png` (approved closeup, real alpha matte); side plates = `sideL_head.png` / `sideR_head.png`. Calibration by landmark anchors measured on the actual mesh (crown top 1.697, hairline 1.548, eyes 1.5075, nose tip 1.471, mouth 1.444, chin 1.400; face centre x 0.043), piecewise-linear in height and lateral centre.
+- Reference selection by azimuth only: front 0–50° (fade to 66°), side plates 50–108°, rear fade 108–132°. No `EXTEND`, no clamping.
+- Frontal eye/nose/mouth features cleared from the side plates (normalised-convolution skin fill, skin-like sources only); the sideburn locks the front reference paints over the outer lower cheeks replaced by a local skin-gradient fill (sources restricted to skin-like pixels). A radius-based hair-strand rescue was tested (v15) and rejected (black patches on stray shells); disabled.
+- Gap fill = skin (never rear hair) inside the face arc; rear = hair on the head, gold on the crown, skin on the nape; nape behind the ears kept hair-coloured.
+- New material `MAT_FACE_FIT_CYLINDRICAL`: single packed image texture on the baked UVs (Principled, roughness 0.62). The old object-space graph `MAT_FACE_SOURCE_HEADCROWN_RETEXTURED` is removed from the saved master. Bake requirement satisfied — atlas is the baked texture, no procedural projection at render time.
+- Version sequence: v1 (first cylindrical atlas) exposed inverted side-fade and hole-fill bugs; v2–v7 fixed weights/gap fill; v8–v14 fixed jaw hole colour, nape hair, side-plate feature removal and skin inpainting; v15 strand rescue rejected; final = v14 recipe.
 
-### Final fitted checkpoint
-- `F:\jhcse\jay\sunghoon\Sunghoon_FACE_FITTED_FINAL.blend` — SHA-256 `AEC01B61D5A1B9FCA664735BA83D7081ECEB7B76FBBE8F15A3AD674AE8A4D006`, 96,965,990 bytes.
-- Verified reopen: 3 objects, head 582,388 verts, material present, all three reference images packed.
-- Intermediate viewport/QC checks: `work_fix/hands_on/fit_qc_v11/FIT11_000.jpg` (front), `_035.jpg` (three-quarter), `_090.jpg` and `_270.jpg` (profiles).
+### Final fitted deliverables
+- Master: `F:\jhcse\jay\sunghoon\Sunghoon_FACE_FITTED_FINAL.blend` — SHA-256 `67CC4F6AFD1D12940DE801759156D5CB20031A368E38F0DDE8ACC3D996980B3E`, 93,976,702 bytes.
+- GLB exported from that master: `F:\jhcse\jay\sunghoon\Sunghoon_FACE_FITTED_FINAL.glb` — SHA-256 `5EBDF2FEE03A5D4447701600038D2DC836CB1E61150E8BC1ACBF92D68FCEB381`, 76,457,936 bytes.
+- QC renders (master): `renders/final_fit_qc/FINAL_front.jpg`, `FINAL_threequarter.jpg`, `FINAL_leftprofile.jpg`, `FINAL_rightprofile.jpg`; re-imported GLB renders: `work_fix/fix1/qc_glb/`.
+- Reports: `work_fix/fix1/FACE_FIT_REPORT.md`, `verification_report.json`, `glb_reimport_report.json`.
 
-### Remaining limitations
-- The reference fit is intentionally a material/projection fit, not a new sculpt. Facial anatomy remains the existing Flow base; eyes/brows/nose/mouth now align substantially with the approved portrait in front/three-quarter views.
-- Exact profile retains some softened horizontal skin banding where the front plane transitions to the side plate; no rectangular glitch, black gap, or floating patch remains in the checked views.
-- The procedural material projection is Blender-native; a future portable GLB from this fitted master would require baking the projected material first. No new GLB was claimed for this checkpoint.
+### Verification
+- Geometry preservation: SHA-256 over vertex coordinates + loop topology of the head is identical to the rejected master (`dd52ef7d…32498b`); body and neck digests identical too. Only head UVs/material changed.
+- Master reopen: 3 objects; head 582,388 verts / 699,822 polys; material `MAT_FACE_FIT_CYLINDRICAL` with one image node (`SUNGHOON_FACE_FIT_ATLAS`, 4096×2048, packed); UV layer present.
+- GLB fresh-process re-import: 3 meshes — head 699,822 tris (583,359 split verts), body 607,057 tris, neck 476 tris; same materials; embedded `face_panorama` 4096×2048 plus body images; head world bbox identical to master; re-import renders match master renders.
+
+### Remaining limitations (honest)
+- Texture/UV fit only, not a new sculpt, as required. The projected eyes follow the existing head's narrow eye opening, so they read narrower than the reference; the profile silhouette features come from the front projection and are softer than the side plate; the reference plates have slightly different proportions from the Flow head, so local stretch remains between anchors; a faint low-contrast tone variation (~10–15 %) remains on the right cheek where the reference sideburn was removed; the rear hair/crown uses hair/gold fallbacks and is not a full turntable material.
+- No beauty-render campaign, new head, new hair, new crown, new body or replacement character was produced for this correction.
