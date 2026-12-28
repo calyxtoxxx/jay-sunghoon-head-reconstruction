@@ -1,6 +1,19 @@
 # Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
 
-## Latest — Face fit V3: visibility-aware camera projection on the existing Flow head (2026-12-28)
+## Latest — Face fit Recovery V1: reference-faithful skin re-bake on the preserved Flow head (2026-12-28, branch `recovery/sunghoon-face-v1`)
+
+The V3 camera-projection fit (`e8f3a60`) is superseded. V3 is kept in the repository for audit only. Recovery V1 re-bakes the skin region of the untouched source checkpoint's head atlas from the approved references and leaves every other surface (hair, crown, garment, neck, back/nape) and all geometry untouched.
+
+- **Delivery folder:** [`sunghoon/final_fit/recovery_v1/`](sunghoon/final_fit/recovery_v1/) — see its [README.md](sunghoon/final_fit/recovery_v1/README.md) and [RECOVERY_REPORT.md](sunghoon/final_fit/recovery_v1/RECOVERY_REPORT.md).
+- **Final editable master:** [`Sunghoon_Recovery_FaceFit_V1.blend`](sunghoon/final_fit/recovery_v1/Sunghoon_Recovery_FaceFit_V1.blend) — 88,131,982 bytes, SHA-256 `F61627A1E0C9744119F9742BC13F584AD1C0A9AD7778E7001EF62C688BBAC93B`; all 5 textures packed (new `SUNGHOON_RECOVERY_SKIN_ATLAS` 4096²).
+- **Final GLB (exported from that master, re-imported and inspected):** [`Sunghoon_Recovery_FaceFit_V1.glb`](sunghoon/final_fit/recovery_v1/Sunghoon_Recovery_FaceFit_V1.glb) — 80,098,800 bytes, SHA-256 `7E8E155D6C9961186E7310388D5B267E11C718040AAC9B7D286CA0499EBD889B`.
+- **Source checkpoint (untouched):** `F:/jhcse/jay/sunghoon/Sunghoon_HANDS_ON_FINAL.blend`, SHA-256 `FB819EA287BF86ED8C5A30AF4BBC15CCC474B10777ABBEF59E29D7CA09AAE20F`. Geometry, UVs, material names and every non-skin texel are identical to it.
+- **QC:** [master sheet](sunghoon/final_fit/recovery_v1/qc/master_sheet.jpg), [zoom sheet](sunghoon/final_fit/recovery_v1/qc/zoom_sheet.jpg), [re-imported GLB sheet](sunghoon/final_fit/recovery_v1/qc/glb_sheet.jpg), [before/after](sunghoon/final_fit/recovery_v1/comparisons/before_after_sheet.jpg), [before/after zoom](sunghoon/final_fit/recovery_v1/comparisons/before_after_zoom_sheet.jpg).
+- **Method in one line:** MediaPipe landmarks register the approved closeup (`refs/closeup.jpg`) to the source's own front orthographic space by TPS; a cleaned 2400² front plate and an ear-calibrated `refs/side.jpg` plate are baked per texel through the original UV triangles of 75,835 skin polygons (front, cheek/ear side zone with protruding hair strands kept, ear volume) into the 4096² atlas; non-skin texels, UVs and the material graph are unchanged.
+- **Honest limits:** albedo-only recovery (no sculpt/topology/rig change); the ear and profile are softer than the closeup because the approved side photo is small; a few crinkled temple/ear-front source micro-shells read as pale skin flaps in tight profile close-ups; the left profile uses the approved right-profile plate mirrored.
+
+
+## Earlier attempt (superseded) — Face fit V3: visibility-aware camera projection on the existing Flow head (2026-12-28)
 
 The cylindrical-atlas fit (commit `8cac72e`) has been superseded by a localized, visibility-aware camera-projected fit. Source checkpoint: `Sunghoon_HANDS_ON_FINAL.blend` (SHA-256 `FB819EA287BF86ED8C5A30AF4BBC15CCC474B10777ABBEF59E29D7CA09AAE20F`, untouched).
 

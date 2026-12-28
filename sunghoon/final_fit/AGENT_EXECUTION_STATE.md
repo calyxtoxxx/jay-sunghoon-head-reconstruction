@@ -80,3 +80,8 @@ node scripts/capture_final_clean.mjs
 ### Remaining limitations (honest)
 - Texture/UV fit only, not a new sculpt, as required. The projected eyes follow the existing head's narrow eye opening, so they read narrower than the reference; the profile silhouette features come from the front projection and are softer than the side plate; the reference plates have slightly different proportions from the Flow head, so local stretch remains between anchors; a faint low-contrast tone variation (~10–15 %) remains on the right cheek where the reference sideburn was removed; the rear hair/crown uses hair/gold fallbacks and is not a full turntable material.
 - No beauty-render campaign, new head, new hair, new crown, new body or replacement character was produced for this correction.
+
+## Recovery V1 delivered (2026-12-28, branch recovery/sunghoon-face-v1, merged to main)
+
+V3 (e8f3a60) is superseded. Recovery V1 re-bakes only the skin region of the untouched source checkpoint's head atlas from the approved references; geometry, UVs, material graph and all non-skin texels are identical to Sunghoon_HANDS_ON_FINAL.blend (SHA-256 FB819EA2...09AAE20F verified).
+Delivery: sunghoon/final_fit/recovery_v1/ (Sunghoon_Recovery_FaceFit_V1.blend, SHA-256 F61627A1E0C9744119F9742BC13F584AD1C0A9AD7778E7001EF62C688BBAC93B; Sunghoon_Recovery_FaceFit_V1.glb, SHA-256 7E8E155D6C9961186E7310388D5B267E11C718040AAC9B7D286CA0499EBD889B; packed atlas SUNGHOON_RECOVERY_SKIN_ATLAS 4096 JPEG). Verification: fresh-process master reopen and fresh-scene GLB re-import passed; QC sheets in recovery_v1/qc and recovery_v1/comparisons. See recovery_v1/README.md and RECOVERY_REPORT.md.

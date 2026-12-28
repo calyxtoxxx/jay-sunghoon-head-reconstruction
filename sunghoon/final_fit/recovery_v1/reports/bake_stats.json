@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "atlas_res": 4096,
+  "z_lo": 1.392,
+  "z_hi": 1.56,
+  "af_max": 112.0,
+  "ear_y": [
+   -0.02,
+   0.028
+  ],
+  "ear_z": [
+   1.46,
+   1.5225
+  ],
+  "ear_xoff": [
+   0.05,
+   0.125
+  ],
+  "temple_z": 1.523,
+  "protrude": 0.0028,
+  "side_grid_th": 2.5,
+  "side_grid_z": 0.005,
+  "side_dilate_th": 2,
+  "side_dilate_z": 2,
+  "front_start": 64.0,
+  "front_end": 78.0,
+  "left_mode": "mirror",
+  "adj_radius": 0.008,
+  "adj_min_af": 46.0,
+  "island_skin_frac": 0.25,
+  "cx": 0.045,
+  "cy": 0.0,
+  "bleed_px": 0.9
+ },
+ "W_polys": 75835,
+ "written_texels": 1872588
+}
