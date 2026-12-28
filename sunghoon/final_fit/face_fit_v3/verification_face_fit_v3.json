@@ -1,0 +1,362 @@
+{
+ "source": {
+  "path": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_HANDS_ON_FINAL.blend",
+  "sha256": "fb819ea287bf86ed8c5a30af4bbc15ccc474b10777abbef59e29d7ca09aae20f",
+  "bytes": 95169414,
+  "reopened": true,
+  "objects": {
+   "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+    "verts": 582388,
+    "polys": 699822,
+    "loops": 2099466,
+    "vertex_sha256": "265d8b3b3835977255d3f37c748155efb04b618911f262cc7dd29adca0214d2b",
+    "polygon_topology_sha256": "1f1c9c1b6792bb3838962b4bc9462d1a0b9860c923a634b4402a498f6af0ffab",
+    "materials": [
+     "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+    ],
+    "uv_layers": [
+     "UVMap"
+    ],
+    "material_index_counts": {
+     "0": 699822
+    }
+   },
+   "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+    "verts": 357547,
+    "polys": 607057,
+    "loops": 1821171,
+    "vertex_sha256": "b3956feb7d40256340634c3758dc023f12691b46f692bbec357040daccb6d197",
+    "polygon_topology_sha256": "5667d56e966dd6042ba1a38aa0a3f36dfa29b594e74c2a30ad86c1e07d4549b9",
+    "materials": [
+     "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+    ],
+    "uv_layers": [
+     "UVMap"
+    ],
+    "material_index_counts": {
+     "0": 607057
+    }
+   },
+   "GEO_Neck_Clean": {
+    "verts": 240,
+    "polys": 194,
+    "loops": 864,
+    "vertex_sha256": "6dcc49c598f87417438a2a3a4bae39d4d6d7ba93aba5aee8ca366f2e6b76f895",
+    "polygon_topology_sha256": "5cb8b6585c147588d8c25ed605139b9ba8d6c779a13fa72b2780e96e18a3ed1f",
+    "materials": [
+     "MAT_SKIN_NECK_CLEAN"
+    ],
+    "uv_layers": [],
+    "material_index_counts": {
+     "0": 194
+    }
+   }
+  },
+  "packed_images": [
+   {
+    "name": "atlas_C.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_0",
+    "size": [
+     4096,
+     4096
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_1",
+    "size": [
+     4096,
+     4096
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_1.001",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_2",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "SUNGHOON_PORTRAIT_RETEXTURED_basecolor",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   }
+  ]
+ },
+ "final": {
+  "path": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FIT_V3_FINAL.blend",
+  "sha256": "078279b1638b9b9f678f7ac3f43b8a98ca6ff25fade301b30b13c645c43ef9fe",
+  "bytes": 98015586,
+  "reopened": true,
+  "objects": {
+   "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+    "verts": 582388,
+    "polys": 699822,
+    "loops": 2099466,
+    "vertex_sha256": "265d8b3b3835977255d3f37c748155efb04b618911f262cc7dd29adca0214d2b",
+    "polygon_topology_sha256": "1f1c9c1b6792bb3838962b4bc9462d1a0b9860c923a634b4402a498f6af0ffab",
+    "materials": [
+     "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+     "MAT_FACE_FIT_V3_BAKED"
+    ],
+    "uv_layers": [
+     "UVMap",
+     "FaceBakeUV"
+    ],
+    "material_index_counts": {
+     "0": 682584,
+     "1": 17238
+    }
+   },
+   "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+    "verts": 357547,
+    "polys": 607057,
+    "loops": 1821171,
+    "vertex_sha256": "b3956feb7d40256340634c3758dc023f12691b46f692bbec357040daccb6d197",
+    "polygon_topology_sha256": "5667d56e966dd6042ba1a38aa0a3f36dfa29b594e74c2a30ad86c1e07d4549b9",
+    "materials": [
+     "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+    ],
+    "uv_layers": [
+     "UVMap"
+    ],
+    "material_index_counts": {
+     "0": 607057
+    }
+   },
+   "GEO_Neck_Clean": {
+    "verts": 240,
+    "polys": 194,
+    "loops": 864,
+    "vertex_sha256": "6dcc49c598f87417438a2a3a4bae39d4d6d7ba93aba5aee8ca366f2e6b76f895",
+    "polygon_topology_sha256": "5cb8b6585c147588d8c25ed605139b9ba8d6c779a13fa72b2780e96e18a3ed1f",
+    "materials": [
+     "MAT_SKIN_NECK_CLEAN"
+    ],
+    "uv_layers": [],
+    "material_index_counts": {
+     "0": 194
+    }
+   }
+  },
+  "fit_region_counts": {
+   "0": 682584,
+   "1": 13491,
+   "2": 2004,
+   "3": 1743
+  },
+  "packed_images": [
+   {
+    "name": "atlas_C.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_0",
+    "size": [
+     4096,
+     4096
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_1",
+    "size": [
+     4096,
+     4096
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_1.001",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "Image_2",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   },
+   {
+    "name": "SUNGHOON_FACE_FIT_V3_BAKED",
+    "size": [
+     2048,
+     2048
+    ],
+    "packed": true
+   }
+  ]
+ },
+ "preservation": {
+  "head_geometry_unchanged": true,
+  "head_topology_unchanged": true,
+  "body_unchanged": true,
+  "neck_unchanged": true,
+  "head_not_deleted": true,
+  "head_vert_count": 582388,
+  "replacement_head_present": false
+ },
+ "source_material_slots": [
+  "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+ ],
+ "final_material_slots": [
+  "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+  "MAT_FACE_FIT_V3_BAKED"
+ ],
+ "source_uv_layers": [
+  "UVMap"
+ ],
+ "final_uv_layers": [
+  "UVMap",
+  "FaceBakeUV"
+ ],
+ "projection_counts": {
+  "front_primary": 13491,
+  "left_primary": 2004,
+  "right_primary": 1743,
+  "oblique_gap_fill": 0,
+  "assigned_total": {
+   "front": 13491,
+   "left": 2004,
+   "right": 1743,
+   "total": 17238
+  },
+  "hidden_polygons_incorrectly_selected_primary": 0,
+  "hidden_polygons_incorrectly_selected_gap_fill": 0,
+  "fit_region_counts_final": {
+   "0": 682584,
+   "1": 13491,
+   "2": 2004,
+   "3": 1743
+  }
+ },
+ "hidden_selection_recheck": {
+  "front": 0,
+  "left": 0,
+  "right": 0,
+  "total": 0
+ },
+ "glb_reimport": {
+  "path": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FIT_V3_FINAL.glb",
+  "exists": true,
+  "bytes": 43129544,
+  "sha256": "3be78c5f64352b3004b2ff43faab291fa9a067e80e2e5b5c1ac9bcee76eabc43",
+  "imported": true,
+  "objects": {
+   "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+    "type": "MESH",
+    "polys": 699822,
+    "verts": 589051,
+    "materials": [
+     "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+     "MAT_FACE_FIT_V3_BAKED"
+    ]
+   },
+   "GEO_Neck_Clean": {
+    "type": "MESH",
+    "polys": 476,
+    "verts": 240,
+    "materials": [
+     "MAT_SKIN_NECK_CLEAN"
+    ]
+   },
+   "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+    "type": "MESH",
+    "polys": 607057,
+    "verts": 357600,
+    "materials": [
+     "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+    ]
+   }
+  },
+  "total_head_polys": 699822,
+  "materials": [
+   "MAT_FACE_FIT_V3_BAKED",
+   "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+   "MAT_SKIN_NECK_CLEAN",
+   "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+  ],
+  "images": [
+   {
+    "name": "atlas_C",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   {
+    "name": "Image_0",
+    "size": [
+     4096,
+     4096
+    ]
+   },
+   {
+    "name": "Image_1",
+    "size": [
+     4096,
+     4096
+    ]
+   },
+   {
+    "name": "Image_1.001",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   {
+    "name": "Image_2",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   {
+    "name": "SUNGHOON_FACE_FIT_V3_BAKED",
+    "size": [
+     2048,
+     2048
+    ]
+   }
+  ]
+ },
+ "requirements": {
+  "no_body_neck_changes": true,
+  "no_head_deleted": true,
+  "no_replacement_head": true,
+  "no_hidden_selected": true,
+  "face_material_only_on_selected_polys": true,
+  "master_reopened": true,
+  "glb_reimported": true
+ }
+}

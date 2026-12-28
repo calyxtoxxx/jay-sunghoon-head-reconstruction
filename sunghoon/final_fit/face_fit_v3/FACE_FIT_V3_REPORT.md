@@ -1,0 +1,45 @@
+# Sunghoon existing-head face fit V3 — visibility-aware camera projection
+
+## Source (untouched)
+`Sunghoon_HANDS_ON_FINAL.blend` — 95,169,414 bytes, SHA-256 `FB819EA287BF86ED8C5A30AF4BBC15CCC474B10777ABBEF59E29D7CA09AAE20F`. The pipeline opens it read-only and never saves over it.
+
+## Deliverables
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `Sunghoon_FACE_FIT_V3_WORK.blend` (pre-bake working master with all fitting UV layers/materials) | 123,715,829 | `385430DB5645AE73BC948F8A040F30A619C632581C4A347ECC066A749A2ED683` |
+| `Sunghoon_FACE_FIT_V3_FINAL.blend` (baked, slim, shipped master) | 98,015,586 | `078279B1638B9B9F678F7AC3F43B8A98CA6FF25FADE301B30B13C645C43EF9FE` |
+| `Sunghoon_FACE_FIT_V3_FINAL.glb` (exported from the final master, Draco-compressed) | 43,129,544 | `3BE78C5F64352B3004B2FF43FAAB291FA9A067E80E2E5B5C1AC9BCEE76EABC43` |
+
+## Pipeline (`scripts/face_fit_v3/`)
+1. **`inspect_face_mesh.py`** — opens the untouched source, records vertex/topology hashes for head, body and neck, material slots, UV layers and packed images; re-measures nose tip, mouth bump and chin silhouette on the existing head (matches the documented measurements in `config.json`).
+2. **`create_face_mask.py`** — MediaPipe FaceLandmarker (`tools/facefit-mpfb/testdata/face_landmarker.task`, 478 landmarks) on the approved `refs/closeup.jpg`. Face-only mask from the standard face-oval sequence `[10,338,297,332,284,251,389,356,454,323,361,288,397,365,379,378,400,377,152,148,176,149,150,136,172,58,132,93,234,127,162,21,54,103,67,109]`, small feathered edge (source sigma 16 px in the final config). Outputs `face_mask.png`, `face_mask_preview.png`. Profile crops are also detected for calibration.
+3. **`fit_reference_landmarks.py`** — measured landmark correspondences (eyes/iris centres, inner+outer corners, brows, nasion, nose bridge, tip, columella, subnasale, nostrils, alar, mouth corners, lip centre/top/bottom, chin, lower jaw, jaw boundaries, cheek boundaries, temples, forehead) plus the oval ring. A thin-plate-spline guide distributes the remaining ring/interior points; the image warp itself is **Delaunay piecewise-affine**, inverse-mapped into the front camera's 1024² pixel space (`face_reference_warped.png` / `_rgb.png` / `face_mask_warped.png`, `face_landmark_comparison.png`). Approved side head crops are piecewise-affine warped into their side camera pixel spaces with side landmarks and ear/nape anchors; side hair pixels are replaced by local skin-gradient fill and side skin is tone-matched toward the front reference.
+4. **`project_face_visibility.py`** — creates the orthographic front camera (x 0.045 central, z 1.48, ortho 0.18, 1024²) and left/right profile cameras calibrated from the approved side plates (1367 px/m, nose-tip anchors, respective handedness), plus oblique gap-fill cameras (±35°, ±65°, ±100°) that are reported separately and selected nothing in the final run. For every polygon centre it casts the **parallel ray through its projected pixel**, and requires the first BVH hit to be that polygon. It also samples a median-filtered depth buffer and rejects surfaces protruding >6 mm (front) / >4 mm (profiles) in front of the local surface (hair strands/floating shards), rejects the lateral dark hair of the preserved atlas (luminance prior), and uses the warped face-mask alpha. Outputs `front_polygons.npy`, `left_polygons.npy`, `right_polygons.npy` (primary), `*_primary_polygons.npy`, gap arrays, `face_selected_polygons.blend`, `face_visibility_front.png`, `visibility_report.json`, `face_tone_gain.json`.
+5. **`apply_face_fit.py`** — keeps the original material slot and flat `MAT_SOURCE` for every non-selected polygon; duplicates `UVMap` to `UVMap_SourceOriginal`; adds `FaceProjectUV_Front/Left/Right`; appends three material slots cloned from the original (preserving its roughness/metal chain) that multiply the approved reference by the measured tone gain and mix it over the original skin with a separate feathered grayscale mask; assigns camera-projected UVs via `bpy_extras.object_utils.world_to_camera_view` and local material slots only to the selected polygons. Saves `Sunghoon_FACE_FIT_V3_WORK.blend`.
+6. **`bake_face_fit.py`** — builds `FaceBakeUV` for the 17,238 affected polygons by tiling the calibrated camera UV layouts into one atlas (front left half; left/right profile tiles upper right), Cycles-bakes the combined materials into a 2048² packed image, dilates valid texels into the unused atlas padding, and creates one baked face material (`MAT_FACE_FIT_V3_BAKED`, base colour = baked atlas via `FaceBakeUV`; original roughness chain via `UVMap`). The shipped master keeps only `UVMap` (untouched original) + `FaceBakeUV`, and the original slot 0 + baked face slot 1. Fitting-only UV layers/images/materials remain in the WORK blend for audit. Saving is compressed.
+7. **`render_face_fit_qc.py`** — four views only: Front, Three-quarter (35°), Left profile (90°), Right profile (270°).
+8. **`verify_face_fit.py`** — full automated validation (below).
+9. **`export_face_fit_glb.py`** — exports the final master to GLB (Draco enabled).
+
+### Problems found and corrected during implementation
+- **Stale camera matrices** made the first UV assignment wrong (front UVs off by a constant); fixed with `view_layer.update()` before `world_to_camera_view`. Projection UVs now match the camera sanity point and have the expected ranges (front mean u≈0.48, v≈0.59; left mean 0.54/0.28; right 0.45/0.26).
+- **Tone step** at the reference/original-skin boundary: measured linear gain (original atlas median / reference median) over 9k+ skin polygons, applied in the materials.
+- **Feathered rim darkening**: RGBA reference textures were tinted by alpha at the rim; split into opaque RGB reference + separate grayscale mask for materials/bake.
+- **Side region**: full side-plate overlay on the cheek looked blotchy; side plates are now a cheek/temple/ear/nape supplement over a feathered side-face region, with dark source-hair polygons excluded using the preserved atlas luminance (hair stays original hair).
+- **Bake**: smart-UV split the fragmented mesh into tiny islands smaller than a texel (black patches); replaced with the tiled calibrated camera layouts. Atlas padding is dilated; final seam lines from RGBA rim tint removed by the RGB+mask split.
+
+## Automated verification (`verification_face_fit_v3.json`)
+- Head vertex-coordinate SHA-256 and polygon-topology SHA-256: **unchanged** (582,388 verts / 699,822 polys).
+- Body and neck: **unchanged** (identical hashes, material slots and UV layers).
+- Source head UV layers `['UVMap']` → final `['UVMap', 'FaceBakeUV']`; original `UVMap` data untouched (the duplicate preservation layer and fitting UV layers were dropped from the shipped master to stay under GitHub's 100 MB limit; they remain in the WORK blend).
+- Material slots: source `['MAT_FACE_SOURCE_HEADCROWN_RETEXTURED']` → final `['MAT_FACE_SOURCE_HEADCROWN_RETEXTURED', 'MAT_FACE_FIT_V3_BAKED']`. Final polygon counts by slot: 682,584 original / 17,238 baked face. No unrelated polygon uses the face material.
+- Projection selection: **13,491 front, 2,004 left, 1,743 right** strict visible polygons (total 17,238); oblique gap fill 0 in the final run. Hidden polygons incorrectly selected: **0** (re-checked independently on the final mesh with BVH rays for all three primary selections). Rejected inside-mask polygons: front 187,855 hidden + 2,653 depth-outlier + 2,086 lateral-hair; left 6,066 hidden + 818 outlier; right 6,259 hidden + 896 outlier.
+- Packed images in final: `atlas_C`, `Image_0`, `Image_1`, `Image_1.001`, `Image_2`, `SUNGHOON_FACE_FIT_V3_BAKED` (2048²) — all packed.
+- Master reopen: passed. GLB fresh-process re-import: passed — head 699,822 tris / 589,051 split verts with both materials, body 607,057 tris, neck 476 tris. Re-import renders in `renders/face_fit_v3_glb_qc/` match the master renders.
+
+## Honest remaining limitations
+- The fit is a **texture/UV projection overlay** on the existing stylized Flow head; geometry/anatomy is unchanged as required. The approved reference is a different camera/proportion set, so the result reads as the reference face fitted onto the existing head, not a perfect likeness.
+- Front and three-quarter are the strongest views. A soft boundary/tonal transition is still visible around the face oval at the temples, forehead and jaw where the reference dissolves into the original atlas skin.
+- Dark fragments and thin dark strips remain at the temple/sideburn/ear and in the profiles. These are polygons of the preserved original hair/crown geometry (the source atlas is dark there) outside the face-region mask; the original materials were intentionally preserved for non-face surfaces.
+- Profile views show the front reference on the face silhouette and side-supplemented ear/cheek skin; they are coherent but softer/less detailed than a dedicated side fit, and the crown tassels/cap remain the original dark material.
+- No new head, hair, crown, body, beauty-render pipeline or replacement character was produced.

@@ -1,0 +1,24 @@
+{
+ "baked_polygons": 17238,
+ "bake_resolution": 2048,
+ "baked_image": "F:\\jhcse\\jay\\sunghoon\\work_fix/face_fit_v3\\SUNGHOON_FACE_FIT_V3_BAKED.png",
+ "final_blend": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FIT_V3_FINAL.blend",
+ "material_slots": [
+  [
+   0,
+   "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+  ],
+  [
+   1,
+   "MAT_FACE_FIT_V3_BAKED"
+  ]
+ ],
+ "uv_layers": [
+  "UVMap",
+  "FaceBakeUV"
+ ],
+ "material_index_counts": {
+  "0": 682584,
+  "1": 17238
+ }
+}

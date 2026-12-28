@@ -1,0 +1,537 @@
+{
+ "source": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_HANDS_ON_FINAL.blend",
+ "source_sha256": "fb819ea287bf86ed8c5a30af4bbc15ccc474b10777abbef59e29d7ca09aae20f",
+ "source_bytes": 95169414,
+ "objects": {
+  "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+   "type": "MESH",
+   "verts": 582388,
+   "polys": 699822,
+   "loops": 2099466,
+   "vertex_sha256": "265d8b3b3835977255d3f37c748155efb04b618911f262cc7dd29adca0214d2b",
+   "loop_vertex_sha256": "8bd707cb6758ab9bb1ca66a152758ba891c1e75d3c31c5865ae0e9ac250688cc",
+   "loop_total_sha256": "4a0f2ae6777d16f0a79e2e0424d95375b9d0216b377384a9b2451e5d9eaaf16d",
+   "materials": [
+    "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED"
+   ],
+   "uv_layers": [
+    "UVMap"
+   ],
+   "bounds_min": [
+    -0.06442030519247055,
+    -0.12128692120313644,
+    1.3769999742507935
+   ],
+   "bounds_max": [
+    0.15442031621932983,
+    0.12128692865371704,
+    1.6969999074935913
+   ]
+  },
+  "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+   "type": "MESH",
+   "verts": 357547,
+   "polys": 607057,
+   "loops": 1821171,
+   "vertex_sha256": "b3956feb7d40256340634c3758dc023f12691b46f692bbec357040daccb6d197",
+   "loop_vertex_sha256": "b9dba460eb6134d5e188af416ed30d51949cb570a3724000f99c93f59ee64b24",
+   "loop_total_sha256": "7dd90d3a26fb8930bacf879e54dc89b288200eddab190eeb0f92f9c0e1c4968e",
+   "materials": [
+    "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+   ],
+   "uv_layers": [
+    "UVMap"
+   ],
+   "bounds_min": [
+    -0.3269611895084381,
+    -0.21912580728530884,
+    0.0
+   ],
+   "bounds_max": [
+    0.3269611895084381,
+    0.21912580728530884,
+    1.596367597579956
+   ]
+  },
+  "GEO_Neck_Clean": {
+   "type": "MESH",
+   "verts": 240,
+   "polys": 194,
+   "loops": 864,
+   "vertex_sha256": "6dcc49c598f87417438a2a3a4bae39d4d6d7ba93aba5aee8ca366f2e6b76f895",
+   "loop_vertex_sha256": "1636cf0227ff881a14e9b075897268dc26ee600e8a78a2f6571bde27475e32ef",
+   "loop_total_sha256": "60346cd643379330bac50f868d072c1f0e13f9282c1ba0ec7e2b235fe0921ffb",
+   "materials": [
+    "MAT_SKIN_NECK_CLEAN"
+   ],
+   "uv_layers": [],
+   "bounds_min": [
+    -0.004999999888241291,
+    -0.04800000041723251,
+    1.3949999809265137
+   ],
+   "bounds_max": [
+    0.0949999988079071,
+    0.03999999910593033,
+    1.5850000381469727
+   ]
+  }
+ },
+ "materials": {
+  "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED": {
+   "nodes": [
+    [
+     "Principled BSDF",
+     "ShaderNodeBsdfPrincipled",
+     null
+    ],
+    [
+     "Material Output",
+     "ShaderNodeOutputMaterial",
+     null
+    ],
+    [
+     "Image Texture",
+     "ShaderNodeTexImage",
+     "atlas_C.png"
+    ],
+    [
+     "Separate Color",
+     "ShaderNodeSeparateColor",
+     null
+    ],
+    [
+     "Image Texture.001",
+     "ShaderNodeTexImage",
+     "Image_1.001"
+    ]
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Image Texture",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Separate Color",
+     "Blue",
+     "Principled BSDF",
+     "Metallic"
+    ],
+    [
+     "Separate Color",
+     "Green",
+     "Principled BSDF",
+     "Roughness"
+    ],
+    [
+     "Image Texture.001",
+     "Color",
+     "Separate Color",
+     "Color"
+    ]
+   ]
+  },
+  "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED.001": {
+   "nodes": [
+    [
+     "Principled BSDF",
+     "ShaderNodeBsdfPrincipled",
+     null
+    ],
+    [
+     "Material Output",
+     "ShaderNodeOutputMaterial",
+     null
+    ],
+    [
+     "Image Texture",
+     "ShaderNodeTexImage",
+     "SUNGHOON_PORTRAIT_RETEXTURED_basecolor"
+    ]
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Image Texture",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ]
+   ]
+  },
+  "MAT_SKIN_NECK_CLEAN": {
+   "nodes": [
+    [
+     "Principled BSDF",
+     "ShaderNodeBsdfPrincipled",
+     null
+    ],
+    [
+     "Material Output",
+     "ShaderNodeOutputMaterial",
+     null
+    ]
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR": {
+   "nodes": [
+    [
+     "Principled BSDF",
+     "ShaderNodeBsdfPrincipled",
+     null
+    ],
+    [
+     "Material Output",
+     "ShaderNodeOutputMaterial",
+     null
+    ],
+    [
+     "Group",
+     "ShaderNodeGroup",
+     null
+    ],
+    [
+     "Image Texture",
+     "ShaderNodeTexImage",
+     "Image_0"
+    ],
+    [
+     "Separate Color",
+     "ShaderNodeSeparateColor",
+     null
+    ],
+    [
+     "Image Texture.001",
+     "ShaderNodeTexImage",
+     "Image_1"
+    ],
+    [
+     "Normal Map",
+     "ShaderNodeNormalMap",
+     null
+    ],
+    [
+     "Image Texture.002",
+     "ShaderNodeTexImage",
+     "Image_2"
+    ],
+    [
+     "Separate Color.001",
+     "ShaderNodeSeparateColor",
+     null
+    ],
+    [
+     "Image Texture.003",
+     "ShaderNodeTexImage",
+     "Image_1"
+    ]
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Image Texture",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Separate Color",
+     "Blue",
+     "Principled BSDF",
+     "Metallic"
+    ],
+    [
+     "Separate Color",
+     "Green",
+     "Principled BSDF",
+     "Roughness"
+    ],
+    [
+     "Image Texture.001",
+     "Color",
+     "Separate Color",
+     "Color"
+    ],
+    [
+     "Normal Map",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Image Texture.002",
+     "Color",
+     "Normal Map",
+     "Color"
+    ],
+    [
+     "Separate Color.001",
+     "Red",
+     "Group",
+     "Occlusion"
+    ],
+    [
+     "Image Texture.003",
+     "Color",
+     "Separate Color.001",
+     "Color"
+    ]
+   ]
+  }
+ },
+ "images": [
+  {
+   "name": "atlas_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": "F:\\jhcse\\jay\\sunghoon\\work_fix\\hands_on\\atlas_C.png"
+  },
+  {
+   "name": "Image_0",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "filepath": ""
+  },
+  {
+   "name": "Image_1",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "filepath": ""
+  },
+  {
+   "name": "Image_1.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": ""
+  },
+  {
+   "name": "Image_2",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": ""
+  },
+  {
+   "name": "SUNGHOON_PORTRAIT_RETEXTURED_basecolor",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": ""
+  }
+ ],
+ "measured_landmarks": {
+  "nose_tip": {
+   "x": 0.03931194543838501,
+   "y": -0.12128692120313644,
+   "z": 1.4715272188186646
+  },
+  "mouth_bump": {
+   "x": 0.04424331709742546,
+   "y": -0.10879525542259216,
+   "z": 1.447905421257019
+  },
+  "chin_lower_silhouette_z": 1.385571002960205,
+  "left_eye_arc_extent_x": [
+   -0.016961518675088882,
+   0.03498712554574013
+  ],
+  "right_eye_arc_extent_x": [
+   0.05501750111579895,
+   0.10687791556119919
+  ],
+  "head_bounds": {
+   "min": [
+    -0.06442030519247055,
+    -0.12128692120313644,
+    1.3769999742507935
+   ],
+   "max": [
+    0.15442031621932983,
+    0.12128692865371704,
+    1.6969999074935913
+   ]
+  },
+  "config_head_landmarks": {
+   "note": "2D (world x,z) landmarks measured on FACE_FLOW_TRELLIS2_SWAPPED_HEAD in the 2026-12-28 fit work (work_fix/fix1/landmarks.py, probe_depth.py, measure_head.py). x from front depth-buffer vertex cloud, z from the same; eye centres from the eyelid arcs at z=1.5075, nose tip from the frontmost vertex in the central face box, mouth from the lip depth bump, chin from the lower face silhouette. See work_fix/fix1/FACE_FIT_REPORT.md and the prior config.json measured anchors.",
+   "left_eye_centre": [
+    0.0005,
+    1.5075
+   ],
+   "right_eye_centre": [
+    0.0865,
+    1.5075
+   ],
+   "left_eye_outer": [
+    -0.018,
+    1.5075
+   ],
+   "left_eye_inner": [
+    0.019,
+    1.5075
+   ],
+   "right_eye_inner": [
+    0.066,
+    1.5075
+   ],
+   "right_eye_outer": [
+    0.104,
+    1.5075
+   ],
+   "left_brow_centre": [
+    0.002,
+    1.524
+   ],
+   "right_brow_centre": [
+    0.078,
+    1.524
+   ],
+   "nasion": [
+    0.041,
+    1.522
+   ],
+   "nose_bridge_mid": [
+    0.041,
+    1.5
+   ],
+   "nose_tip": [
+    0.0393,
+    1.4715
+   ],
+   "nose_columella": [
+    0.0398,
+    1.467
+   ],
+   "subnasale": [
+    0.041,
+    1.461
+   ],
+   "left_nostril": [
+    0.0295,
+    1.472
+   ],
+   "right_nostril": [
+    0.05,
+    1.472
+   ],
+   "left_alar": [
+    0.024,
+    1.465
+   ],
+   "right_alar": [
+    0.056,
+    1.465
+   ],
+   "left_mouth_corner": [
+    0.019,
+    1.4435
+   ],
+   "right_mouth_corner": [
+    0.063,
+    1.4435
+   ],
+   "lip_centre": [
+    0.041,
+    1.444
+   ],
+   "upper_lip_top": [
+    0.041,
+    1.449
+   ],
+   "lower_lip_bottom": [
+    0.041,
+    1.439
+   ],
+   "chin_bottom": [
+    0.041,
+    1.4
+   ],
+   "left_lower_jaw": [
+    0.023,
+    1.407
+   ],
+   "right_lower_jaw": [
+    0.058,
+    1.407
+   ],
+   "left_jaw_boundary": [
+    -0.01,
+    1.428
+   ],
+   "right_jaw_boundary": [
+    0.094,
+    1.428
+   ],
+   "left_cheek_boundary": [
+    -0.022,
+    1.482
+   ],
+   "right_cheek_boundary": [
+    0.108,
+    1.482
+   ],
+   "left_temple": [
+    -0.03,
+    1.522
+   ],
+   "right_temple": [
+    0.116,
+    1.522
+   ],
+   "forehead_top": [
+    0.043,
+    1.548
+   ],
+   "forehead_centre": [
+    0.043,
+    1.535
+   ],
+   "eye_bridge": [
+    0.041,
+    1.512
+   ]
+  }
+ },
+ "head_object": "FACE_FLOW_TRELLIS2_SWAPPED_HEAD"
+}

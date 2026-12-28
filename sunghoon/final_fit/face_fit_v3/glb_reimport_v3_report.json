@@ -1,0 +1,144 @@
+{
+ "glb": "F:\\jhcse\\jay\\sunghoon\\Sunghoon_FACE_FIT_V3_FINAL.glb",
+ "size": 43129544,
+ "sha256": "3be78c5f64352b3004b2ff43faab291fa9a067e80e2e5b5c1ac9bcee76eabc43",
+ "objects": {
+  "FACE_FLOW_TRELLIS2_SWAPPED_HEAD": {
+   "type": "MESH",
+   "verts": 589051,
+   "polys": 699822,
+   "materials": [
+    "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+    "MAT_FACE_FIT_V3_BAKED"
+   ],
+   "uvs": [
+    "UVMap",
+    "UVMap.001"
+   ],
+   "world_min": [
+    -0.06442,
+    -0.12129,
+    1.377
+   ],
+   "world_max": [
+    0.15442,
+    0.12129,
+    1.697
+   ]
+  },
+  "GEO_Neck_Clean": {
+   "type": "MESH",
+   "verts": 240,
+   "polys": 476,
+   "materials": [
+    "MAT_SKIN_NECK_CLEAN"
+   ],
+   "uvs": [],
+   "world_min": [
+    -0.005,
+    -0.048,
+    1.395
+   ],
+   "world_max": [
+    0.095,
+    0.04,
+    1.585
+   ]
+  },
+  "SUNGHOON_REMAKE_BODY_NO_OLD_HEAD": {
+   "type": "MESH",
+   "verts": 357600,
+   "polys": 607057,
+   "materials": [
+    "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR"
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "world_min": [
+    -0.32696,
+    -0.21916,
+    0.0
+   ],
+   "world_max": [
+    0.32696,
+    0.21913,
+    1.59637
+   ]
+  }
+ },
+ "materials": [
+  {
+   "name": "MAT_FACE_FIT_V3_BAKED",
+   "images": [
+    "SUNGHOON_FACE_FIT_V3_BAKED",
+    "Image_1.001"
+   ]
+  },
+  {
+   "name": "MAT_FACE_SOURCE_HEADCROWN_RETEXTURED",
+   "images": [
+    "atlas_C",
+    "Image_1.001"
+   ]
+  },
+  {
+   "name": "MAT_SKIN_NECK_CLEAN",
+   "images": []
+  },
+  {
+   "name": "MAT_SUNGHOON_REMAKE_BODY_PROJECTED_PBR",
+   "images": [
+    "Image_0",
+    "Image_1",
+    "Image_2",
+    "Image_1"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "name": "atlas_C",
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "Image_0",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "Image_1",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "Image_1.001",
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "Image_2",
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "SUNGHOON_FACE_FIT_V3_BAKED",
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "armatures": 0
+}

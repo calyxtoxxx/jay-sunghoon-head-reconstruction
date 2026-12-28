@@ -1,6 +1,17 @@
 # Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
 
-## Latest Sunghoon delivery — corrected reference fit on the EXISTING Flow head (2026-12-28)
+## Latest — Face fit V3: visibility-aware camera projection on the existing Flow head (2026-12-28)
+
+The cylindrical-atlas fit (commit `8cac72e`) has been superseded by a localized, visibility-aware camera-projected fit. Source checkpoint: `Sunghoon_HANDS_ON_FINAL.blend` (SHA-256 `FB819EA287BF86ED8C5A30AF4BBC15CCC474B10777ABBEF59E29D7CA09AAE20F`, untouched).
+
+- **[Sunghoon_FACE_FIT_V3_FINAL.blend](Sunghoon_FACE_FIT_V3_FINAL.blend)** — 98,015,586 bytes, SHA-256 `078279B1638B9B9F678F7AC3F43B8A98CA6FF25FADE301B30B13C645C43EF9FE`. Existing head/body/neck geometry is byte-identical to the source (vertex + topology SHA-256); only the head gains face-projection UV layers and materials plus a baked face material. Original `UVMap` data and original `MAT_FACE_SOURCE_HEADCROWN_RETEXTURED` remain on every non-selected polygon. Final slots: original + `MAT_FACE_FIT_V3_BAKED` (17,238 affected polygons of 699,822). Packed baked atlas: 2048².
+- **[Sunghoon_FACE_FIT_V3_FINAL.glb](Sunghoon_FACE_FIT_V3_FINAL.glb)** — 43,129,544 bytes, SHA-256 `3BE78C5F64352B3004B2FF43FAAB291FA9A067E80E2E5B5C1AC9BCEE76EABC43`, Draco-compressed, exported from the final master and re-imported in a fresh Blender process (head 699,822 tris, body 607,057 tris, neck 476 tris; both head materials and embedded textures present). Re-import renders match the master.
+- **QC:** [face_fit_v3_sheet.jpg](sunghoon/final_fit/face_fit_v3/face_fit_v3_sheet.jpg) — Front / Three-quarter / Left profile / Right profile of the final master (`renders/final_qc/`) plus re-imported GLB views (`renders/glb_qc/`).
+- **Method + report:** [scripts/face_fit_v3/](scripts/face_fit_v3/) and [FACE_FIT_V3_REPORT.md](sunghoon/final_fit/face_fit_v3/FACE_FIT_V3_REPORT.md), [verification_face_fit_v3.json](sunghoon/final_fit/face_fit_v3/verification_face_fit_v3.json), [visibility_report.json](sunghoon/final_fit/face_fit_v3/visibility_report.json).
+- **What V3 does:** MediaPipe face-oval mask on the approved closeup → Delaunay piecewise-affine landmark warp into the front camera → parallel-ray BVH/depth visibility selection per polygon (13,491 front, 2,004 left, 1,743 right; 0 hidden selections) → localized material slots with camera-projected UVs via `world_to_camera_view` → Cycles bake into one atlas and one baked face material. Non-face polygons keep the original material. Tone gain is measured against the preserved original skin. Side plates are piecewise-affine warped and tone-matched; dark source-hair polygons are excluded via the preserved atlas luminance.
+- **Honest limits:** texture/UV fit only; a soft boundary/tonal transition remains around the face oval at temples/forehead/jaw; dark fragments at the temple/sideburn/ear and in profiles are the preserved original hair/crown geometry; profiles are coherent but softer than the front. No new head, hair, crown, body, character or beauty pipeline was produced.
+
+## Previous delivery — corrected reference fit on the EXISTING Flow head (2026-12-28)
 
 The rejected projection fit (commit `da20403`) has been replaced. The corrected delivery is under **[`sunghoon/final_fit/`](sunghoon/final_fit/)**:
 
