@@ -1,5 +1,13 @@
 # Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
 
+## Latest — Recovery V1 **Polish 02**: collar-lining geometry repair + localized hairline/lining patches (2026-12-28, branch `recovery/sunghoon-face-v1-polish-02`, not merged to `main`)
+
+- **Delivery:** [`sunghoon/final_fit/recovery_v1_polish_02/`](sunghoon/final_fit/recovery_v1_polish_02/) — [README.md](sunghoon/final_fit/recovery_v1_polish_02/README.md), [GEOMETRY_CORRECTION_REPORT.md](sunghoon/final_fit/recovery_v1_polish_02/GEOMETRY_CORRECTION_REPORT.md), [MATERIAL_TEXTURE_REPORT.md](sunghoon/final_fit/recovery_v1_polish_02/MATERIAL_TEXTURE_REPORT.md), [EXECUTION_LOG.md](sunghoon/final_fit/recovery_v1_polish_02/EXECUTION_LOG.md).
+- **Master:** `Sunghoon_Recovery_FaceFit_Polish02.blend` — 88,102,824 bytes, SHA-256 `778A7B54E8A639B26347919D4487EAF5A717A256237F9E80E4E75274297D9F7B`. **GLB:** `Sunghoon_Recovery_FaceFit_Polish02.glb` — 80,069,524 bytes, SHA-256 `FED56FE63C7D83B0359138377B9F50F7DEA4C429499C0319A87D5B7F065CB635`. **Atlas:** `textures/SUNGHOON_POLISH02_SKIN_ATLAS.jpg` — SHA-256 `436A5E7B3FCF16AB1F136F46E834ADD7899F84223B0AED88DCDE6B9476E13292`.
+- **Identified & fixed:** the white jaw/collar wedges are the cream inner-collar lining shells (islands 6520/6985/10271/10918/13009/13524/13726/13545 on `FACE_FLOW_TRELLIS2_SWAPPED_HEAD`), reshaped in Blender (188 verts moved, tops compressed to one symmetric z = 1.4115 m, max −17.3 mm, radial tuck ≤1.8 mm; topology unchanged) and re-textured as cream pleated lining; hairline staircase inside face shells 11682/11697/4180 softened with a localized 4.5 mm ramp to original warm texels. Curl-relief and ear-root smoothing were tested and reverted (opened cracks).
+- **QC:** [neck before/after](sunghoon/final_fit/recovery_v1_polish_02/comparisons/neck_polish_vs_polish02_sheet.jpg), [master sheet](sunghoon/final_fit/recovery_v1_polish_02/qc/master_sheet.jpg), [close-ups](sunghoon/final_fit/recovery_v1_polish_02/qc/closeups_sheet.jpg), [GLB re-import](sunghoon/final_fit/recovery_v1_polish_02/qc/glb_sheet.jpg).
+
+
 ## Latest — Recovery V1 **Polish**: geometry-aware sideburn / ear / hairline / neck refinements (2026-12-28, branch `recovery/sunghoon-face-v1-polish`, not yet merged to `main`)
 
 Recovery V1 (`c2caaf2`) is kept untouched as the baseline. The polish pass refines the remaining integration defects around the temples, ear front, sideburns, jaw and neck.
