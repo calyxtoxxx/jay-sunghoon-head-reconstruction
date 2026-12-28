@@ -1,4 +1,20 @@
-# Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction (v5)
+# Jay &amp; Sunghoon — Reference-Driven 3D Head Reconstruction
+
+## Latest Sunghoon delivery — final fitted face and showcase
+
+The new Sunghoon delivery is under **[`sunghoon/final_fit/`](sunghoon/final_fit/)**:
+
+- **[Sunghoon_FACE_FITTED_FINAL.blend](sunghoon/final_fit/Sunghoon_FACE_FITTED_FINAL.blend)** — packed editable Blender master with the approved portrait fitted directly onto the existing Flow source head through calibrated object-space projection, aligned left/right profile plates, preserved body/crown/scepter, and packed references.
+- **[sunghoon_final_clean.glb](sunghoon/final_fit/showcase/sunghoon_final_clean.glb)** — portable coherent-head showcase GLB (32 meshes, 472,384 vertices, 7 materials, fresh-process re-import verified).
+- **[Live showcase source](sunghoon/final_fit/showcase/index.html)** — Three.js viewer with Front / Three-quarter / Side / Back controls and vendored runtime.
+- **[QC contact sheet](sunghoon/final_fit/renders/sunghoon_final_clean_sheet.jpg)** — bust and full-body views, plus individual renders in `renders/final_clean_qc/` and reference-fitting checks in `renders/fit_qc_v11/`.
+- **[Execution state](sunghoon/final_fit/AGENT_EXECUTION_STATE.md)** — build/verification record and honest remaining limitations.
+
+The fitted master keeps the existing Sunghoon head geometry (582,388 vertices); the clean-head showcase GLB is the separate portable coherent reconstruction. Reference images and reconstruction scripts are included under `sunghoon/final_fit/refs/` and `sunghoon/final_fit/scripts/`.
+
+---
+
+# Original v5 reconstruction notes
 
 **Status: FIRST-PASS CANDIDATES — LIKENESS GATE NOT PASSED — NOT RUNTIME-INTEGRATED.**
 

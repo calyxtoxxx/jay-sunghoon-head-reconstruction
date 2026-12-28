@@ -1,0 +1,44 @@
+﻿[
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\front.jpg",
+        "origin":  "F:\\jayhooncse\\character-production\\flow-output\\selected\\sunghoon_front_approved.jpg",
+        "bytes":  2206352,
+        "sha256":  "D5D8FE313857E9D9112DB677D03DF9F0CC19D95FD664DA0E8CB93184983E8044"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\back.jpg",
+        "origin":  "F:\\jayhooncse\\character-production\\flow-output\\selected\\sunghoon_back_approved.jpg",
+        "bytes":  2218548,
+        "sha256":  "FBFECE378DC01573075C78F62CF89DA8F9DDAAD96CF0514650D9EAA9255C048E"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\closeup.jpg",
+        "origin":  "F:\\jayhooncse\\character-production\\flow-output\\selected\\sunghoon_closeup_approved.jpg",
+        "bytes":  2649667,
+        "sha256":  "DB3251B257D50D2676ABD0C53857345D8FF78AE2CAFE133A3BB09F87CBE4137C"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\side.jpg",
+        "origin":  "F:\\jayhooncse\\character-production\\flow-output\\selected\\sunghoon_side_approved.jpg",
+        "bytes":  2109123,
+        "sha256":  "7AFE79BC81A4E3C4F58E7629CF0727E320A951B4788A1C753866EE0E4D1BE3C7"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\threequarter.jpg",
+        "origin":  "F:\\jayhooncse\\character-production\\flow-output\\selected\\sunghoon_threequarter_approved.jpg",
+        "bytes":  2278589,
+        "sha256":  "3EF56A33F28ED76D11E1012716D27BE4E5CE2675626DEE8D1518C0651790FB67"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\base.jpeg",
+        "origin":  "F:\\downloads\\sunghoon base.jpeg",
+        "bytes":  4337296,
+        "sha256":  "4B6EF5E772E0D9DF7B9DC31E8685D8F9C9CDECC9503758637D9DD1E7CEBA6471"
+    },
+    {
+        "local":  "F:\\jhcse\\jay\\sunghoon\\refs\\smile.jpeg",
+        "origin":  "F:\\downloads\\sunghoon smile.jpeg",
+        "bytes":  4621401,
+        "sha256":  "4C9B8429CCEAED81E0D76BCED21B87D394AF895AE29BA87AFB786241878715C1"
+    }
+]
