@@ -1,0 +1,141 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "coat_front_chest.png",
+      "mean_luma": 0.2638,
+      "near_black": 0.004,
+      "rect": [
+        2,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "coat_front_chest.png",
+      "mean_luma": 0.2617,
+      "near_black": 0.0039,
+      "rect": [
+        454,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 2,
+      "label": "coat_front_embroidery.png",
+      "mean_luma": 0.2285,
+      "near_black": 0.0086,
+      "rect": [
+        906,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 3,
+      "label": "coat_front_embroidery.png",
+      "mean_luma": 0.226,
+      "near_black": 0.0085,
+      "rect": [
+        2,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 4,
+      "label": "coat_rear_embroidery.png",
+      "mean_luma": 0.2442,
+      "near_black": 0.0067,
+      "rect": [
+        454,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 5,
+      "label": "coat_rear_embroidery.png",
+      "mean_luma": 0.2405,
+      "near_black": 0.0068,
+      "rect": [
+        906,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 6,
+      "label": "coat_lower.png",
+      "mean_luma": 0.3062,
+      "near_black": 0.0165,
+      "rect": [
+        2,
+        972,
+        450,
+        450
+      ],
+      "row": 2
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 7,
+      "label": "coat_lower.png",
+      "mean_luma": 0.3051,
+      "near_black": 0.0165,
+      "rect": [
+        454,
+        972,
+        450,
+        450
+      ],
+      "row": 2
+    }
+  ],
+  "sheet": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\renders\\comparison_coat.png"
+}

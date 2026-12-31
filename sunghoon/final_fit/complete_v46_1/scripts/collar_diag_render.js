@@ -1,0 +1,1 @@
+const mat=D.materials.get('MAT_Sunghoon_TRELLIS2_PBR'); const node=mat.node_tree.nodes.get('Image Texture'); const im=D.images.load('F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_1/audit/collar_uv_diagnostic_texture.png', {check_existing:true}); im.colorspace_settings.name='sRGB'; node.image=im; return {node:node.name, image:im.name};

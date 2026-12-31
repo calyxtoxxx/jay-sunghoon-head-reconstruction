@@ -1,0 +1,1 @@
+const im=D.images.get('Sunghoon_BaseColor_Graded.png'); const pf=im.packed_file; const s=pf.data; const arr=new Uint8Array(s.length); for(let i=0;i<s.length;i++) arr[i]=s.charCodeAt(i)&255; fs.write_bytes('audit/packed_v46_basecolor.png', arr); return {bytes:arr.length};

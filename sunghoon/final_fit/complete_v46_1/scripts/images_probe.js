@@ -1,0 +1,1 @@
+const out=[]; for(const im of D.images){ out.push({name:im.name, filepath:im.filepath, packed:!!im.packed_file, packedBytes: im.packed_file?im.packed_file.size:null, size:[im.size[0],im.size[1]], colorspace:im.colorspace_settings.name, src:im.source}); } return out; 

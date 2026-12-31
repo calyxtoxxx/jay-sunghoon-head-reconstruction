@@ -1,0 +1,9 @@
+{
+  "covered": 258067,
+  "anomaly_pixels": 28582,
+  "filled_pixels": 28582,
+  "warm_after": 407,
+  "gold_pixels_preserved": 5808,
+  "pink_pixels_before": 216271,
+  "rule": "covered sleeve texels with hue 5..34 deg, saturation>0.30, value>0.18 -> nearest clean fabric within same covered patch + local blend; gold hue 34..55 untouched"
+}

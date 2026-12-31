@@ -1,0 +1,2 @@
+import { decodePNG } from './pnglib.mjs';
+for(const p of process.argv.slice(2)){ const img=decodePNG(p); const W=img.width,H=img.height,C=img.channels; const ch=new Array(4).fill(0).map(()=>({min:255,max:0,sum:0,hist:new Array(8).fill(0)})); for(let i=0;i<img.data.length;i+=C) for(let c=0;c<3;c++){ const v=img.data[i+c]; const s=ch[c]; s.min=Math.min(s.min,v);s.max=Math.max(s.max,v);s.sum+=v;s.hist[Math.floor(v/32)]++; } console.log(p, W+'x'+H, 'ch', ch.map(s=>({min:s.min,max:s.max,mean:+(s.sum/(W*H)).toFixed(1),hist:s.hist}))); }

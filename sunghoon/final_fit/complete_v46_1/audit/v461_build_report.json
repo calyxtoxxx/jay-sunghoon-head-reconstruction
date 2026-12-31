@@ -1,0 +1,705 @@
+{
+  "sleeveFaces": 40178,
+  "image_new_path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_1/textures/Sunghoon_BaseColor_Graded_V46_1.png",
+  "images_packed": [
+    "Sunghoon_BaseColor_Graded_V46_1.png",
+    "Sunghoon_Sleeve_BaseColor_V46_1.png",
+    "Sunghoon_Sleeve_ORM_V46_1.png"
+  ],
+  "fingerprints_match": true,
+  "mismatches": [],
+  "before": {
+    "Body_TRELLIS2_Costume": {
+      "verts": 61243,
+      "polys": 121746,
+      "hash": "beff4469"
+    },
+    "Eyebrow left": {
+      "verts": 18684,
+      "polys": 31140,
+      "hash": "964ebaca"
+    },
+    "Eyebrow right": {
+      "verts": 15696,
+      "polys": 26160,
+      "hash": "09f560ab"
+    },
+    "Eyelashes left": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "96859330"
+    },
+    "Eyelashes right": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "4ecf7e86"
+    },
+    "Eyes": {
+      "verts": 3140,
+      "polys": 6264,
+      "hash": "f21f948a"
+    },
+    "Gums": {
+      "verts": 2977,
+      "polys": 5808,
+      "hash": "499a3a42"
+    },
+    "Skin": {
+      "verts": 37280,
+      "polys": 73840,
+      "hash": "f87eeab9"
+    },
+    "Socket": {
+      "verts": 3130,
+      "polys": 5938,
+      "hash": "06bebb8b"
+    },
+    "Sunghoon hair back cap": {
+      "verts": 3977,
+      "polys": 7680,
+      "hash": "a4edb348"
+    },
+    "Sunghoon hair front shell": {
+      "verts": 4851,
+      "polys": 9424,
+      "hash": "863b5951"
+    },
+    "Teeth": {
+      "verts": 4412,
+      "polys": 8696,
+      "hash": "76fa31b3"
+    },
+    "Crown sapphire.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "f6633df6"
+    },
+    "Crown sapphire.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "09f6dd7e"
+    },
+    "Crown sapphire.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3e1575f8"
+    },
+    "Crown sapphire.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3d8017f5"
+    },
+    "Crown sapphire.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "6ba96818"
+    },
+    "Crown sapphire.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "c0adf314"
+    },
+    "Crown sapphire.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "729aaae3"
+    },
+    "Crown sapphire.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "ccb8ee21"
+    },
+    "Crown sapphire": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "95b50725"
+    },
+    "Crown rim.002": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "04353632"
+    },
+    "Crown rim.001": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "66f18239"
+    },
+    "Crown rim": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "8cf0d3fa"
+    },
+    "Crown point.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ed4945d0"
+    },
+    "Crown point.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "42cefa0c"
+    },
+    "Crown point.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2d899416"
+    },
+    "Crown point.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "90adbb5f"
+    },
+    "Crown point.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "b057124a"
+    },
+    "Crown point.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "8309d1ab"
+    },
+    "Crown point.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "39f6298d"
+    },
+    "Crown point.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "9641e3b1"
+    },
+    "Crown point": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "02c83d06"
+    },
+    "Crown pearl.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "7b298d62"
+    },
+    "Crown pearl.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "a9ae2f8e"
+    },
+    "Crown pearl.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "662085aa"
+    },
+    "Crown pearl.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4994b832"
+    },
+    "Crown pearl.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0224b404"
+    },
+    "Crown pearl.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "84c46c67"
+    },
+    "Crown pearl.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "86c9c2df"
+    },
+    "Crown pearl.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4cfe30b5"
+    },
+    "Crown pearl": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0a430670"
+    },
+    "Crown gold band": {
+      "verts": 192,
+      "polys": 96,
+      "hash": "e86d9e67"
+    },
+    "Crown filigree.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c484bbca"
+    },
+    "Crown filigree.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "a533c2c0"
+    },
+    "Crown filigree.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "d1843629"
+    },
+    "Crown filigree.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "de1028bf"
+    },
+    "Crown filigree.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2819f3c6"
+    },
+    "Crown filigree.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "f0355f3f"
+    },
+    "Crown filigree.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dda7e20b"
+    },
+    "Crown filigree.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c676a656"
+    },
+    "Crown filigree": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2b3a01c8"
+    },
+    "Studio floor": {
+      "verts": 4,
+      "polys": 1,
+      "hash": "e131fe79"
+    },
+    "Scepter scroll.001": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "609525d1"
+    },
+    "Scepter scroll": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "180fa145"
+    },
+    "Scepter lower scroll.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dd23f890"
+    },
+    "Scepter lower scroll": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ee374922"
+    },
+    "Scepter foot": {
+      "verts": 922,
+      "polys": 960,
+      "hash": "2ee9d693"
+    },
+    "Scepter crown socket": {
+      "verts": 96,
+      "polys": 66,
+      "hash": "f97b5727"
+    },
+    "Scepter collar.004": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "44eefe65"
+    },
+    "Scepter collar.003": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "47238ac5"
+    },
+    "Scepter collar.002": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "dac5d0e9"
+    },
+    "Scepter collar.001": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "22470e09"
+    },
+    "Scepter collar": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "da9d7b49"
+    },
+    "Royal scepter staff": {
+      "verts": 48,
+      "polys": 26,
+      "hash": "7aa7dae3"
+    },
+    "Gold star frame": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "20995315"
+    },
+    "Faceted sapphire star": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "69196329"
+    },
+    "Faceted sapphire star.back": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "beb4a6e1"
+    },
+    "Collar_stand_V32_neckfix": {
+      "verts": 1152,
+      "polys": 1152,
+      "hash": "8c889236"
+    }
+  },
+  "after": {
+    "Body_TRELLIS2_Costume": {
+      "verts": 61243,
+      "polys": 121746,
+      "hash": "beff4469"
+    },
+    "Eyebrow left": {
+      "verts": 18684,
+      "polys": 31140,
+      "hash": "964ebaca"
+    },
+    "Eyebrow right": {
+      "verts": 15696,
+      "polys": 26160,
+      "hash": "09f560ab"
+    },
+    "Eyelashes left": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "96859330"
+    },
+    "Eyelashes right": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "4ecf7e86"
+    },
+    "Eyes": {
+      "verts": 3140,
+      "polys": 6264,
+      "hash": "f21f948a"
+    },
+    "Gums": {
+      "verts": 2977,
+      "polys": 5808,
+      "hash": "499a3a42"
+    },
+    "Skin": {
+      "verts": 37280,
+      "polys": 73840,
+      "hash": "f87eeab9"
+    },
+    "Socket": {
+      "verts": 3130,
+      "polys": 5938,
+      "hash": "06bebb8b"
+    },
+    "Sunghoon hair back cap": {
+      "verts": 3977,
+      "polys": 7680,
+      "hash": "a4edb348"
+    },
+    "Sunghoon hair front shell": {
+      "verts": 4851,
+      "polys": 9424,
+      "hash": "863b5951"
+    },
+    "Teeth": {
+      "verts": 4412,
+      "polys": 8696,
+      "hash": "76fa31b3"
+    },
+    "Crown sapphire.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "f6633df6"
+    },
+    "Crown sapphire.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "09f6dd7e"
+    },
+    "Crown sapphire.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3e1575f8"
+    },
+    "Crown sapphire.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3d8017f5"
+    },
+    "Crown sapphire.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "6ba96818"
+    },
+    "Crown sapphire.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "c0adf314"
+    },
+    "Crown sapphire.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "729aaae3"
+    },
+    "Crown sapphire.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "ccb8ee21"
+    },
+    "Crown sapphire": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "95b50725"
+    },
+    "Crown rim.002": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "04353632"
+    },
+    "Crown rim.001": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "66f18239"
+    },
+    "Crown rim": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "8cf0d3fa"
+    },
+    "Crown point.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ed4945d0"
+    },
+    "Crown point.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "42cefa0c"
+    },
+    "Crown point.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2d899416"
+    },
+    "Crown point.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "90adbb5f"
+    },
+    "Crown point.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "b057124a"
+    },
+    "Crown point.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "8309d1ab"
+    },
+    "Crown point.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "39f6298d"
+    },
+    "Crown point.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "9641e3b1"
+    },
+    "Crown point": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "02c83d06"
+    },
+    "Crown pearl.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "7b298d62"
+    },
+    "Crown pearl.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "a9ae2f8e"
+    },
+    "Crown pearl.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "662085aa"
+    },
+    "Crown pearl.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4994b832"
+    },
+    "Crown pearl.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0224b404"
+    },
+    "Crown pearl.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "84c46c67"
+    },
+    "Crown pearl.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "86c9c2df"
+    },
+    "Crown pearl.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4cfe30b5"
+    },
+    "Crown pearl": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0a430670"
+    },
+    "Crown gold band": {
+      "verts": 192,
+      "polys": 96,
+      "hash": "e86d9e67"
+    },
+    "Crown filigree.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c484bbca"
+    },
+    "Crown filigree.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "a533c2c0"
+    },
+    "Crown filigree.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "d1843629"
+    },
+    "Crown filigree.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "de1028bf"
+    },
+    "Crown filigree.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2819f3c6"
+    },
+    "Crown filigree.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "f0355f3f"
+    },
+    "Crown filigree.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dda7e20b"
+    },
+    "Crown filigree.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c676a656"
+    },
+    "Crown filigree": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2b3a01c8"
+    },
+    "Studio floor": {
+      "verts": 4,
+      "polys": 1,
+      "hash": "e131fe79"
+    },
+    "Scepter scroll.001": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "609525d1"
+    },
+    "Scepter scroll": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "180fa145"
+    },
+    "Scepter lower scroll.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dd23f890"
+    },
+    "Scepter lower scroll": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ee374922"
+    },
+    "Scepter foot": {
+      "verts": 922,
+      "polys": 960,
+      "hash": "2ee9d693"
+    },
+    "Scepter crown socket": {
+      "verts": 96,
+      "polys": 66,
+      "hash": "f97b5727"
+    },
+    "Scepter collar.004": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "44eefe65"
+    },
+    "Scepter collar.003": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "47238ac5"
+    },
+    "Scepter collar.002": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "dac5d0e9"
+    },
+    "Scepter collar.001": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "22470e09"
+    },
+    "Scepter collar": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "da9d7b49"
+    },
+    "Royal scepter staff": {
+      "verts": 48,
+      "polys": 26,
+      "hash": "7aa7dae3"
+    },
+    "Gold star frame": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "20995315"
+    },
+    "Faceted sapphire star": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "69196329"
+    },
+    "Faceted sapphire star.back": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "beb4a6e1"
+    },
+    "Collar_stand_V32_neckfix": {
+      "verts": 1152,
+      "polys": 1152,
+      "hash": "8c889236"
+    }
+  }
+}

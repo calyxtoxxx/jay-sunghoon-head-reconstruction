@@ -1,0 +1,75 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": 1400,
+      "index": 0,
+      "label": "F1400",
+      "mean_luma": 0.2619,
+      "near_black": 0.0134,
+      "rect": [
+        82,
+        24,
+        289,
+        450
+      ],
+      "row": 0,
+      "time": 58.29
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "front.png",
+      "mean_luma": 0.2609,
+      "near_black": 0.0134,
+      "rect": [
+        534,
+        24,
+        289,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": 1400,
+      "index": 2,
+      "label": "F1400",
+      "mean_luma": 0.2581,
+      "near_black": 0.018,
+      "rect": [
+        82,
+        498,
+        289,
+        450
+      ],
+      "row": 1,
+      "time": 58.29
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 3,
+      "label": "back.png",
+      "mean_luma": 0.2569,
+      "near_black": 0.018,
+      "rect": [
+        534,
+        498,
+        289,
+        450
+      ],
+      "row": 1
+    }
+  ],
+  "sheet": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\renders\\comparison_full.png"
+}

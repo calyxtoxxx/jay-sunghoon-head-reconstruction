@@ -1,0 +1,1 @@
+const im=D.images.get('Sunghoon_BaseColor_Graded.png'); const pf=im.packed_file; return {type:typeof pf.data, ctor: pf.data && pf.data.constructor ? String(pf.data.constructor.name):null, keys: pf.data && typeof pf.data==='object' ? Object.keys(pf.data).slice(0,20):null, len: pf.data && pf.data.length, str: String(pf.data).slice(0,80)};

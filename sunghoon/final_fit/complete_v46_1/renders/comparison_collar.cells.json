@@ -1,0 +1,107 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "collar_front.png",
+      "mean_luma": 0.2661,
+      "near_black": 0.0073,
+      "rect": [
+        2,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "collar_front.png",
+      "mean_luma": 0.2644,
+      "near_black": 0.0072,
+      "rect": [
+        454,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 2,
+      "label": "collar_threequarter.png",
+      "mean_luma": 0.2586,
+      "near_black": 0.0049,
+      "rect": [
+        906,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 3,
+      "label": "collar_threequarter.png",
+      "mean_luma": 0.2578,
+      "near_black": 0.0045,
+      "rect": [
+        2,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 4,
+      "label": "collar_side.png",
+      "mean_luma": 0.2641,
+      "near_black": 0.0034,
+      "rect": [
+        454,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 5,
+      "label": "collar_side.png",
+      "mean_luma": 0.2631,
+      "near_black": 0.0034,
+      "rect": [
+        906,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    }
+  ],
+  "sheet": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\renders\\comparison_collar.png"
+}

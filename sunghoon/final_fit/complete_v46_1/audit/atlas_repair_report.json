@@ -1,0 +1,25 @@
+{
+  "collar": {
+    "rect": [
+      614,
+      1310,
+      671,
+      1367
+    ],
+    "pixels": 3364,
+    "target": [
+      82,
+      26,
+      59
+    ],
+    "source_sample_count": 2604
+  },
+  "coat": {
+    "mask_pixels": 370820,
+    "warm_pixels_detected": 26048,
+    "warm_pixels_filled": 26048,
+    "warm_after": 1610,
+    "gold_pixels_preserved": 16266,
+    "rule": "coat UV-masked hue 8..32 deg, saturation>0.32, value>0.18 -> nearest clean fabric within coat mask + local blend; gold hue 34..55 untouched"
+  }
+}

@@ -1,0 +1,3 @@
+import { decodePNG } from './pnglib.mjs';
+const img=decodePNG(process.argv[2]); const cols=60, rows=60; const W=img.width,H=img.height,C=img.channels;
+for(let gy=0;gy<rows;gy++){ let line=''; for(let gx=0;gx<cols;gx++){ let r=0,g=0,b=0,n=0; for(let y=Math.floor(gy*H/rows);y<Math.floor((gy+1)*H/rows);y++) for(let x=Math.floor(gx*W/cols);x<Math.floor((gx+1)*W/cols);x++){ const i=(y*W+x)*C; r+=img.data[i]; g+=img.data[i+1]; b+=img.data[i+2]; n++; } r/=n;g/=n;b/=n; let ch='.'; if(r>80&&r>g*2&&r>b*2) ch='R'; else if(b>80&&b>r*2&&b>g*2) ch='B'; else if(g>80&&g>r*2&&g>b*2) ch='G'; else if(r<40&&g<40&&b<40) ch=' '; else if(Math.abs(r-g)<20&&Math.abs(g-b)<20&&r>40) ch='.'; else ch='?'; line+=ch; } console.log(line); }

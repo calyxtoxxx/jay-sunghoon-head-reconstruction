@@ -1,0 +1,73 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "sleeve_uv_mask_overlay.png",
+      "mean_luma": 0.0121,
+      "near_black": 0.9353,
+      "rect": [
+        2,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "coat_uv_mask_overlay.png",
+      "mean_luma": 0.0208,
+      "near_black": 0.8723,
+      "rect": [
+        454,
+        24,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 2,
+      "label": "sleeve_anomaly_overlay.png",
+      "mean_luma": 0.0797,
+      "near_black": 0.0,
+      "rect": [
+        2,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0245,
+      "col": 1,
+      "frame": null,
+      "index": 3,
+      "label": "sleeve_texture_coverage.png",
+      "mean_luma": 0.0615,
+      "near_black": 0.8965,
+      "rect": [
+        454,
+        498,
+        450,
+        450
+      ],
+      "row": 1
+    }
+  ],
+  "sheet": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\renders\\uv_inspection.png"
+}
