@@ -1,0 +1,1 @@
+const t0=Date.now(); const img=D.images.get('Sunghoon_BaseColor_Graded.png'); const px=img.pixels; const t1=Date.now(); let s=0; for(let i=0;i<20000;i++){ s+=px[i]; } const t2=Date.now(); return { get_array_ms: t1-t0, read_20000_ms: t2-t1, sum: +s.toFixed(3), array_len: px.length }; 

@@ -1,0 +1,4619 @@
+{
+  "source": "",
+  "objects": [
+    {
+      "name": "Body_TRELLIS2_Costume",
+      "verts": 61243,
+      "polys": 121746,
+      "materials": [
+        "MAT_Sunghoon_TRELLIS2_PBR"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 365238,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          0.996231734752655,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Eyebrow left",
+      "verts": 18684,
+      "polys": 31140,
+      "materials": [
+        "Facial hair"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Eyebrow right",
+      "verts": 15696,
+      "polys": 26160,
+      "materials": [
+        "Facial hair"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Eyelashes left",
+      "verts": 3717,
+      "polys": 6372,
+      "materials": [
+        "Facial hair"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Eyelashes right",
+      "verts": 3717,
+      "polys": 6372,
+      "materials": [
+        "Facial hair"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Eyes",
+      "verts": 3140,
+      "polys": 6264,
+      "materials": [
+        "Eyes"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 18792,
+        "min": [
+          0.006439307238906622,
+          0.00904858112335205
+        ],
+        "max": [
+          0.9685511589050293,
+          0.2892042398452759
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Gums",
+      "verts": 2977,
+      "polys": 5808,
+      "materials": [
+        "Gums"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 17424,
+        "min": [
+          0.4103456139564514,
+          0.16639965772628784
+        ],
+        "max": [
+          0.4103456139564514,
+          0.16639965772628784
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Skin",
+      "verts": 37280,
+      "polys": 73840,
+      "materials": [
+        "Skin"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 221520,
+        "min": [
+          0.002517738612368703,
+          0.3007095456123352
+        ],
+        "max": [
+          0.49747464060783386,
+          0.9967650771141052
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Socket",
+      "verts": 3130,
+      "polys": 5938,
+      "materials": [
+        "Socket"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 17814,
+        "min": [
+          0.29317158460617065,
+          0.16639965772628784
+        ],
+        "max": [
+          0.29317158460617065,
+          0.16639965772628784
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Sunghoon hair back cap",
+      "verts": 3977,
+      "polys": 7680,
+      "materials": [
+        "Sunghoon hair flow atlas"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 23040,
+        "min": [
+          0.0078125,
+          0
+        ],
+        "max": [
+          1.1749999523162842,
+          1
+        ],
+        "outside01": 533
+      }
+    },
+    {
+      "name": "Sunghoon hair front shell",
+      "verts": 4851,
+      "polys": 9424,
+      "materials": [
+        "Sunghoon hair reference front"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 28272,
+        "min": [
+          0.005345690529793501,
+          -0.0083465576171875
+        ],
+        "max": [
+          0.9976115226745605,
+          0.9784358143806458
+        ],
+        "outside01": 228
+      }
+    },
+    {
+      "name": "Teeth",
+      "verts": 4412,
+      "polys": 8696,
+      "materials": [
+        "Teeth"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 26088,
+        "min": [
+          0.5275349020957947,
+          0.16639965772628784
+        ],
+        "max": [
+          0.5275349020957947,
+          0.16639965772628784
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.008",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.007",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.006",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.005",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.004",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.003",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.002",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire.001",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown sapphire",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Sapphire"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown rim.002",
+      "verts": 4608,
+      "polys": 4608,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 18432,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown rim.001",
+      "verts": 4608,
+      "polys": 4608,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 18432,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown rim",
+      "verts": 4608,
+      "polys": 4608,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 18432,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.008",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.007",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.006",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.005",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.004",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.003",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.002",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point.001",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown point",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.008",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.007",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.006",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.005",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.004",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.003",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.002",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl.001",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown pearl",
+      "verts": 362,
+      "polys": 384,
+      "materials": [
+        "Pearls"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1488,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown gold band",
+      "verts": 192,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Crown filigree.008",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.007",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.006",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.005",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.004",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.003",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.002",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree.001",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Crown filigree",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Studio floor",
+      "verts": 4,
+      "polys": 1,
+      "materials": [
+        "Studio floor mat"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 4,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter scroll.001",
+      "verts": 150,
+      "polys": 144,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 576,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter scroll",
+      "verts": 150,
+      "polys": 144,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 576,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter lower scroll.001",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter lower scroll",
+      "verts": 102,
+      "polys": 96,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 384,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter foot",
+      "verts": 922,
+      "polys": 960,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 3760,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter crown socket",
+      "verts": 96,
+      "polys": 66,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 320,
+        "min": [
+          0,
+          0
+        ],
+        "max": [
+          0.96875,
+          1
+        ],
+        "outside01": 0
+      }
+    },
+    {
+      "name": "Scepter collar.004",
+      "verts": 480,
+      "polys": 480,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1920,
+        "min": [
+          8.881784197001252e-16,
+          -1.1102230246251565e-16
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 96
+      }
+    },
+    {
+      "name": "Scepter collar.003",
+      "verts": 480,
+      "polys": 480,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1920,
+        "min": [
+          8.881784197001252e-16,
+          -1.1102230246251565e-16
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 96
+      }
+    },
+    {
+      "name": "Scepter collar.002",
+      "verts": 480,
+      "polys": 480,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1920,
+        "min": [
+          8.881784197001252e-16,
+          -1.1102230246251565e-16
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 96
+      }
+    },
+    {
+      "name": "Scepter collar.001",
+      "verts": 480,
+      "polys": 480,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1920,
+        "min": [
+          8.881784197001252e-16,
+          -1.1102230246251565e-16
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 96
+      }
+    },
+    {
+      "name": "Scepter collar",
+      "verts": 480,
+      "polys": 480,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 1920,
+        "min": [
+          8.881784197001252e-16,
+          -1.1102230246251565e-16
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 96
+      }
+    },
+    {
+      "name": "Royal scepter staff",
+      "verts": 48,
+      "polys": 26,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 144,
+        "min": [
+          -1.862645149230957e-7,
+          0.01000000536441803
+        ],
+        "max": [
+          1,
+          1
+        ],
+        "outside01": 2
+      }
+    },
+    {
+      "name": "Gold star frame",
+      "verts": 24,
+      "polys": 14,
+      "materials": [
+        "Antique gold.001"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Faceted sapphire star",
+      "verts": 24,
+      "polys": 14,
+      "materials": [
+        "Sapphire.001"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Faceted sapphire star.back",
+      "verts": 24,
+      "polys": 14,
+      "materials": [
+        "Sapphire.001"
+      ],
+      "uv_layers": [],
+      "uv_stats": null
+    },
+    {
+      "name": "Collar_stand_V32_neckfix",
+      "verts": 1152,
+      "polys": 1152,
+      "materials": [
+        "MAT_Sunghoon_TRELLIS2_PBR",
+        "Collar cream lining V32"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "uv_stats": {
+        "layer": "UVMap",
+        "loops": 4608,
+        "min": [
+          0.30224609375,
+          0.333984375
+        ],
+        "max": [
+          0.32568359375,
+          0.357421875
+        ],
+        "outside01": 0
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "MAT_Sunghoon_TRELLIS2_PBR",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.5,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            },
+            {
+              "input": "Metallic",
+              "from": "Separate Color.Blue"
+            },
+            {
+              "input": "Roughness",
+              "from": "Separate Color.Green"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "Sunghoon_BaseColor_Graded.png",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeSeparateColor",
+          "name": "Separate Color",
+          "links_in": [
+            {
+              "input": "Color",
+              "from": "Image Texture.001.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.001",
+          "image": "Image_1",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Facial hair",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.6200000047683716,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Attribute.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeAttribute",
+          "name": "Attribute",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Eyes",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.1599999964237213,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "BaseColor",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Gums",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.8799999952316284,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "BaseColor",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Skin",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.5,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.007.Color"
+            },
+            {
+              "input": "Metallic",
+              "from": "Math.Value"
+            },
+            {
+              "input": "Roughness",
+              "from": "Separate Color.Green"
+            },
+            {
+              "input": "Normal",
+              "from": "Normal Map.Normal"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeGroup",
+          "name": "Group",
+          "links_in": [
+            {
+              "input": "Occlusion",
+              "from": "Separate Color.001.Red"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "sunghoon_skin_v3.png",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeMath",
+          "name": "Math",
+          "links_in": [
+            {
+              "input": "Value",
+              "from": "Separate Color.Blue"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeSeparateColor",
+          "name": "Separate Color",
+          "links_in": [
+            {
+              "input": "Color",
+              "from": "Image Texture.001.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.001",
+          "image": "occlusion-roughness",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeNormalMap",
+          "name": "Normal Map",
+          "links_in": [
+            {
+              "input": "Color",
+              "from": "Image Texture.002.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.002",
+          "image": "normal",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeSeparateColor",
+          "name": "Separate Color.001",
+          "links_in": [
+            {
+              "input": "Color",
+              "from": "Image Texture.003.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.003",
+          "image": "occlusion-roughness",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.004",
+          "image": "sunghoon_skin_v3.png",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.005",
+          "image": "sunghoon_skin_v3.png",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.006",
+          "image": "sunghoon_skin_v3.png",
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.007",
+          "image": "sunghoon_skin_v3.png",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Socket",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.8799999952316284,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "BaseColor",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Sunghoon hair flow atlas",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.800000011920929,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.05000000074505806,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            },
+            {
+              "input": "Alpha",
+              "from": "Image Texture.Alpha"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "sunghoon_hair_atlas.png",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Sunghoon hair reference front",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.8500000238418579,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.05999999865889549,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            },
+            {
+              "input": "Alpha",
+              "from": "Image Texture.Alpha"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "sunghoon_hair_crop_clean.png",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Teeth",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.8799999952316284,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": [
+            {
+              "input": "Base Color",
+              "from": "Image Texture.Color"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "BaseColor",
+          "links_in": []
+        }
+      ]
+    },
+    {
+      "name": "Sapphire",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.006000000052154064,
+              0.07500000298023224,
+              0.41999998688697815,
+              1
+            ],
+            "Metallic": 0.30000001192092896,
+            "Roughness": 0.2199999988079071,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0.25,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Antique gold",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.6600000262260437,
+              0.41999998688697815,
+              0.10999999940395355,
+              1
+            ],
+            "Metallic": 0.8500000238418579,
+            "Roughness": 0.23999999463558197,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pearls",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.9200000166893005,
+              0.8700000047683716,
+              0.75,
+              1
+            ],
+            "Metallic": 0.15000000596046448,
+            "Roughness": 0.1599999964237213,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Studio floor mat",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.054999999701976776,
+              0.054999999701976776,
+              0.05999999865889549,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.75,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Antique gold.001",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.6600000262260437,
+              0.41999998688697815,
+              0.10999999940395355,
+              1
+            ],
+            "Metallic": 0.8500000238418579,
+            "Roughness": 0.23999999463558197,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sapphire.001",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.006000000052154064,
+              0.07500000298023224,
+              0.41999998688697815,
+              1
+            ],
+            "Metallic": 0.30000001192092896,
+            "Roughness": 0.2199999988079071,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0.25,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Collar cream lining V32",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "inputs": {
+            "Base Color": [
+              0.800000011920929,
+              0.7200000286102295,
+              0.5699999928474426,
+              1
+            ],
+            "Metallic": 0,
+            "Roughness": 0.8500000238418579,
+            "IOR": 1.5,
+            "Alpha": 1,
+            "Thin Wall": false,
+            "Normal": [
+              0,
+              0,
+              0
+            ],
+            "Weight": 0,
+            "Diffuse Roughness": 0,
+            "Subsurface Weight": 0,
+            "Subsurface Radius": [
+              1,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.004999999888241291,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Anisotropic": 0,
+            "Anisotropic Rotation": 0,
+            "Tangent": [
+              0,
+              0,
+              0
+            ],
+            "Transmission Weight": 0,
+            "Transmission Dispersion Scale": 0,
+            "Transmission Dispersion Abbe Number": 20,
+            "Coat Weight": 0,
+            "Coat Roughness": 0.029999999329447746,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Coat Normal": [
+              0,
+              0,
+              0
+            ],
+            "Sheen Weight": 0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "Emission Strength": 0,
+            "Thin Film Thickness": 0,
+            "Thin Film IOR": 1.3300000429153442
+          },
+          "links_in": []
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output",
+          "links_in": [
+            {
+              "input": "Surface",
+              "from": "Principled BSDF.BSDF"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "BaseColor",
+      "filepath": "",
+      "size": [
+        2560,
+        1824
+      ],
+      "colorspace": "sRGB",
+      "packed": true,
+      "users": 4
+    },
+    {
+      "name": "Image_1",
+      "filepath": "",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed": true,
+      "users": 1
+    },
+    {
+      "name": "normal",
+      "filepath": "",
+      "size": [
+        3840,
+        2736
+      ],
+      "colorspace": "Non-Color",
+      "packed": true,
+      "users": 1
+    },
+    {
+      "name": "occlusion-roughness",
+      "filepath": "",
+      "size": [
+        2560,
+        1824
+      ],
+      "colorspace": "Non-Color",
+      "packed": true,
+      "users": 2
+    },
+    {
+      "name": "Sunghoon_BaseColor_Graded.png",
+      "filepath": "F:\\jhcse\\sunghoon_production\\export\\Sunghoon_BaseColor_Graded.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "packed": true,
+      "users": 1
+    },
+    {
+      "name": "sunghoon_hair_atlas.png",
+      "filepath": "F:\\jhcse\\flow-character-rebuild\\textures\\sunghoon_hair_atlas.png",
+      "size": [
+        1024,
+        512
+      ],
+      "colorspace": "sRGB",
+      "packed": true,
+      "users": 1
+    },
+    {
+      "name": "sunghoon_hair_crop_clean.png",
+      "filepath": "F:\\jhcse\\flow-character-rebuild\\work\\sunghoon_hair_crop_clean.png",
+      "size": [
+        1451,
+        1326
+      ],
+      "colorspace": "sRGB",
+      "packed": true,
+      "users": 1
+    },
+    {
+      "name": "sunghoon_skin_v3.png",
+      "filepath": "F:\\jhcse\\flow-character-rebuild\\textures\\sunghoon_skin_v3.png",
+      "size": [
+        2560,
+        1824
+      ],
+      "colorspace": "sRGB",
+      "packed": true,
+      "users": 5
+    }
+  ],
+  "fingerprints": {
+    "Body_TRELLIS2_Costume": {
+      "verts": 61243,
+      "polys": 121746,
+      "hash": "beff4469",
+      "bbox_world": {
+        "min": [
+          -0.34284934401512146,
+          -0.3295799195766449,
+          0
+        ],
+        "max": [
+          0.3291679322719574,
+          0.1849886029958725,
+          1.429947853088379
+        ]
+      }
+    },
+    "Eyebrow left": {
+      "verts": 18684,
+      "polys": 31140,
+      "hash": "964ebaca",
+      "bbox_world": {
+        "min": [
+          0.005705552641302347,
+          -0.08832551538944244,
+          1.599860668182373
+        ],
+        "max": [
+          0.05768962204456329,
+          -0.06323721259832382,
+          1.6179112195968628
+        ]
+      }
+    },
+    "Eyebrow right": {
+      "verts": 15696,
+      "polys": 26160,
+      "hash": "09f560ab",
+      "bbox_world": {
+        "min": [
+          -0.05592966079711914,
+          -0.08775094896554947,
+          1.6039986610412598
+        ],
+        "max": [
+          -0.00833930168300867,
+          -0.06674507260322571,
+          1.6172477006912231
+        ]
+      }
+    },
+    "Eyelashes left": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "96859330",
+      "bbox_world": {
+        "min": [
+          0.018790461122989655,
+          -0.08376365900039673,
+          1.582241415977478
+        ],
+        "max": [
+          0.046568430960178375,
+          -0.07009446620941162,
+          1.5985419750213623
+        ]
+      }
+    },
+    "Eyelashes right": {
+      "verts": 3717,
+      "polys": 6372,
+      "hash": "4ecf7e86",
+      "bbox_world": {
+        "min": [
+          -0.046730466187000275,
+          -0.08277934789657593,
+          1.5824534893035889
+        ],
+        "max": [
+          -0.019680121913552284,
+          -0.06916236877441406,
+          1.5987701416015625
+        ]
+      }
+    },
+    "Eyes": {
+      "verts": 3140,
+      "polys": 6264,
+      "hash": "f21f948a",
+      "bbox_world": {
+        "min": [
+          -0.04427376389503479,
+          -0.07862161099910736,
+          1.5763612985610962
+        ],
+        "max": [
+          0.043952181935310364,
+          -0.04626452550292015,
+          1.6060105562210083
+        ]
+      }
+    },
+    "Gums": {
+      "verts": 2977,
+      "polys": 5808,
+      "hash": "499a3a42",
+      "bbox_world": {
+        "min": [
+          -0.03318769112229347,
+          -0.08779921382665634,
+          1.5016812086105347
+        ],
+        "max": [
+          0.033262379467487335,
+          0.004682065919041634,
+          1.5477386713027954
+        ]
+      }
+    },
+    "Skin": {
+      "verts": 37280,
+      "polys": 73840,
+      "hash": "f87eeab9",
+      "bbox_world": {
+        "min": [
+          -0.0910780131816864,
+          -0.10612135380506516,
+          1.338975191116333
+        ],
+        "max": [
+          0.09270354360342026,
+          0.04258386790752411,
+          1.6704773902893066
+        ]
+      }
+    },
+    "Socket": {
+      "verts": 3130,
+      "polys": 5938,
+      "hash": "06bebb8b",
+      "bbox_world": {
+        "min": [
+          -0.043471451848745346,
+          -0.08816828578710556,
+          1.5001018047332764
+        ],
+        "max": [
+          0.04322867467999458,
+          0.006011480465531349,
+          1.60495924949646
+        ]
+      }
+    },
+    "Sunghoon hair back cap": {
+      "verts": 3977,
+      "polys": 7680,
+      "hash": "a4edb348",
+      "bbox_world": {
+        "min": [
+          -0.09584270417690277,
+          -0.04209333658218384,
+          1.464512586593628
+        ],
+        "max": [
+          0.09584270417690277,
+          0.10649999976158142,
+          1.7240999937057495
+        ]
+      }
+    },
+    "Sunghoon hair front shell": {
+      "verts": 4851,
+      "polys": 9424,
+      "hash": "863b5951",
+      "bbox_world": {
+        "min": [
+          -0.09681999683380127,
+          -0.09180967509746552,
+          1.554900050163269
+        ],
+        "max": [
+          0.09086161106824875,
+          0.018139999359846115,
+          1.7240999937057495
+        ]
+      }
+    },
+    "Teeth": {
+      "verts": 4412,
+      "polys": 8696,
+      "hash": "76fa31b3",
+      "bbox_world": {
+        "min": [
+          -0.030664484947919846,
+          -0.08785362541675568,
+          1.498328447341919
+        ],
+        "max": [
+          0.030669473111629486,
+          -0.0345577672123909,
+          1.5482916831970215
+        ]
+      }
+    },
+    "Crown sapphire.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "f6633df6",
+      "bbox_world": {
+        "min": [
+          0.05392172187566757,
+          -0.0522838793694973,
+          1.6975836753845215
+        ],
+        "max": [
+          0.07502641528844833,
+          -0.03636591508984566,
+          1.726973533630371
+        ]
+      }
+    },
+    "Crown sapphire.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "09f6dd7e",
+      "bbox_world": {
+        "min": [
+          0.0007031575660221279,
+          -0.07787898182868958,
+          1.6889451742172241
+        ],
+        "max": [
+          0.021807847544550896,
+          -0.06196102127432823,
+          1.7183350324630737
+        ]
+      }
+    },
+    "Crown sapphire.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3e1575f8",
+      "bbox_world": {
+        "min": [
+          -0.060235265642404556,
+          -0.06898989528417587,
+          1.682755947113037
+        ],
+        "max": [
+          -0.039130572229623795,
+          -0.05307193100452423,
+          1.7121458053588867
+        ]
+      }
+    },
+    "Crown sapphire.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "3d8017f5",
+      "bbox_world": {
+        "min": [
+          -0.10037976503372192,
+          -0.029775921255350113,
+          1.6819121837615967
+        ],
+        "max": [
+          -0.07927507162094116,
+          -0.013857957907021046,
+          1.7113020420074463
+        ]
+      }
+    },
+    "Crown sapphire.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "6ba96818",
+      "bbox_world": {
+        "min": [
+          -0.10100407898426056,
+          0.026635337620973587,
+          1.6873079538345337
+        ],
+        "max": [
+          -0.0798993855714798,
+          0.04255330190062523,
+          1.7166978120803833
+        ]
+      }
+    },
+    "Crown sapphire.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "c0adf314",
+      "bbox_world": {
+        "min": [
+          -0.061727553606033325,
+          0.06584931910037994,
+          1.6956534385681152
+        ],
+        "max": [
+          -0.040622860193252563,
+          0.08176727592945099,
+          1.7250432968139648
+        ]
+      }
+    },
+    "Crown sapphire.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "729aaae3",
+      "bbox_world": {
+        "min": [
+          -0.000985888997092843,
+          0.07473841309547424,
+          1.7035431861877441
+        ],
+        "max": [
+          0.020118800923228264,
+          0.09065636992454529,
+          1.7329330444335938
+        ]
+      }
+    },
+    "Crown sapphire.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "ccb8ee21",
+      "bbox_world": {
+        "min": [
+          0.05279920995235443,
+          0.04914329946041107,
+          1.7072852849960327
+        ],
+        "max": [
+          0.07390390336513519,
+          0.06506126374006271,
+          1.7366751432418823
+        ]
+      }
+    },
+    "Crown sapphire": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "95b50725",
+      "bbox_world": {
+        "min": [
+          0.07446110248565674,
+          0.0010402356274425983,
+          1.7051290273666382
+        ],
+        "max": [
+          0.0955657958984375,
+          0.016958199441432953,
+          1.7345188856124878
+        ]
+      }
+    },
+    "Crown rim.002": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "04353632",
+      "bbox_world": {
+        "min": [
+          -0.09944705665111542,
+          -0.06955501437187195,
+          1.7005122900009155
+        ],
+        "max": [
+          0.0874451994895935,
+          0.08638040721416473,
+          1.7303376197814941
+        ]
+      }
+    },
+    "Crown rim.001": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "66f18239",
+      "bbox_world": {
+        "min": [
+          -0.09704668074846268,
+          -0.06754408776760101,
+          1.6797664165496826
+        ],
+        "max": [
+          0.08984556794166565,
+          0.08839132636785507,
+          1.7095918655395508
+        ]
+      }
+    },
+    "Crown rim": {
+      "verts": 4608,
+      "polys": 4608,
+      "hash": "8cf0d3fa",
+      "bbox_world": {
+        "min": [
+          -0.0958464965224266,
+          -0.06653863191604614,
+          1.669393539428711
+        ],
+        "max": [
+          0.09104575216770172,
+          0.08939678966999054,
+          1.699218988418579
+        ]
+      }
+    },
+    "Crown point.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ed4945d0",
+      "bbox_world": {
+        "min": [
+          0.050795670598745346,
+          -0.04542125388979912,
+          1.704006314277649
+        ],
+        "max": [
+          0.06746764481067657,
+          -0.032420407980680466,
+          1.7563716173171997
+        ]
+      }
+    },
+    "Crown point.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "42cefa0c",
+      "bbox_world": {
+        "min": [
+          0.0038882154040038586,
+          -0.07029231637716293,
+          1.695196270942688
+        ],
+        "max": [
+          0.014497163705527782,
+          -0.05650094896554947,
+          1.7284702062606812
+        ]
+      }
+    },
+    "Crown point.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2d899416",
+      "bbox_world": {
+        "min": [
+          -0.05646627023816109,
+          -0.06273432821035385,
+          1.6897447109222412
+        ],
+        "max": [
+          -0.04315171018242836,
+          -0.04781179130077362,
+          1.7419670820236206
+        ]
+      }
+    },
+    "Crown point.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "90adbb5f",
+      "bbox_world": {
+        "min": [
+          -0.09593410789966583,
+          -0.02134915627539158,
+          1.6883713006973267
+        ],
+        "max": [
+          -0.08090431988239288,
+          -0.010973077267408371,
+          1.7218849658966064
+        ]
+      }
+    },
+    "Crown point.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "b057124a",
+      "bbox_world": {
+        "min": [
+          -0.09810690581798553,
+          0.02510807290673256,
+          1.6935168504714966
+        ],
+        "max": [
+          -0.08122703433036804,
+          0.037146683782339096,
+          1.74613356590271
+        ]
+      }
+    },
+    "Crown point.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "8309d1ab",
+      "bbox_world": {
+        "min": [
+          -0.056300774216651917,
+          0.06342359632253647,
+          1.7011898756027222
+        ],
+        "max": [
+          -0.04460788518190384,
+          0.07798393070697784,
+          1.734481692314148
+        ]
+      }
+    },
+    "Crown point.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "39f6298d",
+      "bbox_world": {
+        "min": [
+          0.00007103017560439184,
+          0.06966885924339294,
+          1.709524393081665
+        ],
+        "max": [
+          0.012979843653738499,
+          0.08591911196708679,
+          1.7614184617996216
+        ]
+      }
+    },
+    "Crown point.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "9641e3b1",
+      "bbox_world": {
+        "min": [
+          0.052314139902591705,
+          0.048215821385383606,
+          1.7126792669296265
+        ],
+        "max": [
+          0.06748940050601959,
+          0.06063930690288544,
+          1.7453739643096924
+        ]
+      }
+    },
+    "Crown point": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "02c83d06",
+      "bbox_world": {
+        "min": [
+          0.07026002556085587,
+          0.001412885612808168,
+          1.7108889818191528
+        ],
+        "max": [
+          0.08796915411949158,
+          0.013234013691544533,
+          1.7630445957183838
+        ]
+      }
+    },
+    "Crown pearl.008": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "7b298d62",
+      "bbox_world": {
+        "min": [
+          0.04653268679976463,
+          -0.04675772041082382,
+          1.747439980506897
+        ],
+        "max": [
+          0.061343636363744736,
+          -0.0319647453725338,
+          1.762283444404602
+        ]
+      }
+    },
+    "Crown pearl.007": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "a9ae2f8e",
+      "bbox_world": {
+        "min": [
+          -0.0001280394208151847,
+          -0.06837808340787888,
+          1.7196110486984253
+        ],
+        "max": [
+          0.014682906679809093,
+          -0.05358511209487915,
+          1.7344545125961304
+        ]
+      }
+    },
+    "Crown pearl.006": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "662085aa",
+      "bbox_world": {
+        "min": [
+          -0.05849173665046692,
+          -0.0621272549033165,
+          1.7337985038757324
+        ],
+        "max": [
+          -0.043680787086486816,
+          -0.047334279865026474,
+          1.7486419677734375
+        ]
+      }
+    },
+    "Crown pearl.005": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4994b832",
+      "bbox_world": {
+        "min": [
+          -0.09312433004379272,
+          -0.024123266339302063,
+          1.7131407260894775
+        ],
+        "max": [
+          -0.07831338047981262,
+          -0.009330290369689465,
+          1.7279841899871826
+        ]
+      }
+    },
+    "Crown pearl.004": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0224b404",
+      "bbox_world": {
+        "min": [
+          -0.09594590216875076,
+          0.021044595167040825,
+          1.7375268936157227
+        ],
+        "max": [
+          -0.08113495260477066,
+          0.035837572067976,
+          1.7523703575134277
+        ]
+      }
+    },
+    "Crown pearl.003": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "84c46c67",
+      "bbox_world": {
+        "min": [
+          -0.05751113221049309,
+          0.05904858559370041,
+          1.72532320022583
+        ],
+        "max": [
+          -0.042700182646512985,
+          0.07384156435728073,
+          1.7401666641235352
+        ]
+      }
+    },
+    "Crown pearl.002": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "86c9c2df",
+      "bbox_world": {
+        "min": [
+          -0.003929158207029104,
+          0.06529941409826279,
+          1.7524632215499878
+        ],
+        "max": [
+          0.010881788097321987,
+          0.08009239286184311,
+          1.7673066854476929
+        ]
+      }
+    },
+    "Crown pearl.001": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "4cfe30b5",
+      "bbox_world": {
+        "min": [
+          0.047853484749794006,
+          0.043679047375917435,
+          1.7360244989395142
+        ],
+        "max": [
+          0.06266443431377411,
+          0.05847202241420746,
+          1.7508679628372192
+        ]
+      }
+    },
+    "Crown pearl": {
+      "verts": 362,
+      "polys": 384,
+      "hash": "0a430670",
+      "bbox_world": {
+        "min": [
+          0.06548206508159637,
+          -0.0025029005482792854,
+          1.7539222240447998
+        ],
+        "max": [
+          0.08029301464557648,
+          0.012290074490010738,
+          1.7687656879425049
+        ]
+      }
+    },
+    "Crown gold band": {
+      "verts": 192,
+      "polys": 96,
+      "hash": "e86d9e67",
+      "bbox_world": {
+        "min": [
+          -0.09631519764661789,
+          -0.06642238795757294,
+          1.6716408729553223
+        ],
+        "max": [
+          0.08791390061378479,
+          0.08626416325569153,
+          1.7280904054641724
+        ]
+      }
+    },
+    "Crown filigree.008": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c484bbca",
+      "bbox_world": {
+        "min": [
+          0.06334928423166275,
+          -0.0402970127761364,
+          1.7041040658950806
+        ],
+        "max": [
+          0.08821240067481995,
+          0.011243400163948536,
+          1.7522109746932983
+        ]
+      }
+    },
+    "Crown filigree.007": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "a533c2c0",
+      "bbox_world": {
+        "min": [
+          0.010338172316551208,
+          -0.06912625581026077,
+          1.6952906847000122
+        ],
+        "max": [
+          0.06706076115369797,
+          -0.03663263097405434,
+          1.7432206869125366
+        ]
+      }
+    },
+    "Crown filigree.006": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "d1843629",
+      "bbox_world": {
+        "min": [
+          -0.05077803507447243,
+          -0.07499784231185913,
+          1.6889808177947998
+        ],
+        "max": [
+          0.013573707081377506,
+          -0.05308137461543083,
+          1.7347396612167358
+        ]
+      }
+    },
+    "Crown filigree.005": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "de1028bf",
+      "bbox_world": {
+        "min": [
+          -0.09181655198335648,
+          -0.05705014988780022,
+          1.6880580186843872
+        ],
+        "max": [
+          -0.04716778174042702,
+          -0.014077062718570232,
+          1.7307565212249756
+        ]
+      }
+    },
+    "Crown filigree.004": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2819f3c6",
+      "bbox_world": {
+        "min": [
+          -0.10766646265983582,
+          -0.01780754141509533,
+          1.6881717443466187
+        ],
+        "max": [
+          -0.08701606839895248,
+          0.037108805030584335,
+          1.733060598373413
+        ]
+      }
+    },
+    "Crown filigree.003": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "f0355f3f",
+      "bbox_world": {
+        "min": [
+          -0.09261908382177353,
+          0.033376846462488174,
+          1.6932967901229858
+        ],
+        "max": [
+          -0.048597823828458786,
+          0.07652059197425842,
+          1.7406551837921143
+        ]
+      }
+    },
+    "Crown filigree.002": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dda7e20b",
+      "bbox_world": {
+        "min": [
+          -0.05221995711326599,
+          0.07257965207099915,
+          1.7016090154647827
+        ],
+        "max": [
+          0.011918007396161556,
+          0.08718948066234589,
+          1.7498037815093994
+        ]
+      }
+    },
+    "Crown filigree.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "c676a656",
+      "bbox_world": {
+        "min": [
+          0.008745377883315086,
+          0.05590353161096573,
+          1.7092959880828857
+        ],
+        "max": [
+          0.06598033756017685,
+          0.08560347557067871,
+          1.7564899921417236
+        ]
+      }
+    },
+    "Crown filigree": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "2b3a01c8",
+      "bbox_world": {
+        "min": [
+          0.06225806474685669,
+          0.00807176437228918,
+          1.7110382318496704
+        ],
+        "max": [
+          0.08808473497629166,
+          0.05955928936600685,
+          1.7574489116668701
+        ]
+      }
+    },
+    "Studio floor": {
+      "verts": 4,
+      "polys": 1,
+      "hash": "e131fe79",
+      "bbox_world": {
+        "min": [
+          -15,
+          -15,
+          0
+        ],
+        "max": [
+          15,
+          15,
+          0
+        ]
+      }
+    },
+    "Scepter scroll.001": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "609525d1",
+      "bbox_world": {
+        "min": [
+          -0.3464638888835907,
+          -0.2407916635274887,
+          1.3966186046600342
+        ],
+        "max": [
+          -0.256644606590271,
+          -0.2278316468000412,
+          1.5500296354293823
+        ]
+      }
+    },
+    "Scepter scroll": {
+      "verts": 150,
+      "polys": 144,
+      "hash": "180fa145",
+      "bbox_world": {
+        "min": [
+          -0.4301984906196594,
+          -0.2407916635274887,
+          1.3966186046600342
+        ],
+        "max": [
+          -0.3403792083263397,
+          -0.2278316468000412,
+          1.5500296354293823
+        ]
+      }
+    },
+    "Scepter lower scroll.001": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "dd23f890",
+      "bbox_world": {
+        "min": [
+          -0.3452911376953125,
+          -0.23863165080547333,
+          1.3379842042922974
+        ],
+        "max": [
+          -0.2749273180961609,
+          -0.22999165952205658,
+          1.421532154083252
+        ]
+      }
+    },
+    "Scepter lower scroll": {
+      "verts": 102,
+      "polys": 96,
+      "hash": "ee374922",
+      "bbox_world": {
+        "min": [
+          -0.41191577911376953,
+          -0.23863165080547333,
+          1.3379842042922974
+        ],
+        "max": [
+          -0.3415519595146179,
+          -0.22999165952205658,
+          1.421532154083252
+        ]
+      }
+    },
+    "Scepter foot": {
+      "verts": 922,
+      "polys": 960,
+      "hash": "2ee9d693",
+      "bbox_world": {
+        "min": [
+          -0.36394158005714417,
+          -0.2548316717147827,
+          -0.000015184283256530762
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          0.07198481261730194
+        ]
+      }
+    },
+    "Scepter crown socket": {
+      "verts": 96,
+      "polys": 66,
+      "hash": "f97b5727",
+      "bbox_world": {
+        "min": [
+          -0.38014155626296997,
+          -0.2710316479206085,
+          1.3009848594665527
+        ],
+        "max": [
+          -0.30670154094696045,
+          -0.1975916475057602,
+          1.440984845161438
+        ]
+      }
+    },
+    "Scepter collar.004": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "44eefe65",
+      "bbox_world": {
+        "min": [
+          -0.3639415502548218,
+          -0.2548316717147827,
+          1.367180585861206
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          1.3747889995574951
+        ]
+      }
+    },
+    "Scepter collar.003": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "47238ac5",
+      "bbox_world": {
+        "min": [
+          -0.3639415502548218,
+          -0.2548316717147827,
+          1.2771806716918945
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          1.2847890853881836
+        ]
+      }
+    },
+    "Scepter collar.002": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "dac5d0e9",
+      "bbox_world": {
+        "min": [
+          -0.3639415502548218,
+          -0.2548316717147827,
+          1.157180666923523
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          1.164789080619812
+        ]
+      }
+    },
+    "Scepter collar.001": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "22470e09",
+      "bbox_world": {
+        "min": [
+          -0.3639415502548218,
+          -0.2548316717147827,
+          0.12718059122562408
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          0.13478903472423553
+        ]
+      }
+    },
+    "Scepter collar": {
+      "verts": 480,
+      "polys": 480,
+      "hash": "da9d7b49",
+      "bbox_world": {
+        "min": [
+          -0.3639415502548218,
+          -0.2548316717147827,
+          0.05718058720231056
+        ],
+        "max": [
+          -0.32290154695510864,
+          -0.21379166841506958,
+          0.06478904187679291
+        ]
+      }
+    },
+    "Royal scepter staff": {
+      "verts": 48,
+      "polys": 26,
+      "hash": "7aa7dae3",
+      "bbox_world": {
+        "min": [
+          -0.35530155897140503,
+          -0.24619166553020477,
+          0.0409848690032959
+        ],
+        "max": [
+          -0.3315415382385254,
+          -0.22243165969848633,
+          1.4609848260879517
+        ]
+      }
+    },
+    "Gold star frame": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "20995315",
+      "bbox_world": {
+        "min": [
+          -0.42572858929634094,
+          -0.24835166335105896,
+          1.472984790802002
+        ],
+        "max": [
+          -0.2611145079135895,
+          -0.22027164697647095,
+          1.6489847898483276
+        ]
+      }
+    },
+    "Faceted sapphire star": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "69196329",
+      "bbox_world": {
+        "min": [
+          -0.410763680934906,
+          -0.26455166935920715,
+          1.4889848232269287
+        ],
+        "max": [
+          -0.2760794162750244,
+          -0.24511165916919708,
+          1.6329848766326904
+        ]
+      }
+    },
+    "Faceted sapphire star.back": {
+      "verts": 24,
+      "polys": 14,
+      "hash": "beb4a6e1",
+      "bbox_world": {
+        "min": [
+          -0.4107637107372284,
+          -0.23647169768810272,
+          1.4889848232269287
+        ],
+        "max": [
+          -0.2760794460773468,
+          -0.21703167259693146,
+          1.6329848766326904
+        ]
+      }
+    },
+    "Collar_stand_V32_neckfix": {
+      "verts": 1152,
+      "polys": 1152,
+      "hash": "8c889236",
+      "bbox_world": {
+        "min": [
+          -0.07508169859647751,
+          -0.05868959799408913,
+          1.3480000495910645
+        ],
+        "max": [
+          0.07718170434236526,
+          0.08381923288106918,
+          1.4398356676101685
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source": "F:/jhcse/sunghoon_production/export/Sunghoon_BaseColor_Graded.png",
+  "output": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46/textures/Sunghoon_BaseColor_Graded_V46.png",
+  "size": [
+    2048,
+    2048
+  ],
+  "repaired_pixels": 14780,
+  "rule": "hue<25deg, saturation>0.5, value>110 -> pink/blush shift + 3x3 non-flagged neighbor blend; gold (hue~40+) and purple/magenta (hue>270) untouched"
+}
