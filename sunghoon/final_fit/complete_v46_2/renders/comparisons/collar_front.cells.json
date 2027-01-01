@@ -1,0 +1,39 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "V46.1 baseline",
+      "mean_luma": 0.266,
+      "near_black": 0.0076,
+      "rect": [
+        2,
+        68,
+        600,
+        600
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "V46.2",
+      "mean_luma": 0.2666,
+      "near_black": 0.0074,
+      "rect": [
+        604,
+        68,
+        600,
+        600
+      ],
+      "row": 0
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/comparisons/collar_front.png"
+}

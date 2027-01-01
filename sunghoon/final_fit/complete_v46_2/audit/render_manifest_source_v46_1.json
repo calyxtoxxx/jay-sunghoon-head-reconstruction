@@ -1,0 +1,306 @@
+{
+  "mode": "source",
+  "cameras": "renders/cameras.json",
+  "settings": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 64,
+    "use_denoising": true,
+    "width": 900,
+    "height": 900,
+    "resolution_percentage": 100,
+    "frame": 0,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0,
+    "gamma": 1,
+    "film_transparent": false,
+    "world": "W",
+    "lighting": "unchanged scene lights: Key, Fill, Rim"
+  },
+  "renders": [
+    {
+      "view": "full_body_front",
+      "file": "full_body_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/full_body_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2651999890804291,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "full_body_left",
+      "file": "full_body_left.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/full_body_left.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2671999931335449,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "full_body_right",
+      "file": "full_body_right.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/full_body_right.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.31029999256134033,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "full_body_back",
+      "file": "full_body_back.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/full_body_back.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2624000012874603,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "full_body_threequarter",
+      "file": "full_body_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/full_body_threequarter.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2425999939441681,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "sleeve_left_front",
+      "file": "sleeve_left_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/sleeve_left_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2500999867916107,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "sleeve_right_front",
+      "file": "sleeve_right_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/sleeve_right_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.23770000040531158,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "sleeve_left_rear",
+      "file": "sleeve_left_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/sleeve_left_rear.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2401999980211258,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "sleeve_right_rear",
+      "file": "sleeve_right_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/sleeve_right_rear.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.22579999268054962,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "coat_front_mantle",
+      "file": "coat_front_chest.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/coat_front_chest.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2615000009536743,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "coat_chest_embroidery",
+      "file": "coat_front_embroidery.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/coat_front_embroidery.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.22579999268054962,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "coat_front_lower_panels",
+      "file": "coat_lower.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/coat_lower.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.30489999055862427,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "coat_rear_mantle",
+      "file": "coat_rear_mantle.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/coat_rear_mantle.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2558000087738037,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "coat_rear_decorative_panels",
+      "file": "coat_rear_embroidery.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/coat_rear_embroidery.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2402999997138977,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_front",
+      "file": "collar_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/collar_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.26420000195503235,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_threequarter",
+      "file": "collar_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/collar_threequarter.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.25760000944137573,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_side",
+      "file": "collar_side.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/collar_side.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.262800008058548,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_rear",
+      "file": "collar_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/collar_rear.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.24079999327659607,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "face_front",
+      "file": "face_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/face_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.28859999775886536,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "face_threequarter",
+      "file": "face_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_1_current/face_threequarter.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.28870001435279846,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    }
+  ]
+}

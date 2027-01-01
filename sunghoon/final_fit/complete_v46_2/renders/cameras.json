@@ -1,0 +1,1138 @@
+{
+  "schema": "sunghoon.baseline_cameras/1",
+  "source_blend": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\Sunghoon_Complete_V46_1.blend",
+  "source_opened_read_only": true,
+  "source_saved": false,
+  "coordinate_system": "Blender world XYZ, metres; camera looks down local -Z with local +Y up",
+  "render_settings": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 64,
+    "use_denoising": true,
+    "width": 900,
+    "height": 900,
+    "resolution_percentage": 100,
+    "frame": 0,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0,
+    "gamma": 1,
+    "film_transparent": false,
+    "world": "W",
+    "lighting": "unchanged scene lights: Key, Fill, Rim"
+  },
+  "views": {
+    "full_body_front": {
+      "file": "full_body_front.png",
+      "camera_source": "saved",
+      "camera": "front",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          0,
+          -6,
+          0.9900000095367432
+        ],
+        "rotation_euler": [
+          1.5657964944839478,
+          0,
+          0
+        ],
+        "matrix_world": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0.004999811295419931,
+            -0.9999874830245972,
+            -6
+          ],
+          [
+            0,
+            0.9999874830245972,
+            0.004999811295419931,
+            0.9900000095367432
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 2.049999952316284,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "full_body_left": {
+      "file": "full_body_left.png",
+      "camera_source": "saved",
+      "camera": "side",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          6,
+          0,
+          1
+        ],
+        "rotation_euler": [
+          1.5641297101974487,
+          -5.980299988550541e-8,
+          1.570796251296997
+        ],
+        "matrix_world": [
+          [
+            7.549790126404332e-8,
+            -0.006666567176580429,
+            0.9999777674674988,
+            6
+          ],
+          [
+            1,
+            -5.9298358223713876e-8,
+            -7.589490280679456e-8,
+            0
+          ],
+          [
+            5.980299988550541e-8,
+            0.9999777674674988,
+            0.006666567176580429,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 2.049999952316284,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "full_body_right": {
+      "file": "full_body_right.png",
+      "camera_source": "temporary_in_memory_camera_not_saved",
+      "camera": "v462_baseline_full_body_right",
+      "projection": "ORTHO",
+      "note": "Mirror of saved side camera across world X; created in memory for render only and removed; blend never saved.",
+      "transform": {
+        "location": [
+          -6,
+          0,
+          1
+        ],
+        "rotation_euler": [
+          1.5641297101974487,
+          0,
+          -1.570796251296997
+        ],
+        "matrix_world": [
+          [
+            7.549790126404332e-8,
+            0.006666567176580429,
+            -0.9999777674674988,
+            -6
+          ],
+          [
+            -1,
+            -5.9298358223713876e-8,
+            -7.589490280679456e-8,
+            0
+          ],
+          [
+            5.980299988550541e-8,
+            0.9999777674674988,
+            0.006666567176580429,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 2.049999952316284,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "full_body_back": {
+      "file": "full_body_back.png",
+      "camera_source": "saved",
+      "camera": "back",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          0,
+          6,
+          0.9900000095367432
+        ],
+        "rotation_euler": [
+          1.5657964944839478,
+          8.742167523223543e-8,
+          3.1415927410125732
+        ],
+        "matrix_world": [
+          [
+            -1,
+            -8.698348352709218e-8,
+            -8.785877980699297e-8,
+            0
+          ],
+          [
+            -8.742277657347586e-8,
+            -0.004999811295419931,
+            0.9999874830245972,
+            6
+          ],
+          [
+            -8.742167523223543e-8,
+            0.9999874830245972,
+            0.004999811295419931,
+            0.9900000095367432
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 2.049999952316284,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "full_body_threequarter": {
+      "file": "full_body_threequarter.png",
+      "camera_source": "saved",
+      "camera": "threequarter",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          3.200000047683716,
+          -5.199999809265137,
+          1.2000000476837158
+        ],
+        "rotation_euler": [
+          1.5315093994140625,
+          3.953984872850924e-8,
+          0.5516550540924072
+        ],
+        "matrix_world": [
+          [
+            0.851658284664154,
+            -0.020584849640727043,
+            0.5236930847167969,
+            3.200000047683716
+          ],
+          [
+            0.5240975022315979,
+            0.033450450748205185,
+            -0.8510010838508606,
+            -5.199999809265137
+          ],
+          [
+            -3.953984872850924e-8,
+            0.9992283582687378,
+            0.03927682340145111,
+            1.2000000476837158
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 2.049999952316284,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "sleeve_left_front": {
+      "file": "sleeve_left_front.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          -0.22,
+          -2.2,
+          1.2
+        ],
+        "target": [
+          -0.22,
+          -0.05,
+          1.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 85,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "sleeve_right_front": {
+      "file": "sleeve_right_front.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0.22,
+          -2.2,
+          1.2
+        ],
+        "target": [
+          0.22,
+          -0.05,
+          1.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 85,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "sleeve_left_rear": {
+      "file": "sleeve_left_rear.png",
+      "camera_source": "ad_hoc_v46_2_baseline",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          -0.22,
+          2.2,
+          1.2
+        ],
+        "target": [
+          -0.22,
+          0.05,
+          1.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 85,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "sleeve_right_rear": {
+      "file": "sleeve_right_rear.png",
+      "camera_source": "ad_hoc_v46_2_baseline",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0.22,
+          2.2,
+          1.2
+        ],
+        "target": [
+          0.22,
+          0.05,
+          1.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 85,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "coat_front_mantle": {
+      "file": "coat_front_chest.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          -2.4,
+          1.12
+        ],
+        "target": [
+          0,
+          -0.08,
+          1.12
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 70,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "coat_chest_embroidery": {
+      "file": "coat_front_embroidery.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          -1.8,
+          1.15
+        ],
+        "target": [
+          0,
+          -0.12,
+          1.15
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 95,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "coat_front_lower_panels": {
+      "file": "coat_lower.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          -2.8,
+          0.68
+        ],
+        "target": [
+          0,
+          -0.05,
+          0.68
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 60,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "coat_rear_mantle": {
+      "file": "coat_rear_mantle.png",
+      "camera_source": "ad_hoc_v46_2_baseline",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          2.4,
+          1.12
+        ],
+        "target": [
+          0,
+          0.08,
+          1.12
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 70,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "coat_rear_decorative_panels": {
+      "file": "coat_rear_embroidery.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          2.2,
+          1.15
+        ],
+        "target": [
+          0,
+          0.12,
+          1.15
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 80,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "collar_front": {
+      "file": "collar_front.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          -2,
+          1.4
+        ],
+        "target": [
+          0,
+          -0.01,
+          1.4
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 110,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "collar_threequarter": {
+      "file": "collar_threequarter.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          1.2,
+          -1.8,
+          1.44
+        ],
+        "target": [
+          0,
+          0,
+          1.4
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 110,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "collar_side": {
+      "file": "collar_side.png",
+      "camera_source": "ad_hoc_recorded_v46_1",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          2,
+          0,
+          1.4
+        ],
+        "target": [
+          0,
+          0,
+          1.4
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 110,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "collar_rear": {
+      "file": "collar_rear.png",
+      "camera_source": "ad_hoc_v46_2_baseline",
+      "projection": "PERSP",
+      "view": {
+        "location": [
+          0,
+          2,
+          1.4
+        ],
+        "target": [
+          0,
+          0.01,
+          1.4
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "lens": 110,
+        "clip_start": 0.1,
+        "clip_end": 1000
+      },
+      "sensor_height": 24,
+      "sensor_fit": "VERTICAL",
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "face_front": {
+      "file": "face_front.png",
+      "camera_source": "saved",
+      "camera": "face_front",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          0,
+          -4,
+          1.5800000429153442
+        ],
+        "rotation_euler": [
+          1.5707964897155762,
+          0,
+          0
+        ],
+        "matrix_world": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1.6292068494294654e-7,
+            -1,
+            -4
+          ],
+          [
+            0,
+            1,
+            -1.6292068494294654e-7,
+            1.5800000429153442
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 0.5,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    },
+    "face_threequarter": {
+      "file": "face_threequarter.png",
+      "camera_source": "saved",
+      "camera": "face_threequarter",
+      "projection": "ORTHO",
+      "transform": {
+        "location": [
+          2.200000047683716,
+          -3.4000000953674316,
+          1.6200000047683716
+        ],
+        "rotation_euler": [
+          1.5609194040298462,
+          1.0315568488294957e-7,
+          0.5743048787117004
+        ],
+        "matrix_world": [
+          [
+            0.8395701050758362,
+            -0.005365477409213781,
+            0.5432248115539551,
+            2.200000047683716
+          ],
+          [
+            0.5432513356208801,
+            0.00829229038208723,
+            -0.8395291566848755,
+            -3.4000000953674316
+          ],
+          [
+            -1.0315568488294957e-7,
+            0.9999512434005737,
+            0.009876762516796589,
+            1.6200000047683716
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "lens": 50,
+      "ortho_scale": 0.5,
+      "sensor_fit": "AUTO",
+      "sensor_width": 36,
+      "sensor_height": 24,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 1000,
+      "render": {
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 64,
+        "use_denoising": true,
+        "width": 900,
+        "height": 900,
+        "resolution_percentage": 100,
+        "frame": 0,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0,
+        "gamma": 1,
+        "film_transparent": false,
+        "world": "W",
+        "lighting": "unchanged scene lights: Key, Fill, Rim"
+      }
+    }
+  }
+}

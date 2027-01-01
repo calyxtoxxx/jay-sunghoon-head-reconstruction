@@ -1,0 +1,76 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": 2,
+      "index": 0,
+      "label": "SleeveUV V46.2 layout",
+      "mean_luma": 0.3024,
+      "near_black": 0.3614,
+      "rect": [
+        2,
+        90,
+        640,
+        640
+      ],
+      "row": 0,
+      "time": 0.08
+    },
+    {
+      "blank": false,
+      "clipped": 0.2283,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "Defect mask",
+      "mean_luma": 0.2512,
+      "near_black": 0.7221,
+      "rect": [
+        644,
+        90,
+        640,
+        640
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": 2,
+      "index": 2,
+      "label": "Repaired base colour",
+      "mean_luma": 0.3999,
+      "near_black": 0.325,
+      "rect": [
+        2,
+        776,
+        640,
+        640
+      ],
+      "row": 1,
+      "time": 0.08
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": 2,
+      "index": 3,
+      "label": "ORM",
+      "mean_luma": 0.4823,
+      "near_black": 0.3251,
+      "rect": [
+        644,
+        776,
+        640,
+        640
+      ],
+      "row": 1,
+      "time": 0.08
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/uv/sleeve_uv_review.png"
+}

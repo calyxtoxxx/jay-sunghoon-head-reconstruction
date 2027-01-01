@@ -1,0 +1,107 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "GLB full_body_front",
+      "mean_luma": 0.2622,
+      "near_black": 0.01,
+      "rect": [
+        2,
+        46,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "GLB sleeve_left_front",
+      "mean_luma": 0.2761,
+      "near_black": 0.0073,
+      "rect": [
+        454,
+        46,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 2,
+      "label": "GLB sleeve_right_front",
+      "mean_luma": 0.263,
+      "near_black": 0.0086,
+      "rect": [
+        906,
+        46,
+        450,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 3,
+      "label": "GLB coat_chest_embroidery",
+      "mean_luma": 0.2459,
+      "near_black": 0.0105,
+      "rect": [
+        2,
+        520,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 4,
+      "label": "GLB collar_front",
+      "mean_luma": 0.2738,
+      "near_black": 0.0083,
+      "rect": [
+        454,
+        520,
+        450,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 5,
+      "label": "GLB face_front",
+      "mean_luma": 0.288,
+      "near_black": 0.0097,
+      "rect": [
+        906,
+        520,
+        450,
+        450
+      ],
+      "row": 1
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/glb_reimport_review.png"
+}

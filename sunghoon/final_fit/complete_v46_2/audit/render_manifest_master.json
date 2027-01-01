@@ -1,0 +1,194 @@
+{
+  "mode": "master",
+  "cameras": "renders/cameras.json",
+  "settings": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 64,
+    "use_denoising": true,
+    "width": 900,
+    "height": 900,
+    "resolution_percentage": 100,
+    "frame": 0,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0,
+    "gamma": 1,
+    "film_transparent": false,
+    "world": "W",
+    "lighting": "unchanged scene lights: Key, Fill, Rim"
+  },
+  "renders": [
+    {
+      "view": "full_body_front",
+      "file": "full_body_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/full_body_front.png",
+      "resumed": true
+    },
+    {
+      "view": "full_body_left",
+      "file": "full_body_left.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/full_body_left.png",
+      "resumed": true
+    },
+    {
+      "view": "full_body_right",
+      "file": "full_body_right.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/full_body_right.png",
+      "resumed": true
+    },
+    {
+      "view": "full_body_back",
+      "file": "full_body_back.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/full_body_back.png",
+      "resumed": true
+    },
+    {
+      "view": "full_body_threequarter",
+      "file": "full_body_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/full_body_threequarter.png",
+      "resumed": true
+    },
+    {
+      "view": "sleeve_left_front",
+      "file": "sleeve_left_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/sleeve_left_front.png",
+      "resumed": true
+    },
+    {
+      "view": "sleeve_right_front",
+      "file": "sleeve_right_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/sleeve_right_front.png",
+      "resumed": true
+    },
+    {
+      "view": "sleeve_left_rear",
+      "file": "sleeve_left_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/sleeve_left_rear.png",
+      "resumed": true
+    },
+    {
+      "view": "sleeve_right_rear",
+      "file": "sleeve_right_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/sleeve_right_rear.png",
+      "resumed": true
+    },
+    {
+      "view": "coat_front_mantle",
+      "file": "coat_front_chest.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/coat_front_chest.png",
+      "resumed": true
+    },
+    {
+      "view": "coat_chest_embroidery",
+      "file": "coat_front_embroidery.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/coat_front_embroidery.png",
+      "resumed": true
+    },
+    {
+      "view": "coat_front_lower_panels",
+      "file": "coat_lower.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/coat_lower.png",
+      "resumed": true
+    },
+    {
+      "view": "coat_rear_mantle",
+      "file": "coat_rear_mantle.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/coat_rear_mantle.png",
+      "resumed": true
+    },
+    {
+      "view": "coat_rear_decorative_panels",
+      "file": "coat_rear_embroidery.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/coat_rear_embroidery.png",
+      "resumed": true
+    },
+    {
+      "view": "collar_front",
+      "file": "collar_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/collar_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.266400009393692,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_threequarter",
+      "file": "collar_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/collar_threequarter.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.258899986743927,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_side",
+      "file": "collar_side.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/collar_side.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2651999890804291,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "collar_rear",
+      "file": "collar_rear.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/collar_rear.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2434999942779541,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "face_front",
+      "file": "face_front.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/face_front.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.2879999876022339,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    },
+    {
+      "view": "face_threequarter",
+      "file": "face_threequarter.png",
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2/face_threequarter.png",
+      "width": 900,
+      "height": 900,
+      "engine": "CYCLES",
+      "device": "CPU",
+      "samples": 64,
+      "mean_luma": 0.28780001401901245,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ]
+    }
+  ]
+}

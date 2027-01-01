@@ -1,0 +1,1090 @@
+﻿[
+    {
+        "path":  "AUDIT.md",
+        "bytes":  10738
+    },
+    {
+        "path":  "README.md",
+        "bytes":  5532
+    },
+    {
+        "path":  "run_v46_2.ps1",
+        "bytes":  348
+    },
+    {
+        "path":  "Sunghoon_Complete_V46_2.blend",
+        "bytes":  41685915
+    },
+    {
+        "path":  "Sunghoon_Complete_V46_2.glb",
+        "bytes":  38583264
+    },
+    {
+        "path":  "audit/audit_v46_2.log",
+        "bytes":  3366
+    },
+    {
+        "path":  "audit/build_report.json",
+        "bytes":  22435
+    },
+    {
+        "path":  "audit/coat_regions_metadata.json",
+        "bytes":  441330
+    },
+    {
+        "path":  "audit/coat_texture_repair_report.json",
+        "bytes":  20989
+    },
+    {
+        "path":  "audit/collar_isolation_report.json",
+        "bytes":  16518
+    },
+    {
+        "path":  "audit/deliverable_files.json",
+        "bytes":  28110
+    },
+    {
+        "path":  "audit/geometry_fingerprints.json",
+        "bytes":  794882
+    },
+    {
+        "path":  "audit/glb_verification.json",
+        "bytes":  38425
+    },
+    {
+        "path":  "audit/master_manifest.json",
+        "bytes":  30847
+    },
+    {
+        "path":  "audit/material_assignments.json",
+        "bytes":  5484302
+    },
+    {
+        "path":  "audit/render_comparison_metrics.json",
+        "bytes":  39203
+    },
+    {
+        "path":  "audit/render_manifest_glb.json",
+        "bytes":  3684
+    },
+    {
+        "path":  "audit/render_manifest_master.json",
+        "bytes":  6934
+    },
+    {
+        "path":  "audit/render_manifest_source_v46_1.json",
+        "bytes":  11066
+    },
+    {
+        "path":  "audit/skin_material_decision.json",
+        "bytes":  3300
+    },
+    {
+        "path":  "audit/skin_material_receipt.json",
+        "bytes":  1580
+    },
+    {
+        "path":  "audit/sleeve_regions_v46_2.json",
+        "bytes":  819060
+    },
+    {
+        "path":  "audit/sleeve_texture_repair_report.json",
+        "bytes":  11722
+    },
+    {
+        "path":  "audit/sleeve_uv_stage_report.json",
+        "bytes":  15752
+    },
+    {
+        "path":  "audit/verification.json",
+        "bytes":  33872
+    },
+    {
+        "path":  "audit/verify_glb.log",
+        "bytes":  8832
+    },
+    {
+        "path":  "audit/verify_master.log",
+        "bytes":  1860
+    },
+    {
+        "path":  "masks/mask_COAT_FRONT_PANEL_V462.png",
+        "bytes":  16081
+    },
+    {
+        "path":  "masks/mask_COAT_LOWER_PANEL_V462.png",
+        "bytes":  23327
+    },
+    {
+        "path":  "masks/mask_COAT_REAR_PANEL_V462.png",
+        "bytes":  15916
+    },
+    {
+        "path":  "masks/mask_COAT_SHOULDER_MANTLE_V462.png",
+        "bytes":  20358
+    },
+    {
+        "path":  "masks/mask_COAT_WAIST_DECORATION_V462.png",
+        "bytes":  17897
+    },
+    {
+        "path":  "masks/mask_gold_embroidery_V462.png",
+        "bytes":  27586
+    },
+    {
+        "path":  "masks/sleeve_defect_mask.png",
+        "bytes":  49242
+    },
+    {
+        "path":  "masks/sleeve_natural_folds.png",
+        "bytes":  54446
+    },
+    {
+        "path":  "masks/sleeve_original_pink.png",
+        "bytes":  50522
+    },
+    {
+        "path":  "masks/sleeve_protected_details.png",
+        "bytes":  12299
+    },
+    {
+        "path":  "masks/sleeve_valid_fabric_shadows.png",
+        "bytes":  20491
+    },
+    {
+        "path":  "renders/cameras.json",
+        "bytes":  26486
+    },
+    {
+        "path":  "renders/comparison_coat.cells.json",
+        "bytes":  1622
+    },
+    {
+        "path":  "renders/comparison_coat.png",
+        "bytes":  1548094
+    },
+    {
+        "path":  "renders/comparison_collar.cells.json",
+        "bytes":  1297
+    },
+    {
+        "path":  "renders/comparison_collar.png",
+        "bytes":  1263588
+    },
+    {
+        "path":  "renders/comparison_face.cells.json",
+        "bytes":  716
+    },
+    {
+        "path":  "renders/comparison_face.png",
+        "bytes":  504998
+    },
+    {
+        "path":  "renders/comparison_full_body.cells.json",
+        "bytes":  1604
+    },
+    {
+        "path":  "renders/comparison_full_body.png",
+        "bytes":  1033100
+    },
+    {
+        "path":  "renders/comparison_sleeves.cells.json",
+        "bytes":  1313
+    },
+    {
+        "path":  "renders/comparison_sleeves.png",
+        "bytes":  1255024
+    },
+    {
+        "path":  "renders/final_material_isolated_review.cells.json",
+        "bytes":  1905
+    },
+    {
+        "path":  "renders/final_material_isolated_review.png",
+        "bytes":  1795062
+    },
+    {
+        "path":  "renders/final_material_review.cells.json",
+        "bytes":  1896
+    },
+    {
+        "path":  "renders/final_material_review.png",
+        "bytes":  1780052
+    },
+    {
+        "path":  "renders/glb_reimport_review.cells.json",
+        "bytes":  1909
+    },
+    {
+        "path":  "renders/glb_reimport_review.png",
+        "bytes":  1018174
+    },
+    {
+        "path":  "renders/isolated_comparison_coat.cells.json",
+        "bytes":  1631
+    },
+    {
+        "path":  "renders/isolated_comparison_coat.png",
+        "bytes":  1562611
+    },
+    {
+        "path":  "renders/isolated_comparison_collar.cells.json",
+        "bytes":  1306
+    },
+    {
+        "path":  "renders/isolated_comparison_collar.png",
+        "bytes":  1274999
+    },
+    {
+        "path":  "renders/isolated_comparison_face.cells.json",
+        "bytes":  726
+    },
+    {
+        "path":  "renders/isolated_comparison_face.png",
+        "bytes":  511181
+    },
+    {
+        "path":  "renders/isolated_comparison_full_body.cells.json",
+        "bytes":  1613
+    },
+    {
+        "path":  "renders/isolated_comparison_full_body.png",
+        "bytes":  1107615
+    },
+    {
+        "path":  "renders/isolated_comparison_sleeves.cells.json",
+        "bytes":  1322
+    },
+    {
+        "path":  "renders/isolated_comparison_sleeves.png",
+        "bytes":  1267282
+    },
+    {
+        "path":  "renders/v46_2_contact_sheet.cells.json",
+        "bytes":  6017
+    },
+    {
+        "path":  "renders/v46_2_contact_sheet.png",
+        "bytes":  2121871
+    },
+    {
+        "path":  "renders/comparisons/coat_chest_embroidery.cells.json",
+        "bytes":  724
+    },
+    {
+        "path":  "renders/comparisons/coat_chest_embroidery.png",
+        "bytes":  761431
+    },
+    {
+        "path":  "renders/comparisons/coat_front_lower_panels.cells.json",
+        "bytes":  726
+    },
+    {
+        "path":  "renders/comparisons/coat_front_lower_panels.png",
+        "bytes":  602704
+    },
+    {
+        "path":  "renders/comparisons/coat_front_mantle.cells.json",
+        "bytes":  720
+    },
+    {
+        "path":  "renders/comparisons/coat_front_mantle.png",
+        "bytes":  668869
+    },
+    {
+        "path":  "renders/comparisons/coat_rear_decorative_panels.cells.json",
+        "bytes":  730
+    },
+    {
+        "path":  "renders/comparisons/coat_rear_decorative_panels.png",
+        "bytes":  707769
+    },
+    {
+        "path":  "renders/comparisons/coat_rear_mantle.cells.json",
+        "bytes":  719
+    },
+    {
+        "path":  "renders/comparisons/coat_rear_mantle.png",
+        "bytes":  652079
+    },
+    {
+        "path":  "renders/comparisons/collar_front.cells.json",
+        "bytes":  714
+    },
+    {
+        "path":  "renders/comparisons/collar_front.png",
+        "bytes":  714263
+    },
+    {
+        "path":  "renders/comparisons/collar_rear.cells.json",
+        "bytes":  714
+    },
+    {
+        "path":  "renders/comparisons/collar_rear.png",
+        "bytes":  743741
+    },
+    {
+        "path":  "renders/comparisons/collar_side.cells.json",
+        "bytes":  713
+    },
+    {
+        "path":  "renders/comparisons/collar_side.png",
+        "bytes":  640858
+    },
+    {
+        "path":  "renders/comparisons/collar_threequarter.cells.json",
+        "bytes":  722
+    },
+    {
+        "path":  "renders/comparisons/collar_threequarter.png",
+        "bytes":  694884
+    },
+    {
+        "path":  "renders/comparisons/diff_coat_front_chest.png",
+        "bytes":  190338
+    },
+    {
+        "path":  "renders/comparisons/diff_coat_front_embroidery.png",
+        "bytes":  382603
+    },
+    {
+        "path":  "renders/comparisons/diff_coat_lower.png",
+        "bytes":  111744
+    },
+    {
+        "path":  "renders/comparisons/diff_coat_rear_embroidery.png",
+        "bytes":  245413
+    },
+    {
+        "path":  "renders/comparisons/diff_coat_rear_mantle.png",
+        "bytes":  104537
+    },
+    {
+        "path":  "renders/comparisons/diff_collar_front.png",
+        "bytes":  327578
+    },
+    {
+        "path":  "renders/comparisons/diff_collar_rear.png",
+        "bytes":  220181
+    },
+    {
+        "path":  "renders/comparisons/diff_collar_side.png",
+        "bytes":  218303
+    },
+    {
+        "path":  "renders/comparisons/diff_collar_threequarter.png",
+        "bytes":  268151
+    },
+    {
+        "path":  "renders/comparisons/diff_face_front.png",
+        "bytes":  71345
+    },
+    {
+        "path":  "renders/comparisons/diff_face_threequarter.png",
+        "bytes":  181482
+    },
+    {
+        "path":  "renders/comparisons/diff_full_body_back.png",
+        "bytes":  46335
+    },
+    {
+        "path":  "renders/comparisons/diff_full_body_front.png",
+        "bytes":  39314
+    },
+    {
+        "path":  "renders/comparisons/diff_full_body_left.png",
+        "bytes":  25881
+    },
+    {
+        "path":  "renders/comparisons/diff_full_body_right.png",
+        "bytes":  578037
+    },
+    {
+        "path":  "renders/comparisons/diff_full_body_threequarter.png",
+        "bytes":  40321
+    },
+    {
+        "path":  "renders/comparisons/diff_sleeve_left_front.png",
+        "bytes":  269794
+    },
+    {
+        "path":  "renders/comparisons/diff_sleeve_left_rear.png",
+        "bytes":  156267
+    },
+    {
+        "path":  "renders/comparisons/diff_sleeve_right_front.png",
+        "bytes":  258676
+    },
+    {
+        "path":  "renders/comparisons/diff_sleeve_right_rear.png",
+        "bytes":  152514
+    },
+    {
+        "path":  "renders/comparisons/face_front.cells.json",
+        "bytes":  713
+    },
+    {
+        "path":  "renders/comparisons/face_front.png",
+        "bytes":  611565
+    },
+    {
+        "path":  "renders/comparisons/face_threequarter.cells.json",
+        "bytes":  720
+    },
+    {
+        "path":  "renders/comparisons/face_threequarter.png",
+        "bytes":  614418
+    },
+    {
+        "path":  "renders/comparisons/full_body_back.cells.json",
+        "bytes":  717
+    },
+    {
+        "path":  "renders/comparisons/full_body_back.png",
+        "bytes":  540321
+    },
+    {
+        "path":  "renders/comparisons/full_body_front.cells.json",
+        "bytes":  718
+    },
+    {
+        "path":  "renders/comparisons/full_body_front.png",
+        "bytes":  537189
+    },
+    {
+        "path":  "renders/comparisons/full_body_left.cells.json",
+        "bytes":  717
+    },
+    {
+        "path":  "renders/comparisons/full_body_left.png",
+        "bytes":  488679
+    },
+    {
+        "path":  "renders/comparisons/full_body_right.cells.json",
+        "bytes":  718
+    },
+    {
+        "path":  "renders/comparisons/full_body_right.png",
+        "bytes":  573990
+    },
+    {
+        "path":  "renders/comparisons/full_body_threequarter.cells.json",
+        "bytes":  725
+    },
+    {
+        "path":  "renders/comparisons/full_body_threequarter.png",
+        "bytes":  563144
+    },
+    {
+        "path":  "renders/comparisons/sleeve_left_front.cells.json",
+        "bytes":  720
+    },
+    {
+        "path":  "renders/comparisons/sleeve_left_front.png",
+        "bytes":  719569
+    },
+    {
+        "path":  "renders/comparisons/sleeve_left_rear.cells.json",
+        "bytes":  719
+    },
+    {
+        "path":  "renders/comparisons/sleeve_left_rear.png",
+        "bytes":  700023
+    },
+    {
+        "path":  "renders/comparisons/sleeve_right_front.cells.json",
+        "bytes":  721
+    },
+    {
+        "path":  "renders/comparisons/sleeve_right_front.png",
+        "bytes":  676369
+    },
+    {
+        "path":  "renders/comparisons/sleeve_right_rear.cells.json",
+        "bytes":  720
+    },
+    {
+        "path":  "renders/comparisons/sleeve_right_rear.png",
+        "bytes":  675041
+    },
+    {
+        "path":  "renders/face/comparison_skin_material_ABC.png",
+        "bytes":  891250
+    },
+    {
+        "path":  "renders/glb_reimport/coat_front_embroidery.png",
+        "bytes":  1067059
+    },
+    {
+        "path":  "renders/glb_reimport/collar_front.png",
+        "bytes":  1051897
+    },
+    {
+        "path":  "renders/glb_reimport/diff_coat_front_embroidery.png",
+        "bytes":  349084
+    },
+    {
+        "path":  "renders/glb_reimport/diff_collar_front.png",
+        "bytes":  281832
+    },
+    {
+        "path":  "renders/glb_reimport/diff_face_front.png",
+        "bytes":  175385
+    },
+    {
+        "path":  "renders/glb_reimport/diff_full_body_front.png",
+        "bytes":  144292
+    },
+    {
+        "path":  "renders/glb_reimport/diff_sleeve_left_front.png",
+        "bytes":  335045
+    },
+    {
+        "path":  "renders/glb_reimport/diff_sleeve_right_front.png",
+        "bytes":  301615
+    },
+    {
+        "path":  "renders/glb_reimport/face_front.png",
+        "bytes":  995800
+    },
+    {
+        "path":  "renders/glb_reimport/full_body_front.png",
+        "bytes":  942134
+    },
+    {
+        "path":  "renders/glb_reimport/sleeve_left_front.png",
+        "bytes":  1057977
+    },
+    {
+        "path":  "renders/glb_reimport/sleeve_right_front.png",
+        "bytes":  1023742
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_chest_embroidery.cells.json",
+        "bytes":  742
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_chest_embroidery.png",
+        "bytes":  760249
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_front_lower_panels.cells.json",
+        "bytes":  743
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_front_lower_panels.png",
+        "bytes":  603153
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_front_mantle.cells.json",
+        "bytes":  738
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_front_mantle.png",
+        "bytes":  669760
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_rear_decorative_panels.cells.json",
+        "bytes":  748
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_rear_decorative_panels.png",
+        "bytes":  707598
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_rear_mantle.cells.json",
+        "bytes":  737
+    },
+    {
+        "path":  "renders/isolated_comparisons/coat_rear_mantle.png",
+        "bytes":  652833
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_front.cells.json",
+        "bytes":  733
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_front.png",
+        "bytes":  712736
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_rear.cells.json",
+        "bytes":  732
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_rear.png",
+        "bytes":  744497
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_side.cells.json",
+        "bytes":  732
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_side.png",
+        "bytes":  642709
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_threequarter.cells.json",
+        "bytes":  740
+    },
+    {
+        "path":  "renders/isolated_comparisons/collar_threequarter.png",
+        "bytes":  693717
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_coat_front_chest.png",
+        "bytes":  82337
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_coat_front_embroidery.png",
+        "bytes":  189860
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_coat_lower.png",
+        "bytes":  47104
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_coat_rear_embroidery.png",
+        "bytes":  147880
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_coat_rear_mantle.png",
+        "bytes":  104549
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_collar_front.png",
+        "bytes":  172729
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_collar_rear.png",
+        "bytes":  220196
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_collar_side.png",
+        "bytes":  115524
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_collar_threequarter.png",
+        "bytes":  141816
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_face_front.png",
+        "bytes":  71354
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_face_threequarter.png",
+        "bytes":  75690
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_full_body_back.png",
+        "bytes":  46320
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_full_body_front.png",
+        "bytes":  39296
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_full_body_left.png",
+        "bytes":  25893
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_full_body_right.png",
+        "bytes":  158288
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_full_body_threequarter.png",
+        "bytes":  40328
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_sleeve_left_front.png",
+        "bytes":  120696
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_sleeve_left_rear.png",
+        "bytes":  156257
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_sleeve_right_front.png",
+        "bytes":  117378
+    },
+    {
+        "path":  "renders/isolated_comparisons/diff_sleeve_right_rear.png",
+        "bytes":  152507
+    },
+    {
+        "path":  "renders/isolated_comparisons/face_front.cells.json",
+        "bytes":  731
+    },
+    {
+        "path":  "renders/isolated_comparisons/face_front.png",
+        "bytes":  612314
+    },
+    {
+        "path":  "renders/isolated_comparisons/face_threequarter.cells.json",
+        "bytes":  738
+    },
+    {
+        "path":  "renders/isolated_comparisons/face_threequarter.png",
+        "bytes":  613953
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_back.cells.json",
+        "bytes":  735
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_back.png",
+        "bytes":  541068
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_front.cells.json",
+        "bytes":  736
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_front.png",
+        "bytes":  537941
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_left.cells.json",
+        "bytes":  735
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_left.png",
+        "bytes":  489434
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_right.cells.json",
+        "bytes":  736
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_right.png",
+        "bytes":  653895
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_threequarter.cells.json",
+        "bytes":  743
+    },
+    {
+        "path":  "renders/isolated_comparisons/full_body_threequarter.png",
+        "bytes":  563905
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_left_front.cells.json",
+        "bytes":  738
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_left_front.png",
+        "bytes":  719919
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_left_rear.cells.json",
+        "bytes":  737
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_left_rear.png",
+        "bytes":  700775
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_right_front.cells.json",
+        "bytes":  739
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_right_front.png",
+        "bytes":  676386
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_right_rear.cells.json",
+        "bytes":  738
+    },
+    {
+        "path":  "renders/isolated_comparisons/sleeve_right_rear.png",
+        "bytes":  675792
+    },
+    {
+        "path":  "renders/uv/coat_damage_map.png",
+        "bytes":  768207
+    },
+    {
+        "path":  "renders/uv/coat_embroidery_protection.png",
+        "bytes":  855145
+    },
+    {
+        "path":  "renders/uv/coat_regions_atlas_overlay.png",
+        "bytes":  887338
+    },
+    {
+        "path":  "renders/uv/coat_repaired_pixels.png",
+        "bytes":  20309
+    },
+    {
+        "path":  "renders/uv/coat_uv_review.cells.json",
+        "bytes":  1323
+    },
+    {
+        "path":  "renders/uv/coat_uv_review.png",
+        "bytes":  1011540
+    },
+    {
+        "path":  "renders/uv/CollarUV_V46_2_inspection.png",
+        "bytes":  7507
+    },
+    {
+        "path":  "renders/uv/collar_uv_review.cells.json",
+        "bytes":  1061
+    },
+    {
+        "path":  "renders/uv/collar_uv_review.png",
+        "bytes":  87787
+    },
+    {
+        "path":  "renders/uv/SleeveUV_V46_2_layout.png",
+        "bytes":  45381
+    },
+    {
+        "path":  "renders/uv/sleeve_uv_review.cells.json",
+        "bytes":  1351
+    },
+    {
+        "path":  "renders/uv/sleeve_uv_review.png",
+        "bytes":  618738
+    },
+    {
+        "path":  "renders/v46_1_current/coat_front_chest.png",
+        "bytes":  1027079
+    },
+    {
+        "path":  "renders/v46_1_current/coat_front_embroidery.png",
+        "bytes":  1066674
+    },
+    {
+        "path":  "renders/v46_1_current/coat_lower.png",
+        "bytes":  970009
+    },
+    {
+        "path":  "renders/v46_1_current/coat_rear_embroidery.png",
+        "bytes":  1047027
+    },
+    {
+        "path":  "renders/v46_1_current/coat_rear_mantle.png",
+        "bytes":  1012824
+    },
+    {
+        "path":  "renders/v46_1_current/collar_front.png",
+        "bytes":  1052481
+    },
+    {
+        "path":  "renders/v46_1_current/collar_rear.png",
+        "bytes":  1075591
+    },
+    {
+        "path":  "renders/v46_1_current/collar_side.png",
+        "bytes":  1005553
+    },
+    {
+        "path":  "renders/v46_1_current/collar_threequarter.png",
+        "bytes":  1041144
+    },
+    {
+        "path":  "renders/v46_1_current/face_front.png",
+        "bytes":  995844
+    },
+    {
+        "path":  "renders/v46_1_current/face_threequarter.png",
+        "bytes":  997278
+    },
+    {
+        "path":  "renders/v46_1_current/full_body_back.png",
+        "bytes":  946638
+    },
+    {
+        "path":  "renders/v46_1_current/full_body_front.png",
+        "bytes":  944699
+    },
+    {
+        "path":  "renders/v46_1_current/full_body_left.png",
+        "bytes":  909464
+    },
+    {
+        "path":  "renders/v46_1_current/full_body_right.png",
+        "bytes":  1014087
+    },
+    {
+        "path":  "renders/v46_1_current/full_body_threequarter.png",
+        "bytes":  955464
+    },
+    {
+        "path":  "renders/v46_1_current/sleeve_left_front.png",
+        "bytes":  1058741
+    },
+    {
+        "path":  "renders/v46_1_current/sleeve_left_rear.png",
+        "bytes":  1043007
+    },
+    {
+        "path":  "renders/v46_1_current/sleeve_right_front.png",
+        "bytes":  1025015
+    },
+    {
+        "path":  "renders/v46_1_current/sleeve_right_rear.png",
+        "bytes":  1021020
+    },
+    {
+        "path":  "renders/v46_2/coat_front_chest.png",
+        "bytes":  1026947
+    },
+    {
+        "path":  "renders/v46_2/coat_front_embroidery.png",
+        "bytes":  1066124
+    },
+    {
+        "path":  "renders/v46_2/coat_lower.png",
+        "bytes":  970050
+    },
+    {
+        "path":  "renders/v46_2/coat_rear_embroidery.png",
+        "bytes":  1046133
+    },
+    {
+        "path":  "renders/v46_2/coat_rear_mantle.png",
+        "bytes":  1011948
+    },
+    {
+        "path":  "renders/v46_2/collar_front.png",
+        "bytes":  1050741
+    },
+    {
+        "path":  "renders/v46_2/collar_rear.png",
+        "bytes":  1071173
+    },
+    {
+        "path":  "renders/v46_2/collar_side.png",
+        "bytes":  1003906
+    },
+    {
+        "path":  "renders/v46_2/collar_threequarter.png",
+        "bytes":  1039389
+    },
+    {
+        "path":  "renders/v46_2/face_front.png",
+        "bytes":  995901
+    },
+    {
+        "path":  "renders/v46_2/face_threequarter.png",
+        "bytes":  997146
+    },
+    {
+        "path":  "renders/v46_2/full_body_back.png",
+        "bytes":  946379
+    },
+    {
+        "path":  "renders/v46_2/full_body_front.png",
+        "bytes":  944638
+    },
+    {
+        "path":  "renders/v46_2/full_body_left.png",
+        "bytes":  909347
+    },
+    {
+        "path":  "renders/v46_2/full_body_right.png",
+        "bytes":  1011701
+    },
+    {
+        "path":  "renders/v46_2/full_body_threequarter.png",
+        "bytes":  955187
+    },
+    {
+        "path":  "renders/v46_2/sleeve_left_front.png",
+        "bytes":  1058693
+    },
+    {
+        "path":  "renders/v46_2/sleeve_left_rear.png",
+        "bytes":  1042365
+    },
+    {
+        "path":  "renders/v46_2/sleeve_right_front.png",
+        "bytes":  1025017
+    },
+    {
+        "path":  "renders/v46_2/sleeve_right_rear.png",
+        "bytes":  1020048
+    },
+    {
+        "path":  "scripts/audit_v46_2.py",
+        "bytes":  14500
+    },
+    {
+        "path":  "scripts/build_v46_2.py",
+        "bytes":  31597
+    },
+    {
+        "path":  "scripts/compare_renders.mjs",
+        "bytes":  2793
+    },
+    {
+        "path":  "scripts/compose_v46_2.js",
+        "bytes":  3732
+    },
+    {
+        "path":  "scripts/evaluate_skin_material.py",
+        "bytes":  8530
+    },
+    {
+        "path":  "scripts/isolate_coat_regions.py",
+        "bytes":  15544
+    },
+    {
+        "path":  "scripts/isolate_collar.py",
+        "bytes":  16479
+    },
+    {
+        "path":  "scripts/isolate_sleeve_regions.py",
+        "bytes":  24745
+    },
+    {
+        "path":  "scripts/pnglib.mjs",
+        "bytes":  4080
+    },
+    {
+        "path":  "scripts/rebuild_sleeve_uvs.py",
+        "bytes":  29804
+    },
+    {
+        "path":  "scripts/reconstruct_coat.mjs",
+        "bytes":  24477
+    },
+    {
+        "path":  "scripts/reconstruct_sleeves.mjs",
+        "bytes":  26005
+    },
+    {
+        "path":  "scripts/render_v46_2.js",
+        "bytes":  3060
+    },
+    {
+        "path":  "scripts/run_v46_2.ps1",
+        "bytes":  3709
+    },
+    {
+        "path":  "scripts/verify_v46_2.py",
+        "bytes":  16633
+    },
+    {
+        "path":  "textures/Sunghoon_BaseColor_CoatRepaired_V46_2.png",
+        "bytes":  2506844
+    },
+    {
+        "path":  "textures/Sunghoon_Collar_BaseColor_V46_2.png",
+        "bytes":  30401
+    },
+    {
+        "path":  "textures/Sunghoon_Collar_ORM_V46_2.png",
+        "bytes":  218449
+    },
+    {
+        "path":  "textures/Sunghoon_Sleeve_BaseColor_V46_2.png",
+        "bytes":  1501188
+    },
+    {
+        "path":  "textures/Sunghoon_Sleeve_ORM_V46_2.png",
+        "bytes":  560136
+    }
+]

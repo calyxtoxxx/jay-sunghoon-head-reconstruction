@@ -1,0 +1,61 @@
+{
+  "chosen": {
+    "id": "C",
+    "subsurface_weight": 0.22,
+    "subsurface_radius": [
+      1.0,
+      0.24,
+      0.12
+    ],
+    "subsurface_scale": 0.012,
+    "specular_ior_level": 0.28,
+    "normal_strength": 1.0
+  },
+  "source": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_1\\Sunghoon_Complete_V46_1.blend",
+  "output": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\work\\face\\Sunghoon_Complete_V46_2_skin.blend",
+  "source_baseline_verified": true,
+  "applied_readback": {
+    "subsurface_weight": 0.2199999988079071,
+    "subsurface_radius": [
+      1.0,
+      0.23999999463558197,
+      0.11999999731779099
+    ],
+    "subsurface_scale": 0.012000000104308128,
+    "specular_ior_level": 0.2800000011920929,
+    "normal_strength": 1.0
+  },
+  "unchanged_inputs": {
+    "IOR": 1.5,
+    "Alpha": 1.0,
+    "Subsurface IOR": 1.399999976158142,
+    "Subsurface Anisotropy": 0.0,
+    "Specular Tint": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Coat Weight": 0.0,
+    "Sheen Weight": 0.0,
+    "Emission Strength": 0.0
+  },
+  "material_graph_wiring_unchanged": true,
+  "texture_bindings_unchanged": true,
+  "geometry_frozen": true,
+  "geometry_mismatches": [],
+  "mesh_count": 69,
+  "vertex_count": 190390,
+  "polygon_count": 337127,
+  "unchanged_scene_controls": {
+    "engine": "CYCLES",
+    "resolution": [
+      900,
+      900
+    ],
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "world": "W"
+  }
+}

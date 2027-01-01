@@ -1,0 +1,345 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "full_body_front",
+      "mean_luma": 0.2658,
+      "near_black": 0.0078,
+      "rect": [
+        2,
+        46,
+        360,
+        360
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "full_body_left",
+      "mean_luma": 0.2679,
+      "near_black": 0.0049,
+      "rect": [
+        364,
+        46,
+        360,
+        360
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 2,
+      "label": "full_body_right",
+      "mean_luma": 0.3096,
+      "near_black": 0.0022,
+      "rect": [
+        726,
+        46,
+        360,
+        360
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 3,
+      "frame": null,
+      "index": 3,
+      "label": "full_body_back",
+      "mean_luma": 0.263,
+      "near_black": 0.0111,
+      "rect": [
+        1088,
+        46,
+        360,
+        360
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 4,
+      "label": "full_body_threequarter",
+      "mean_luma": 0.243,
+      "near_black": 0.0091,
+      "rect": [
+        2,
+        430,
+        360,
+        360
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 5,
+      "label": "sleeve_left_front",
+      "mean_luma": 0.2513,
+      "near_black": 0.0049,
+      "rect": [
+        364,
+        430,
+        360,
+        360
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 6,
+      "label": "sleeve_right_front",
+      "mean_luma": 0.239,
+      "near_black": 0.006,
+      "rect": [
+        726,
+        430,
+        360,
+        360
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 3,
+      "frame": null,
+      "index": 7,
+      "label": "sleeve_left_rear",
+      "mean_luma": 0.2408,
+      "near_black": 0.0043,
+      "rect": [
+        1088,
+        430,
+        360,
+        360
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 8,
+      "label": "sleeve_right_rear",
+      "mean_luma": 0.2266,
+      "near_black": 0.0029,
+      "rect": [
+        2,
+        814,
+        360,
+        360
+      ],
+      "row": 2
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 9,
+      "label": "coat_front_mantle",
+      "mean_luma": 0.2623,
+      "near_black": 0.0038,
+      "rect": [
+        364,
+        814,
+        360,
+        360
+      ],
+      "row": 2
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 10,
+      "label": "coat_chest_embroidery",
+      "mean_luma": 0.2279,
+      "near_black": 0.0082,
+      "rect": [
+        726,
+        814,
+        360,
+        360
+      ],
+      "row": 2
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 3,
+      "frame": null,
+      "index": 11,
+      "label": "coat_front_lower_panels",
+      "mean_luma": 0.3055,
+      "near_black": 0.0161,
+      "rect": [
+        1088,
+        814,
+        360,
+        360
+      ],
+      "row": 2
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 12,
+      "label": "coat_rear_mantle",
+      "mean_luma": 0.2565,
+      "near_black": 0.0045,
+      "rect": [
+        2,
+        1198,
+        360,
+        360
+      ],
+      "row": 3
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 13,
+      "label": "coat_rear_decorative_panels",
+      "mean_luma": 0.2412,
+      "near_black": 0.0066,
+      "rect": [
+        364,
+        1198,
+        360,
+        360
+      ],
+      "row": 3
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 14,
+      "label": "collar_front",
+      "mean_luma": 0.2667,
+      "near_black": 0.007,
+      "rect": [
+        726,
+        1198,
+        360,
+        360
+      ],
+      "row": 3
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 3,
+      "frame": null,
+      "index": 15,
+      "label": "collar_threequarter",
+      "mean_luma": 0.2592,
+      "near_black": 0.0043,
+      "rect": [
+        1088,
+        1198,
+        360,
+        360
+      ],
+      "row": 3
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 16,
+      "label": "collar_side",
+      "mean_luma": 0.2655,
+      "near_black": 0.0026,
+      "rect": [
+        2,
+        1582,
+        360,
+        360
+      ],
+      "row": 4
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 17,
+      "label": "collar_rear",
+      "mean_luma": 0.2438,
+      "near_black": 0.0034,
+      "rect": [
+        364,
+        1582,
+        360,
+        360
+      ],
+      "row": 4
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 2,
+      "frame": null,
+      "index": 18,
+      "label": "face_front",
+      "mean_luma": 0.2883,
+      "near_black": 0.0092,
+      "rect": [
+        726,
+        1582,
+        360,
+        360
+      ],
+      "row": 4
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 3,
+      "frame": null,
+      "index": 19,
+      "label": "face_threequarter",
+      "mean_luma": 0.2881,
+      "near_black": 0.0092,
+      "rect": [
+        1088,
+        1582,
+        360,
+        360
+      ],
+      "row": 4
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/v46_2_contact_sheet.png"
+}

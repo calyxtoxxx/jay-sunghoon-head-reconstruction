@@ -1,0 +1,73 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "sleeve_left_front",
+      "mean_luma": 0.233,
+      "near_black": 0.0043,
+      "rect": [
+        47,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "sleeve_left_rear",
+      "mean_luma": 0.2232,
+      "near_black": 0.0037,
+      "rect": [
+        949,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 2,
+      "label": "sleeve_right_front",
+      "mean_luma": 0.2226,
+      "near_black": 0.0053,
+      "rect": [
+        47,
+        619,
+        810,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 3,
+      "label": "sleeve_right_rear",
+      "mean_luma": 0.2105,
+      "near_black": 0.0025,
+      "rect": [
+        949,
+        619,
+        810,
+        450
+      ],
+      "row": 1
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/comparison_sleeves.png"
+}

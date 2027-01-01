@@ -1,0 +1,906 @@
+{
+  "schema": "sunghoon.v46_2.build/1",
+  "source": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_1/Sunghoon_Complete_V46_1.blend",
+  "source_sha256_before_after": "e598d36ffaa127a4ac46b91dc39cbde1bc9dc8d224c699d8ea8cb3bd5ad338c0",
+  "source_unmodified": true,
+  "master": {
+    "path": "Sunghoon_Complete_V46_2.blend",
+    "bytes": 41685915,
+    "sha256": "0dc94c1b08376ce7a0abde395cd4fa3e8e2a37925ef0ab8869b7b87a462d04af",
+    "textures_packed": true
+  },
+  "glb": {
+    "skipped": false,
+    "path": "Sunghoon_Complete_V46_2.glb",
+    "bytes": 38583264,
+    "sha256": "dfeba68073ba39519b838add42817789b10fb38371625b0ce6281e02132ea72c",
+    "mesh_scope": "all meshes except Studio floor",
+    "apply_modifiers": true,
+    "animations": false,
+    "y_up": true
+  },
+  "object_count": 83,
+  "repair_order": [
+    "sleeves",
+    "coat",
+    "collar",
+    "face"
+  ],
+  "stages": {
+    "1_sleeves": {
+      "puff_faces": 23487,
+      "new_material_slot": 2,
+      "new_material_face_count": 23487,
+      "new_material_outside_puff": 0,
+      "puff_without_new_material": 0,
+      "non_puff_material_index_mismatches": 0,
+      "hand_faces": 5029,
+      "hand_material_index_mismatches": 0,
+      "non_puff_uv_faces_reset_to_sentinel": 0,
+      "non_puff_uv_faces_changed": 0,
+      "seams_restored": true,
+      "boundary_seam_edges": 749,
+      "partition_seam_edges": 169,
+      "base_image": "Sunghoon_Sleeve_BaseColor_V46_2",
+      "orm_image": "Sunghoon_Sleeve_ORM_V46_2",
+      "uv_cache": "work/sleeve_uv/Sunghoon_Sleeve_V46_2_work.blend",
+      "uv_cache_sha256": "983864016766e86c24283208717f273fedf49a35cb580bdfb8ab277789125564",
+      "uv_cache_geometry_match": true,
+      "uv_transfer": "exact loop-wise Stage Two coordinates",
+      "pass": true
+    },
+    "2_coat": {
+      "body_material": "MAT_Sunghoon_TRELLIS2_PBR",
+      "base_color_image": "Sunghoon_BaseColor_CoatRepaired_V46_2",
+      "uv_map": "UVMap",
+      "orm_image": "Image_1",
+      "sleeve_material_still_independent": true,
+      "sleeve_base_image": "Sunghoon_Sleeve_BaseColor_V46_2",
+      "packed": true
+    },
+    "3_collar": {
+      "uv_map": "CollarUV_V46_2",
+      "material": "MAT_Sunghoon_Collar_V46_2",
+      "face_counts": {
+        "MAT_Sunghoon_Collar_V46_2": 648,
+        "Collar cream lining V32": 504
+      },
+      "cream_lining_preserved": true,
+      "base_image": "Sunghoon_Collar_BaseColor_V46_2",
+      "orm_image": "Sunghoon_Collar_ORM_V46_2",
+      "base_packed": true,
+      "orm_packed": true
+    },
+    "4_face": {
+      "verdict": "C",
+      "material": "Skin",
+      "values": {
+        "subsurface_weight": 0.2199999988079071,
+        "subsurface_radius": [
+          1.0,
+          0.23999999463558197,
+          0.11999999731779099
+        ],
+        "subsurface_scale": 0.012000000104308128,
+        "specular_ior_level": 0.2800000011920929,
+        "normal_strength": 1.0
+      },
+      "texture_bindings_changed": false,
+      "geometry_changed": false
+    }
+  },
+  "geometry_freeze": {
+    "object_count_before": 83,
+    "object_count_after": 83,
+    "all_objects_match": true,
+    "mismatched_objects": [],
+    "table": [
+      {
+        "object": "Body_TRELLIS2_Costume",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Collar_stand_V32_neckfix",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.003",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.004",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.005",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.006",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.007",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown filigree.008",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown gold band",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.003",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.004",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.005",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.006",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.007",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown pearl.008",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.003",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.004",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.005",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.006",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.007",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown point.008",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown rim",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown rim.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown rim.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.003",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.004",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.005",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.006",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.007",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Crown sapphire.008",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Eyebrow left",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Eyebrow right",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Eyelashes left",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Eyelashes right",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Eyes",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Faceted sapphire star",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Faceted sapphire star.back",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Fill",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Gold star frame",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Gums",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Key",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Rim",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Royal scepter staff",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter collar",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter collar.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter collar.002",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter collar.003",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter collar.004",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter crown socket",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter foot",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter lower scroll",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter lower scroll.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter scroll",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Scepter scroll.001",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Skin",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Socket",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Studio floor",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Sunghoon hair back cap",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Sunghoon hair front shell",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Teeth",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "Tilted crown",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "back",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "face_front",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "face_other",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "face_side",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "face_threequarter",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "front",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "neck_front",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "neck_side",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "side",
+        "match": true,
+        "changed_fields": []
+      },
+      {
+        "object": "threequarter",
+        "match": true,
+        "changed_fields": []
+      }
+    ]
+  },
+  "original_uv_freeze": {
+    "all_original_uv_layers_unchanged": true,
+    "checks": [
+      {
+        "object": "Body_TRELLIS2_Costume",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Body_TRELLIS2_Costume",
+        "uv_layer": "SleeveUV",
+        "match": true
+      },
+      {
+        "object": "Collar_stand_V32_neckfix",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.003",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.004",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.005",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.006",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.007",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown filigree.008",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.003",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.004",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.005",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.006",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.007",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown pearl.008",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.003",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.004",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.005",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.006",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.007",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown point.008",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown rim",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown rim.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown rim.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.003",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.004",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.005",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.006",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.007",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Crown sapphire.008",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Eyes",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Gums",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Royal scepter staff",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter collar",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter collar.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter collar.002",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter collar.003",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter collar.004",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter crown socket",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter foot",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter lower scroll",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter lower scroll.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter scroll",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Scepter scroll.001",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Skin",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Socket",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Studio floor",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Sunghoon hair back cap",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Sunghoon hair front shell",
+        "uv_layer": "UVMap",
+        "match": true
+      },
+      {
+        "object": "Teeth",
+        "uv_layer": "UVMap",
+        "match": true
+      }
+    ]
+  },
+  "material_assignment_report": "audit/material_assignments.json",
+  "sleeve_uv_layout": {
+    "path": "renders/uv/SleeveUV_V46_2_layout.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "left_color": "blue",
+    "right_color": "pink",
+    "darker_charts": "rear charts",
+    "source": "final master SleeveUV_V46_2 coordinates"
+  },
+  "textures": [
+    {
+      "source": "work/sleeve_recon/repaired_sleeve_textures/Sunghoon_Sleeve_BaseColor_V46_2.png",
+      "path": "textures/Sunghoon_Sleeve_BaseColor_V46_2.png",
+      "bytes": 1501188,
+      "sha256": "3c816280be0d4494cc4faffe3704048b7434944b8def225dc8ae3cfc3d0df065"
+    },
+    {
+      "source": "work/sleeve_recon/repaired_sleeve_textures/Sunghoon_Sleeve_ORM_V46_2.png",
+      "path": "textures/Sunghoon_Sleeve_ORM_V46_2.png",
+      "bytes": 560136,
+      "sha256": "9aba0a75d4df0467da3d6ecd52ef92e7c7207fcd17d9ef3f9d8ccd9e9af61514"
+    },
+    {
+      "source": "work/coat_recon/repaired_coat_textures/Sunghoon_BaseColor_CoatRepaired_V46_2.png",
+      "path": "textures/Sunghoon_BaseColor_CoatRepaired_V46_2.png",
+      "bytes": 2506844,
+      "sha256": "390de4e4403ea767bafdae28f9484195cf4c337c874b61a4950d6348f315ac3f"
+    },
+    {
+      "source": "work/collar/Sunghoon_Collar_BaseColor_V46_2.png",
+      "path": "textures/Sunghoon_Collar_BaseColor_V46_2.png",
+      "bytes": 30401,
+      "sha256": "fb9ee2cd2ef08817f155f546f87bd8fd535fc8745709f6df3821187e92e9cb24"
+    },
+    {
+      "source": "work/collar/Sunghoon_Collar_ORM_V46_2.png",
+      "path": "textures/Sunghoon_Collar_ORM_V46_2.png",
+      "bytes": 218449,
+      "sha256": "bf02525af373242003ffdb6be3409ea336d363a82d8b63a428cf74c35c930050"
+    }
+  ],
+  "evidence": {
+    "files": [
+      "audit/sleeve_regions_v46_2.json",
+      "audit/sleeve_uv_stage_report.json",
+      "audit/sleeve_texture_repair_report.json",
+      "audit/coat_regions_metadata.json",
+      "audit/coat_texture_repair_report.json",
+      "audit/collar_isolation_report.json",
+      "audit/skin_material_decision.json",
+      "audit/skin_material_receipt.json",
+      "masks/mask_COAT_FRONT_PANEL_V462.png",
+      "masks/mask_COAT_LOWER_PANEL_V462.png",
+      "masks/mask_COAT_REAR_PANEL_V462.png",
+      "masks/mask_COAT_SHOULDER_MANTLE_V462.png",
+      "masks/mask_COAT_WAIST_DECORATION_V462.png",
+      "masks/mask_gold_embroidery_V462.png",
+      "masks/sleeve_defect_mask.png",
+      "masks/sleeve_valid_fabric_shadows.png",
+      "masks/sleeve_natural_folds.png",
+      "masks/sleeve_original_pink.png",
+      "masks/sleeve_protected_details.png",
+      "renders/uv/coat_regions_atlas_overlay.png",
+      "renders/uv/coat_embroidery_protection.png",
+      "renders/uv/coat_damage_map.png",
+      "renders/uv/coat_repaired_pixels.png",
+      "renders/uv/CollarUV_V46_2_inspection.png",
+      "renders/face/comparison_skin_material_ABC.png",
+      "renders/cameras.json"
+    ]
+  },
+  "source_work_blends_copied": false,
+  "git_operations": false
+}

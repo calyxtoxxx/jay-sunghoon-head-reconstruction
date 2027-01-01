@@ -1,0 +1,274 @@
+{
+  "schema": "sunghoon.v462.sleeve_texture_recon/1",
+  "stage": "V46.2 section 5 - puff-sleeve base-colour defect analysis and island-local reconstruction",
+  "deterministic": true,
+  "node_version": "v24.24.0",
+  "external_dependencies": "none (fs/path/zlib, embedded PNG codec)",
+  "inputs": {
+    "base_color": "sleeve_uv/Sunghoon_Sleeve_BaseColor_V46_2.png",
+    "orm": "sleeve_uv/Sunghoon_Sleeve_ORM_V46_2.png",
+    "references": "sunghoon/final_fit/refs/front.jpg, back.jpg (intended pink-and-light royal satin look)"
+  },
+  "defect_classification": {
+    "note": "Warm hue alone is NOT damage: the intended design is pale-pink satin with soft magenta fold shading (see refs). Damage = saturated crimson smears with hard fragmented edges, near-black torn slivers, foreign-hue (olive/blue) projections, and pale shredded fragments adjacent to smears - all matching the broken-projection streaks visible in the V46.1 baseline sleeve renders but absent from the reference look.",
+    "thresholds": {
+      "crimsonS": 0.58,
+      "crimsonV": 0.28,
+      "tearV": 0.12,
+      "foreignHueLowMax": 315,
+      "goldLo": 25,
+      "goldHi": 70,
+      "fragS": 0.22,
+      "fragVlo": 0.15,
+      "fragVhi": 0.72,
+      "fragNearPx": 14,
+      "fragMaxArea": 2600,
+      "fragThin": 6,
+      "haloPx": 8,
+      "cleanMaxS": 0.6,
+      "smoothIters": 3,
+      "featherMix": 0.35
+    },
+    "counts": {
+      "covered_pixels": 2805737,
+      "class_clean_pink_satin": 1089087,
+      "class_soft_folds_shading": 282357,
+      "class_white_sheen_highlights": 380500,
+      "class_a_damaged_crimson_smears": 1034211,
+      "class_a_torn_dark_slivers": 1488,
+      "class_a_foreign_hue_projections": 6152,
+      "class_a_pale_fragmented_shreds": 11942,
+      "total_damage_pixels": 1053793
+    },
+    "kept_untouched": "valid shadows, natural folds, pale pink satin, white sheen, everything outside sleeve UV islands (byte-identical)"
+  },
+  "repair": {
+    "method": "damage = core (crimson smear s>=.58, near-black tears, foreign hue) + smear feather halo (s .50-.58 within 8px of core) + pale shredded fragments near damage; fill = nearest-clean BFS init, /8-pyramid harmonic (Laplace) solve upsampled, 120 alternating-direction full-res Gauss-Seidel sweeps, island-clamped to the SAME 4-connected UV-island component; 35% edge feather toward untouched neighbours; no cross-island sampling, no blur of untouched fabric, no invented patterns",
+    "repaired_pixels": 1053740,
+    "damage_pixels_without_donor": 53,
+    "per_island": [
+      {
+        "island_component": 3,
+        "stage_two_island": 2,
+        "rect_px": [
+          8,
+          210,
+          884,
+          1087
+        ],
+        "pixels": 627509,
+        "damage_pixels": 229435,
+        "clean_source_pixels": 398074,
+        "repaired_pixels": 229435,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      },
+      {
+        "island_component": 4,
+        "stage_two_island": 1,
+        "rect_px": [
+          961,
+          212,
+          1858,
+          1109
+        ],
+        "pixels": 655239,
+        "damage_pixels": 249276,
+        "clean_source_pixels": 405963,
+        "repaired_pixels": 249276,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      },
+      {
+        "island_component": 7,
+        "stage_two_island": 6,
+        "rect_px": [
+          1873,
+          312,
+          2031,
+          692
+        ],
+        "pixels": 47948,
+        "damage_pixels": 25431,
+        "clean_source_pixels": 22517,
+        "repaired_pixels": 25431,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      },
+      {
+        "island_component": 16,
+        "stage_two_island": 5,
+        "rect_px": [
+          1873,
+          707,
+          2040,
+          1109
+        ],
+        "pixels": 49397,
+        "damage_pixels": 26674,
+        "clean_source_pixels": 22723,
+        "repaired_pixels": 26674,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      },
+      {
+        "island_component": 24,
+        "stage_two_island": 3,
+        "rect_px": [
+          8,
+          1102,
+          945,
+          2040
+        ],
+        "pixels": 715357,
+        "damage_pixels": 241288,
+        "clean_source_pixels": 474069,
+        "repaired_pixels": 241288,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      },
+      {
+        "island_component": 29,
+        "stage_two_island": 4,
+        "rect_px": [
+          961,
+          1124,
+          1877,
+          2040
+        ],
+        "pixels": 683275,
+        "damage_pixels": 273403,
+        "clean_source_pixels": 409872,
+        "repaired_pixels": 273403,
+        "locality": "damage growth, BFS and harmonic solve are all clamped to the 4-connected component of this island only"
+      }
+    ]
+  },
+  "orm": {
+    "repaired": false,
+    "evidence": "ORM is spatially uniform (2,794,906 of 2,805,649 covered px share one hue/sat/value bin: h~320-330 s~.35-.5 v~.75+, i.e. constant RGB ~ (255,127,255): metallic=1, roughness~0.5, AO=1). No local defect structure exists to repair; copied unchanged to repaired_sleeve_textures/ under its spec name."
+  },
+  "protections": {
+    "geometry_frozen": true,
+    "original_uvmap_untouched": true,
+    "source_textures_never_written": true,
+    "repairs_confined_to_sleeve_uv_islands": true,
+    "clean_pixels_byte_identical": true,
+    "alpha_untouched": true,
+    "protected_classes": "no gold embroidery, gems, purple mantle, skin, lower-sleeve or background pixels exist inside the dedicated sleeve atlas; class (e) protected-details mask is empty by construction and enforced by the damage-class definition (foreign hues are damage, not protected detail, on this garment part)"
+  },
+  "validation": {
+    "total_pixels_changed": 1053283,
+    "changed_outside_sleeve_islands": 0,
+    "changed_on_clean_pixels": 0,
+    "alpha_pixels_changed": 0
+  },
+  "outputs": {
+    "repaired_base_color": "repaired_sleeve_textures/Sunghoon_Sleeve_BaseColor_V46_2.png",
+    "orm_copied_unchanged": "repaired_sleeve_textures/Sunghoon_Sleeve_ORM_V46_2.png",
+    "masks": "analysis/mask_[a-e]_*.png",
+    "classification_overlay": "analysis/overlay_classification_full.png",
+    "before_after_crops": "analysis/crop_before_after_*.png"
+  },
+  "limitations": [
+    "Crimson slivers that may be part of the real design (deep crevices between lobes) cannot be distinguished from smear pixels by colour alone; all saturated crimson inside the puff charts was treated as damage. Render review against the refs decides whether any must be rolled back.",
+    "Very fine satin weave detail inside repaired blotches is not recoverable from the 2048 atlas; repaired areas carry the local shading and satin tone of the same island instead.",
+    "The 1.63% residual UV overlap is folded-cloth self-occlusion inside charts; BFS stays inside 4-connected components, so overlap rims are only repaired when their own component provides clean donors."
+  ],
+  "render_verification": {
+    "cameras": "Replay cameras rebuilt from work/baseline_v46_1/cameras.json ad-hoc persp views (locations/85mm, looking along +Y front / -Y rear). Sensor-fit probe: re-rendering the UNREPAIRED V46.2 textures with sensor 36 AUTO reproduces the baseline renders at MAE 0.02-1.46/255 (sensor-24 vertical does not, MAE 25-36), so before_s36_* is the matched camera. All repaired renders use the same cameras, Cycles CPU 64 samples denoised, 900x900, AgX.",
+    "before_after": {
+      "left_front": "renders/side_by_side_sleeve_left_front.png (LEFT: V46.1 baseline, RIGHT: V46.2 repaired)",
+      "left_rear": "renders/side_by_side_sleeve_left_rear.png",
+      "right_front": "renders/side_by_side_sleeve_right_front.png",
+      "right_rear": "renders/side_by_side_sleeve_right_rear.png",
+      "closeup_set": "renders/side_by_side_closeup_sleeve_*.png (tighter sensor-24 framing, before vs after)",
+      "single_images": [
+        "renders/after_sleeve_left_front.png",
+        "renders/after_sleeve_right_front.png",
+        "renders/after_sleeve_left_rear.png",
+        "renders/after_sleeve_right_rear.png",
+        "renders/before_s36_sleeve_left_front.png",
+        "renders/before_s36_sleeve_right_front.png",
+        "renders/before_s36_sleeve_left_rear.png",
+        "renders/before_s36_sleeve_right_rear.png"
+      ]
+    },
+    "sleeve_diff_vs_unrepaired": {
+      "method": "per-pixel MAE and changed-pixel (>4/255 mean RGB) bounding box between before_s36_* and after_s36_* renders (only the sleeve texture differs between the two blends)",
+      "results": {
+        "sleeve_left_front": {
+          "mae": 0.49,
+          "changed_pixels": 9530,
+          "bbox": [
+            336,
+            295,
+            899,
+            483
+          ]
+        },
+        "sleeve_right_front": {
+          "mae": 0.45,
+          "changed_pixels": 8949,
+          "bbox": [
+            0,
+            295,
+            486,
+            483
+          ]
+        },
+        "sleeve_left_rear": {
+          "mae": 0.56,
+          "changed_pixels": 12810,
+          "bbox": [
+            0,
+            300,
+            552,
+            496
+          ]
+        },
+        "sleeve_right_rear": {
+          "mae": 0.57,
+          "changed_pixels": 12455,
+          "bbox": [
+            412,
+            256,
+            899,
+            493
+          ]
+        }
+      },
+      "interpretation": "all changed pixels fall inside the puff band of the frame; face, mantle, gold, hands and background are outside every bbox"
+    },
+    "hand_untouched_proof": {
+      "renders": [
+        "renders/side_by_side_hands_left.png (LEFT: unrepaired hand close-up, RIGHT: repaired)",
+        "renders/side_by_side_hands_right.png",
+        "renders/side_by_side_hand_left_before_vs_diff.png (diff overlay: red = changed pixels)"
+      ],
+      "left_hand": {
+        "mae": 1.049,
+        "max_diff": 105.7,
+        "note": "diff overlay confined to the puff sleeve and the staff gold that reflects it (indirect light change); no changed pixels on fingers, palm or nails"
+      },
+      "right_hand": {
+        "mae": 0.001,
+        "max_diff": 0.7,
+        "note": "pixel-identical (denoiser noise only)"
+      },
+      "cameras": "Stage Two verification hand views (locations/lens from work/sleeve_uv/rebuild_sleeve_uvs.py RENDER_JS), 1024x1024"
+    },
+    "visual_verdict": "After inspecting all four matched side-by-sides and both close-up sets at full resolution: the hard-edged crimson smears and torn gashes on both puffs are gone; both sleeves read as coherent pale-pink royal satin with the original fold shading preserved. The tighter close-up set shows only faint low-contrast traces of former blotch rims and a few isolated dark specks at chart edges."
+  },
+  "work_blend": "sunghoon/final_fit/complete_v46_2/work/sleeve_recon/Sunghoon_SleeveRecon_V46_2_work.blend",
+  "geometry_freeze_verification": {
+    "vertices_fnv32": "ef4d6723",
+    "loop_vertex_indices_fnv32": "89e28412",
+    "original_uvmap_fnv32": "63a56a27",
+    "vertices": 61243,
+    "polygons": 121746,
+    "uv_layers": [
+      "UVMap",
+      "SleeveUV",
+      "SleeveUV_V46_2"
+    ],
+    "active_uv": "SleeveUV_V46_2",
+    "matches_stage_two": true,
+    "note": "Recomputed on the saved deliverable blend; identical to Stage Two reported hashes. No mesh, edge-seam or UV-layer edit; only the packed sleeve base-colour image pixels were replaced."
+  }
+}

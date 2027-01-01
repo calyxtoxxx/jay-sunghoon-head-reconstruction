@@ -1,0 +1,535 @@
+{
+  "schema": "sunghoon.v462.coat_recon_report/1",
+  "stage": "V46.2 section 6.4/6.5 - coat texture damage analysis and region-restricted reconstruction",
+  "deterministic": true,
+  "node_version": "v24.24.0",
+  "external_dependencies": "none (pure Node.js built-ins: fs, path, zlib; embedded PNG codec)",
+  "inputs": {
+    "source_blend": "sunghoon/final_fit/complete_v46_1/Sunghoon_Complete_V46_1.blend",
+    "extracted_basecolor_atlas": "sunghoon/final_fit/complete_v46_1/textures/Sunghoon_BaseColor_Graded_V46_1.png",
+    "extracted_atlas_local": "extracted/Sunghoon_BaseColor_Graded_V46_1.png",
+    "coat_mask_dir": "../coat",
+    "protected_gold_mask": "mask_gold_embroidery_V462.png",
+    "reference_images": [
+      "sunghoon/final_fit/refs/front.jpg",
+      "sunghoon/final_fit/refs/back.jpg",
+      "sunghoon/final_fit/refs/closeup.jpg"
+    ]
+  },
+  "materials_inspected": {
+    "MAT_Sunghoon_TRELLIS2_PBR": {
+      "Base Color": "Sunghoon_BaseColor_Graded_V46_1.png (2048x2048 RGBA, sRGB, packed)",
+      "Metallic/Roughness": "Image_1 (2048x2048, Non-Color, packed; Separate Color: Blue -> Metallic, Green -> Roughness)",
+      "Normal": "not connected (Principled Normal default [0,0,0]); packed unused images normal 3840x2736, BaseColor 2560x1824 (skin atlas), occlusion-roughness 2560x1824"
+    },
+    "MAT_Sunghoon_Sleeve_PBR": "separate SleeveUV sleeve textures; untouched (outside coat scope)"
+  },
+  "orm_normal_assessment": {
+    "basecolor_repaired": true,
+    "orm_repaired": false,
+    "normal_repaired": false,
+    "notes": "Image_1 (ORM) is intact as packed and has no local inpainting damage; inside coat masks Blue (metallic) is >=208 on ~99.7% of pixels (mean ~254, i.e. metallic=1 on cloth and gold alike) and Green (roughness) averages ~164 (roughness ~0.64). This is a global source-PBR characteristic, not a local damage pattern, so it was deliberately not re-authored here. Normal is not wired in the material and has no coat-damage evidence; left untouched."
+  },
+  "reference_guided_palette": {
+    "waist_belt": {
+      "source": "sunghoon/final_fit/refs/front.jpg",
+      "crop": [
+        520,
+        1080,
+        480,
+        260
+      ],
+      "sampled_median_hsv": [
+        294,
+        0.44,
+        0.26
+      ],
+      "sampled_median_rgb": [
+        64,
+        37,
+        67
+      ],
+      "target_h": 296,
+      "target_s": 0.48,
+      "value_scale": 0.72,
+      "v_min": 0.08,
+      "v_max": 0.5
+    },
+    "mantle_reference_observation": "Concept references show purple damask mantle and purple belt with gold trim; existing atlas purple pixels were used as the local mantle palette, not overwritten from the reference."
+  },
+  "protections": {
+    "geometry_frozen": true,
+    "original_uvmap_untouched": true,
+    "source_blend_never_written": true,
+    "never_modify_gold_embroidery_mask": true,
+    "never_propagate_across_uv_islands": true,
+    "never_propagate_outside_coat_union": true,
+    "ornament_safe_classes_untouched": [
+      "goldish (h 28-65, s>0.2, v>0.25 non-protected)",
+      "blue gem pixels",
+      "green trim/belt pixels"
+    ],
+    "non_gold_outside_anomaly_classes_untouched": true
+  },
+  "method_summary": [
+    "Per-region UV mask -> 4-connected UV islands; masks made disjoint by claiming the single mantle/rear overlap pixel to mantle.",
+    "Per-pixel HSV classification separates target fabric from contamination classes, protected gold, and ornament-safe gold-like/gem/green pixels.",
+    "Anomaly pixels (e.g. magenta/orange/pink in mantle; orange/pink/purple in magenta panels) are repaired only from target-fabric source pixels in the same UV island and same non-gold connected component via deterministic multi-source BFS (4-neighbour).",
+    "Repaired colour = source hue+sat with value 0.5*original + 0.5*source, clamped 0.05..0.9, preserving local shading while removing wrong hue/chroma contamination.",
+    "Waist belt after anomaly propagation: non-protected magenta/pink fabric remapped to reference-sampled belt purple (H296 S0.48, V=clamp(0.72*original V, 0.08, 0.50)). Gold mask, gold-like trim, gem blue and green trim are untouched.",
+    "No generative fill, no symbol drawing, no global blur, no uniform coat repaint, no cross-island cloning."
+  ],
+  "summary": {
+    "coat_union_pixels": 124340,
+    "protected_gold_pixels": 20405,
+    "total_repaired_pixels": 17716,
+    "total_anomaly_candidates": 12760,
+    "total_unrepaired_anomaly_pixels": 281,
+    "regions_touched": [
+      "COAT_SHOULDER_MANTLE_V462",
+      "COAT_FRONT_PANEL_V462",
+      "COAT_REAR_PANEL_V462",
+      "COAT_LOWER_PANEL_V462",
+      "COAT_WAIST_DECORATION_V462"
+    ],
+    "regions_with_no_change": []
+  },
+  "per_region": {
+    "COAT_SHOULDER_MANTLE_V462": {
+      "group": "COAT_SHOULDER_MANTLE_V462",
+      "label": "Shoulder mantle (front + rear cape)",
+      "method": "hsv-island-propagation",
+      "mask_pixels": 32706,
+      "islands": 57,
+      "islands_with_anomaly": 31,
+      "islands_touched": 15,
+      "target_fabric": "purple",
+      "source_pixels": 15732,
+      "anomaly_pixels": 11781,
+      "propagation_repaired_pixels": 11547,
+      "palette_remap_pixels": 0,
+      "palette_remap_new_pixels": 0,
+      "total_repaired_pixels": 11547,
+      "unrepaired_pixels": 234,
+      "unrepaired_components": 26,
+      "protected_gold_pixels": 5069,
+      "protected_gold_in_group_pixels": 5069,
+      "mask_pixels_effective": 32706,
+      "anomaly_pixels_by_class": {
+        "magenta": 10614,
+        "orange": 540,
+        "pink": 532,
+        "other": 88,
+        "gray": 7
+      }
+    },
+    "COAT_FRONT_PANEL_V462": {
+      "group": "COAT_FRONT_PANEL_V462",
+      "label": "Front bodice panel",
+      "method": "hsv-island-propagation",
+      "mask_pixels": 14797,
+      "islands": 37,
+      "islands_with_anomaly": 6,
+      "islands_touched": 6,
+      "target_fabric": "magenta",
+      "source_pixels": 12536,
+      "anomaly_pixels": 29,
+      "propagation_repaired_pixels": 29,
+      "palette_remap_pixels": 0,
+      "palette_remap_new_pixels": 0,
+      "total_repaired_pixels": 29,
+      "unrepaired_pixels": 0,
+      "unrepaired_components": 0,
+      "protected_gold_pixels": 2173,
+      "protected_gold_in_group_pixels": 2173,
+      "mask_pixels_effective": 14797,
+      "anomaly_pixels_by_class": {
+        "orange": 16,
+        "purple": 4,
+        "pink": 7,
+        "other": 2
+      }
+    },
+    "COAT_REAR_PANEL_V462": {
+      "group": "COAT_REAR_PANEL_V462",
+      "label": "Rear bodice panel",
+      "method": "hsv-island-propagation",
+      "mask_pixels": 14466,
+      "islands": 29,
+      "islands_with_anomaly": 6,
+      "islands_touched": 6,
+      "target_fabric": "magenta",
+      "source_pixels": 13350,
+      "anomaly_pixels": 292,
+      "propagation_repaired_pixels": 292,
+      "palette_remap_pixels": 0,
+      "palette_remap_new_pixels": 0,
+      "total_repaired_pixels": 292,
+      "unrepaired_pixels": 0,
+      "unrepaired_components": 0,
+      "protected_gold_pixels": 798,
+      "protected_gold_in_group_pixels": 799,
+      "mask_pixels_effective": 14465,
+      "anomaly_pixels_by_class": {
+        "pink": 177,
+        "other": 5,
+        "orange": 18,
+        "purple": 92
+      }
+    },
+    "COAT_LOWER_PANEL_V462": {
+      "group": "COAT_LOWER_PANEL_V462",
+      "label": "Lower skirt panels (front + rear)",
+      "method": "hsv-island-propagation",
+      "mask_pixels": 51434,
+      "islands": 208,
+      "islands_with_anomaly": 10,
+      "islands_touched": 8,
+      "target_fabric": "magenta",
+      "source_pixels": 43024,
+      "anomaly_pixels": 114,
+      "propagation_repaired_pixels": 108,
+      "palette_remap_pixels": 0,
+      "palette_remap_new_pixels": 0,
+      "total_repaired_pixels": 108,
+      "unrepaired_pixels": 6,
+      "unrepaired_components": 4,
+      "protected_gold_pixels": 8290,
+      "protected_gold_in_group_pixels": 8290,
+      "mask_pixels_effective": 51434,
+      "anomaly_pixels_by_class": {
+        "purple": 92,
+        "pink": 20,
+        "orange": 2
+      }
+    },
+    "COAT_WAIST_DECORATION_V462": {
+      "group": "COAT_WAIST_DECORATION_V462",
+      "label": "Waist belt band + buckle housing",
+      "method": "hsv-island-propagation+reference-palette-remap",
+      "mask_pixels": 10938,
+      "islands": 78,
+      "islands_with_anomaly": 24,
+      "islands_touched": 48,
+      "target_fabric": "magenta",
+      "source_pixels": 5219,
+      "anomaly_pixels": 544,
+      "propagation_repaired_pixels": 499,
+      "palette_remap_pixels": 5734,
+      "palette_remap_new_pixels": 5241,
+      "total_repaired_pixels": 5740,
+      "unrepaired_pixels": 41,
+      "unrepaired_components": 13,
+      "protected_gold_pixels": 4075,
+      "protected_gold_in_group_pixels": 4075,
+      "mask_pixels_effective": 10938,
+      "anomaly_pixels_by_class": {
+        "other": 145,
+        "orange": 105,
+        "gray": 27,
+        "dark": 267
+      }
+    }
+  },
+  "validation": {
+    "atlas_size": [
+      2048,
+      2048
+    ],
+    "atlas_channels": 4,
+    "protected_gold_pixels_total": 20405,
+    "protected_gold_pixels_changed": 0,
+    "protected_gold_pixels_changed_in_union": 0,
+    "modified_pixels_inside_protected_gold": 0,
+    "modified_pixels_outside_coat_union": 0,
+    "modified_pixels_outside_owned_region_mask": 0,
+    "alpha_pixels_changed": 0,
+    "total_pixels_changed": 17716,
+    "coat_union_pixels": 124340,
+    "coverage_of_coat_union": 0.14248,
+    "masks_overlap_pixels": 1,
+    "non_modified_pixels_byte_identical": true
+  },
+  "outputs": {
+    "repaired_basecolor_atlas": "repaired_coat_textures/Sunghoon_BaseColor_CoatRepaired_V46_2.png",
+    "damage_maps": "analysis/damage_map_<REGION>.png",
+    "repair_overlays": "analysis/repair_overlay_<REGION>.png",
+    "combined_damage_map": "analysis/damage_map_all_regions.png",
+    "repaired_pixels_by_region": "analysis/repaired_pixels_by_region.png",
+    "repaired_basecolor_atlas_sha256": "390de4e4403ea767bafdae28f9484195cf4c337c874b61a4950d6348f315ac3f",
+    "repaired_basecolor_atlas_bytes": 2506844
+  },
+  "honest_limitations": [
+    "Gold embroidery mask (20,405 px including 1-px dilation) is hard-protected. Smudged/fragmented gold ornament shapes inside it cannot be redrawn or sharpened under the task rules; no new symbols were invented.",
+    "The source atlas is a sparse, fragmented UV atlas: coat pixels occupy only 124,340 px (2.96%) across 326 disconnected UV islands. There is no continuous high-resolution fabric swatch to recover damask/weave detail or ornamental linework. Natural shading is preserved, but fine brocade/damask patterns seen in concept references are absent from the source and were not fabricated.",
+    "Anomalous pixels whose same-island, same non-gold fabric component contains no clean target-fabric source are left byte-identical (reported as unrepaired_pixels/components).",
+    "Front bodice, rear bodice and lower panels contain almost only magenta fabric outside protected gold; only small orange/pink/purple contamination patches are recoverable. Their smudged gold ornamentation is inside the protected mask and remains as in V46.1.",
+    "Waist belt gold work and green trim are protected/kept; only non-protected magenta/pink belt fabric is remapped to the reference purple. Belt ornament detail is not recoverable.",
+    "ORM/normal were not re-authored; cloth remains metallic=1 because Image_1 is that way in the source material.",
+    "Geometry, UVMap, mesh holes/UV seams and lighting were not touched; black pinholes/seam artifacts visible in renders are not texture defects addressed here."
+  ],
+  "scratch_blend": {
+    "path": "Sunghoon_Coat_V46_2_work.blend",
+    "sha256": "42c0239a728b7eb51722be26c933b664a6fed35b8573b0c160173a72c0805b47",
+    "bytes": 64807231,
+    "source_blend_never_written": true,
+    "material": "MAT_Sunghoon_TRELLIS2_PBR",
+    "wired_basecolor_image": "Sunghoon_BaseColor_CoatRepaired_V46_2.png",
+    "packed": true,
+    "packed_bytes": 2506844,
+    "colorspace": "sRGB",
+    "orm_node": "Image_1 (unchanged, packed)",
+    "sleeve_material": "MAT_Sunghoon_Sleeve_PBR unchanged",
+    "verification": {
+      "object_count": 83,
+      "body_object": "Body_TRELLIS2_Costume",
+      "verts": 61243,
+      "polys": 121746,
+      "uv_layers": [
+        "UVMap",
+        "SleeveUV"
+      ],
+      "source_geometry_fingerprint": {
+        "vertex_hash": "81f4332d",
+        "uv_hash": "67dbb3e9"
+      },
+      "scratch_geometry_fingerprint": {
+        "vertex_hash": "81f4332d",
+        "uv_hash": "67dbb3e9"
+      },
+      "geometry_and_uvmap_identical_to_source": true,
+      "verification_method": "Reopened scratch blend and source V46.1 blend in baku session v462-coat-recon; FNV-style quantized hash of all vertex coordinates and all UVMap coordinates; source never saved."
+    }
+  },
+  "renders": {
+    "cameras": "cameras.json",
+    "baseline_directory": "../baseline_v46_1 (provided V46.1 renders)",
+    "baseline_note": "Provided baseline_v46_1/coat_front_embroidery.png, coat_front_chest.png, coat_lower.png and coat_rear_embroidery.png were reused by the baseline stage from an earlier V46.1 audit state; they differ from the current V46.1 blend in non-coat areas (notably hand/cuff textures) and include V46.0->V46.1 differences. Only coat_rear_mantle.png was freshly rendered from the current V46.1 blend. Primary before/after files use the provided baseline as requested; isolated before/after files use a re-render of the current V46.1 extracted atlas with identical cameras/settings so that only this stage's texture edits differ.",
+    "rerender_v46_1_original_atlas": "renders/rerender_v46_1_original_atlas/<file>",
+    "final_v46_2": "renders/final_v46_2/<file>",
+    "primary_before_after": {
+      "baseline": "provided baseline_v46_1 (some views reused from an earlier V46.1 audit state)",
+      "contact_sheet": "renders/before_after_contact_sheet.png",
+      "metrics": [
+        {
+          "view": "coat_chest_embroidery",
+          "label": "Chest embroidery",
+          "baseline": "../baseline_v46_1/coat_front_embroidery.png",
+          "after": "renders/final_v46_2/coat_front_embroidery.png",
+          "side_by_side": "renders/before_after_coat_chest_embroidery.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 6.949,
+          "pixels_rgb_sum_gt12": 92837,
+          "pixels_rgb_sum_gt30": 63494,
+          "fraction_pixels_gt12": 0.11461,
+          "changed_bbox_gt12": [
+            0,
+            1,
+            874,
+            899
+          ]
+        },
+        {
+          "view": "coat_front_mantle",
+          "label": "Front mantle",
+          "baseline": "../baseline_v46_1/coat_front_chest.png",
+          "after": "renders/final_v46_2/coat_front_chest.png",
+          "side_by_side": "renders/before_after_coat_front_mantle.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 3.249,
+          "pixels_rgb_sum_gt12": 37376,
+          "pixels_rgb_sum_gt30": 25874,
+          "fraction_pixels_gt12": 0.04614,
+          "changed_bbox_gt12": [
+            170,
+            47,
+            683,
+            775
+          ]
+        },
+        {
+          "view": "coat_front_lower_panels",
+          "label": "Front lower panels",
+          "baseline": "../baseline_v46_1/coat_lower.png",
+          "after": "renders/final_v46_2/coat_lower.png",
+          "side_by_side": "renders/before_after_coat_front_lower_panels.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 1.662,
+          "pixels_rgb_sum_gt12": 19888,
+          "pixels_rgb_sum_gt30": 13357,
+          "fraction_pixels_gt12": 0.02455,
+          "changed_bbox_gt12": [
+            240,
+            43,
+            621,
+            791
+          ]
+        },
+        {
+          "view": "coat_rear_mantle",
+          "label": "Rear mantle",
+          "baseline": "../baseline_v46_1/coat_rear_mantle.png",
+          "after": "renders/final_v46_2/coat_rear_mantle.png",
+          "side_by_side": "renders/before_after_coat_rear_mantle.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 1.138,
+          "pixels_rgb_sum_gt12": 17149,
+          "pixels_rgb_sum_gt30": 11329,
+          "fraction_pixels_gt12": 0.02117,
+          "changed_bbox_gt12": [
+            292,
+            211,
+            606,
+            701
+          ]
+        },
+        {
+          "view": "coat_rear_decorative_panels",
+          "label": "Rear decorative panels",
+          "baseline": "../baseline_v46_1/coat_rear_embroidery.png",
+          "after": "renders/final_v46_2/coat_rear_embroidery.png",
+          "side_by_side": "renders/before_after_coat_rear_decorative_panels.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 4.627,
+          "pixels_rgb_sum_gt12": 51348,
+          "pixels_rgb_sum_gt30": 35827,
+          "fraction_pixels_gt12": 0.06339,
+          "changed_bbox_gt12": [
+            152,
+            46,
+            792,
+            877
+          ]
+        }
+      ]
+    },
+    "isolated_before_after": {
+      "baseline": "rerender_v46_1_original_atlas (current V46.1 blend, extracted original atlas, same cameras/settings)",
+      "contact_sheet": "renders/before_after_isolated_contact_sheet.png",
+      "metrics": [
+        {
+          "view": "coat_chest_embroidery",
+          "label": "Chest embroidery",
+          "baseline": "renders/rerender_v46_1_original_atlas/coat_front_embroidery.png",
+          "after": "renders/final_v46_2/coat_front_embroidery.png",
+          "side_by_side": "renders/before_after_isolated_coat_chest_embroidery.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 1.818,
+          "pixels_rgb_sum_gt12": 35467,
+          "pixels_rgb_sum_gt30": 17778,
+          "fraction_pixels_gt12": 0.04379,
+          "changed_bbox_gt12": [
+            25,
+            21,
+            728,
+            868
+          ]
+        },
+        {
+          "view": "coat_front_mantle",
+          "label": "Front mantle",
+          "baseline": "renders/rerender_v46_1_original_atlas/coat_front_chest.png",
+          "after": "renders/final_v46_2/coat_front_chest.png",
+          "side_by_side": "renders/before_after_isolated_coat_front_mantle.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 0.557,
+          "pixels_rgb_sum_gt12": 10816,
+          "pixels_rgb_sum_gt30": 5273,
+          "fraction_pixels_gt12": 0.01335,
+          "changed_bbox_gt12": [
+            196,
+            194,
+            604,
+            655
+          ]
+        },
+        {
+          "view": "coat_front_lower_panels",
+          "label": "Front lower panels",
+          "baseline": "renders/rerender_v46_1_original_atlas/coat_lower.png",
+          "after": "renders/final_v46_2/coat_lower.png",
+          "side_by_side": "renders/before_after_isolated_coat_front_lower_panels.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 0.287,
+          "pixels_rgb_sum_gt12": 5565,
+          "pixels_rgb_sum_gt30": 2639,
+          "fraction_pixels_gt12": 0.00687,
+          "changed_bbox_gt12": [
+            348,
+            43,
+            561,
+            355
+          ]
+        },
+        {
+          "view": "coat_rear_mantle",
+          "label": "Rear mantle",
+          "baseline": "renders/rerender_v46_1_original_atlas/coat_rear_mantle.png",
+          "after": "renders/final_v46_2/coat_rear_mantle.png",
+          "side_by_side": "renders/before_after_isolated_coat_rear_mantle.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 1.138,
+          "pixels_rgb_sum_gt12": 17150,
+          "pixels_rgb_sum_gt30": 11329,
+          "fraction_pixels_gt12": 0.02117,
+          "changed_bbox_gt12": [
+            292,
+            211,
+            606,
+            701
+          ]
+        },
+        {
+          "view": "coat_rear_decorative_panels",
+          "label": "Rear decorative panels",
+          "baseline": "renders/rerender_v46_1_original_atlas/coat_rear_embroidery.png",
+          "after": "renders/final_v46_2/coat_rear_embroidery.png",
+          "side_by_side": "renders/before_after_isolated_coat_rear_decorative_panels.png",
+          "size": [
+            900,
+            900
+          ],
+          "mean_abs_rgb_sum": 1.78,
+          "pixels_rgb_sum_gt12": 26709,
+          "pixels_rgb_sum_gt30": 17774,
+          "fraction_pixels_gt12": 0.03297,
+          "changed_bbox_gt12": [
+            253,
+            180,
+            646,
+            795
+          ]
+        }
+      ]
+    },
+    "side_by_side_note": "All side-by-side images: left = before, right = after."
+  },
+  "outputs_note": "Only files under work/coat_recon/ were created/written; source blend, source textures, masks and other stages were read-only."
+}

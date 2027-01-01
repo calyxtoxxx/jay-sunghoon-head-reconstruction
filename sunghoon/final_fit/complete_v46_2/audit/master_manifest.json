@@ -1,0 +1,1235 @@
+{
+  "master": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\Sunghoon_Complete_V46_2.blend",
+  "objects": {
+    "Body_TRELLIS2_Costume": {
+      "vertex_count": 61243,
+      "polygon_count": 121746,
+      "triangle_count": 121746,
+      "world_bounds_min": [
+        -0.34284934401512146,
+        -0.3295799195766449,
+        0.0
+      ],
+      "world_bounds_max": [
+        0.3291679322719574,
+        0.1849886029958725,
+        1.429947853088379
+      ],
+      "material_counts": {
+        "MAT_Sunghoon_Sleeve_PBR": 16696,
+        "MAT_Sunghoon_PuffSleeve_V46_2": 23487,
+        "MAT_Sunghoon_TRELLIS2_PBR": 81563
+      },
+      "triangle_corner_signature_sha256": "4e6b36fbf6adb31bfd7c47708407ab7e1f97253501075578dd1ab7305a955dce"
+    },
+    "Eyebrow left": {
+      "vertex_count": 18684,
+      "polygon_count": 31140,
+      "triangle_count": 31140,
+      "world_bounds_min": [
+        0.005705552641302347,
+        -0.08832551632076502,
+        1.599860668182373
+      ],
+      "world_bounds_max": [
+        0.05768962204456329,
+        -0.0632372135296464,
+        1.6179112195968628
+      ],
+      "material_counts": {
+        "Facial hair": 31140
+      }
+    },
+    "Eyebrow right": {
+      "vertex_count": 15696,
+      "polygon_count": 26160,
+      "triangle_count": 26160,
+      "world_bounds_min": [
+        -0.05592966079711914,
+        -0.08775094989687204,
+        1.6039986610412598
+      ],
+      "world_bounds_max": [
+        -0.00833930168300867,
+        -0.06674507353454828,
+        1.6172477006912231
+      ],
+      "material_counts": {
+        "Facial hair": 26160
+      }
+    },
+    "Eyelashes left": {
+      "vertex_count": 3717,
+      "polygon_count": 6372,
+      "triangle_count": 6372,
+      "world_bounds_min": [
+        0.018790461122989655,
+        -0.0837636599317193,
+        1.582241415977478
+      ],
+      "world_bounds_max": [
+        0.046568430960178375,
+        -0.0700944671407342,
+        1.5985419750213623
+      ],
+      "material_counts": {
+        "Facial hair": 6372
+      }
+    },
+    "Eyelashes right": {
+      "vertex_count": 3717,
+      "polygon_count": 6372,
+      "triangle_count": 6372,
+      "world_bounds_min": [
+        -0.046730466187000275,
+        -0.0827793488278985,
+        1.5824534893035889
+      ],
+      "world_bounds_max": [
+        -0.019680121913552284,
+        -0.06916236970573664,
+        1.5987701416015625
+      ],
+      "material_counts": {
+        "Facial hair": 6372
+      }
+    },
+    "Eyes": {
+      "vertex_count": 3140,
+      "polygon_count": 6264,
+      "triangle_count": 6264,
+      "world_bounds_min": [
+        -0.04427376389503479,
+        -0.07862161193042994,
+        1.5763612985610962
+      ],
+      "world_bounds_max": [
+        0.043952181935310364,
+        -0.046264526434242725,
+        1.6060105562210083
+      ],
+      "material_counts": {
+        "Eyes": 6264
+      }
+    },
+    "Gums": {
+      "vertex_count": 2977,
+      "polygon_count": 5808,
+      "triangle_count": 5808,
+      "world_bounds_min": [
+        -0.03318769112229347,
+        -0.08779921475797892,
+        1.5016812086105347
+      ],
+      "world_bounds_max": [
+        0.033262379467487335,
+        0.004682065919041634,
+        1.5477386713027954
+      ],
+      "material_counts": {
+        "Gums": 5808
+      }
+    },
+    "Skin": {
+      "vertex_count": 37280,
+      "polygon_count": 73840,
+      "triangle_count": 73840,
+      "world_bounds_min": [
+        -0.0910780131816864,
+        -0.10612135473638773,
+        1.338975191116333
+      ],
+      "world_bounds_max": [
+        0.09270354360342026,
+        0.042583866976201534,
+        1.6704773902893066
+      ],
+      "material_counts": {
+        "Skin": 73840
+      },
+      "triangle_corner_signature_sha256": "65b9ee279ca5a7bb7686d172349ef7477f1151eaa426b5c54a7881c9b7554441"
+    },
+    "Socket": {
+      "vertex_count": 3130,
+      "polygon_count": 5938,
+      "triangle_count": 5938,
+      "world_bounds_min": [
+        -0.043471451848745346,
+        -0.08816828671842813,
+        1.5001018047332764
+      ],
+      "world_bounds_max": [
+        0.04322867467999458,
+        0.006011480465531349,
+        1.60495924949646
+      ],
+      "material_counts": {
+        "Socket": 5938
+      }
+    },
+    "Sunghoon hair back cap": {
+      "vertex_count": 3977,
+      "polygon_count": 7680,
+      "triangle_count": 7680,
+      "world_bounds_min": [
+        -0.09584270417690277,
+        -0.04209333751350641,
+        1.464512586593628
+      ],
+      "world_bounds_max": [
+        0.09584270417690277,
+        0.10649999883025885,
+        1.7240999937057495
+      ],
+      "material_counts": {
+        "Sunghoon hair flow atlas": 7680
+      }
+    },
+    "Sunghoon hair front shell": {
+      "vertex_count": 4851,
+      "polygon_count": 9424,
+      "triangle_count": 9424,
+      "world_bounds_min": [
+        -0.09681999683380127,
+        -0.09180967602878809,
+        1.554900050163269
+      ],
+      "world_bounds_max": [
+        0.09086161106824875,
+        0.018139999359846115,
+        1.7240999937057495
+      ],
+      "material_counts": {
+        "Sunghoon hair reference front": 9424
+      }
+    },
+    "Teeth": {
+      "vertex_count": 4412,
+      "polygon_count": 8696,
+      "triangle_count": 8696,
+      "world_bounds_min": [
+        -0.030664484947919846,
+        -0.08785362634807825,
+        1.498328447341919
+      ],
+      "world_bounds_max": [
+        0.030669473111629486,
+        -0.034557768143713474,
+        1.5482916831970215
+      ],
+      "material_counts": {
+        "Teeth": 8696
+      }
+    },
+    "Crown sapphire.008": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.053921723467321214,
+        -0.05228387888289358,
+        1.6975836593271296
+      ],
+      "world_bounds_max": [
+        0.07502641370712698,
+        -0.03636591557644938,
+        1.726973549687763
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.007": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.0007031575860689272,
+        -0.07787898506737614,
+        1.6889451581598323
+      ],
+      "world_bounds_max": [
+        0.021807847825874693,
+        -0.061961021760931954,
+        1.7183350485204656
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.006": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.060235264050750914,
+        -0.06898989479757214,
+        1.6827559310556452
+      ],
+      "world_bounds_max": [
+        -0.039130573810945146,
+        -0.053071931491127954,
+        1.7121458214162786
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.005": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.10037976344206828,
+        -0.02977592076874639,
+        1.6819121677042048
+      ],
+      "world_bounds_max": [
+        -0.07927507320226251,
+        -0.013857957462302194,
+        1.7113020580648381
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.004": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.10100407739260692,
+        0.02663533810757731,
+        1.6873079377771418
+      ],
+      "world_bounds_max": [
+        -0.07989938715280115,
+        0.042553301414021506,
+        1.7166978281377752
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.003": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.06172755201437968,
+        0.06584931586169337,
+        1.6956534225107234
+      ],
+      "world_bounds_max": [
+        -0.040622861774573915,
+        0.08176727916813756,
+        1.7250433128713567
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.002": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.0009858890352537047,
+        0.07473840985678767,
+        1.7035431701303523
+      ],
+      "world_bounds_max": [
+        0.02011880120455206,
+        0.09065637316323186,
+        1.7329330604909856
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire.001": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.05279921154400807,
+        0.049143299947014794,
+        1.7072852689386409
+      ],
+      "world_bounds_max": [
+        0.07390390178381384,
+        0.06506126325345898,
+        1.7366751592992742
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown sapphire": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.07446110407731038,
+        0.0010402356483850336,
+        1.7051290113092463
+      ],
+      "world_bounds_max": [
+        0.09556579431711615,
+        0.01695819895482923,
+        1.7345189016698797
+      ],
+      "material_counts": {
+        "Sapphire": 720
+      }
+    },
+    "Crown rim.002": {
+      "vertex_count": 4608,
+      "polygon_count": 4608,
+      "triangle_count": 9216,
+      "world_bounds_min": [
+        -0.09944705295877254,
+        -0.06955501149178167,
+        1.7005122692866974
+      ],
+      "world_bounds_max": [
+        0.08744519599112742,
+        0.08638040775281774,
+        1.7303376673804325
+      ],
+      "material_counts": {
+        "Antique gold": 9216
+      }
+    },
+    "Crown rim.001": {
+      "vertex_count": 4608,
+      "polygon_count": 4608,
+      "triangle_count": 9216,
+      "world_bounds_min": [
+        -0.09704668169189665,
+        -0.06754409104616822,
+        1.6797664668834462
+      ],
+      "world_bounds_max": [
+        0.08984556725800331,
+        0.0883913281984312,
+        1.7095918649771813
+      ],
+      "material_counts": {
+        "Antique gold": 9216
+      }
+    },
+    "Crown rim": {
+      "vertex_count": 4608,
+      "polygon_count": 4608,
+      "triangle_count": 9216,
+      "world_bounds_min": [
+        -0.09584649599728572,
+        -0.066538630764836,
+        1.6693935648767775
+      ],
+      "world_bounds_max": [
+        0.09104575295688953,
+        0.08939678847976341,
+        1.6992189633730341
+      ],
+      "material_counts": {
+        "Antique gold": 9216
+      }
+    },
+    "Crown point.008": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.050795669255858704,
+        -0.045421252247467736,
+        1.704006277169279
+      ],
+      "world_bounds_max": [
+        0.0674676456095914,
+        -0.03242040892745861,
+        1.7563716721714764
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.007": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.00388821529702342,
+        -0.07029231728757201,
+        1.6951963236511005
+      ],
+      "world_bounds_max": [
+        0.014497164140804625,
+        -0.05650094791194721,
+        1.7284701748851345
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.006": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.0564662689437376,
+        -0.06273433003178072,
+        1.689744659726414
+      ],
+      "world_bounds_max": [
+        -0.04315170930359474,
+        -0.04781179056977922,
+        1.7419670702263756
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.005": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.09593410881391892,
+        -0.02134915707574367,
+        1.688371325162005
+      ],
+      "world_bounds_max": [
+        -0.08090431657316499,
+        -0.010973077085592225,
+        1.721884961651613
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.004": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.09810690945021283,
+        0.025108072850835217,
+        1.6935168432490295
+      ],
+      "world_bounds_max": [
+        -0.0812270357383843,
+        0.03714668515927799,
+        1.7461335816427972
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.003": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.05630077383811988,
+        0.06342359918422652,
+        1.701189914033804
+      ],
+      "world_bounds_max": [
+        -0.044607883721113406,
+        0.07798392883548647,
+        1.7344816893957744
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.002": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        7.10301739221958e-05,
+        0.0696688592030889,
+        1.7095244400323826
+      ],
+      "world_bounds_max": [
+        0.012979843662987295,
+        0.08591911480003456,
+        1.7614185131329392
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point.001": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.05231413876141923,
+        0.04821582138227781,
+        1.7126792740409018
+      ],
+      "world_bounds_max": [
+        0.0674893981986793,
+        0.06063930629022618,
+        1.7453739323357276
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown point": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.0702600259434555,
+        0.0014128856368229026,
+        1.7108890371270224
+      ],
+      "world_bounds_max": [
+        0.08796915351351847,
+        0.013234013372784653,
+        1.7630445447142788
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown pearl.008": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.04653268840667781,
+        -0.046757719573640166,
+        1.7474400049071905
+      ],
+      "world_bounds_max": [
+        0.06134363476658983,
+        -0.03196474410525507,
+        1.762283420035385
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.007": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.00012803941461267832,
+        -0.06837808629598552,
+        1.7196110730987189
+      ],
+      "world_bounds_max": [
+        0.014682906945299338,
+        -0.053585110827600424,
+        1.7344544882269133
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.006": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.05849173504355374,
+        -0.06212725406613284,
+        1.733798528276026
+      ],
+      "world_bounds_max": [
+        -0.043680788683641725,
+        -0.04733427859774775,
+        1.7486419434042204
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.005": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.09312432843687954,
+        -0.024123265502118407,
+        1.713140750489771
+      ],
+      "world_bounds_max": [
+        -0.07831338207696753,
+        -0.009330290033733313,
+        1.7279841656179655
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.004": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.09594590056183758,
+        0.02104459600422448,
+        1.7375269180160162
+      ],
+      "world_bounds_max": [
+        -0.08113495420192557,
+        0.035837571472609575,
+        1.7523703331442106
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.003": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.05751113060357991,
+        0.059048586430884065,
+        1.7253232246261236
+      ],
+      "world_bounds_max": [
+        -0.042700184243667894,
+        0.07384156189926916,
+        1.740166639754318
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.002": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        -0.003929157997099785,
+        0.06529941493544644,
+        1.7524632459502814
+      ],
+      "world_bounds_max": [
+        0.010881788362812232,
+        0.08009239040383154,
+        1.7673066610784758
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl.001": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.047853486356707185,
+        0.04367904821310109,
+        1.7360245233398077
+      ],
+      "world_bounds_max": [
+        0.0626644327166192,
+        0.058472023681486185,
+        1.7508679384680021
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown pearl": {
+      "vertex_count": 362,
+      "polygon_count": 384,
+      "triangle_count": 720,
+      "world_bounds_min": [
+        0.06548206668850956,
+        -0.0025029006424182043,
+        1.7539222484450934
+      ],
+      "world_bounds_max": [
+        0.08029301304842157,
+        0.01229007482596689,
+        1.7687656635732878
+      ],
+      "material_counts": {
+        "Pearls": 720
+      }
+    },
+    "Crown gold band": {
+      "vertex_count": 192,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.09631519749423734,
+        -0.066422385511404,
+        1.6716408445391933
+      ],
+      "world_bounds_max": [
+        0.0879138975430358,
+        0.08626416251889424,
+        1.7280903877180167
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.008": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.06334928285482333,
+        -0.040297013241299764,
+        1.7041040450194194
+      ],
+      "world_bounds_max": [
+        0.08821239991895334,
+        0.011243400569400347,
+        1.752210955129748
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.007": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.010338172592580894,
+        -0.06912625478402454,
+        1.6952907207395342
+      ],
+      "world_bounds_max": [
+        0.06706076239244585,
+        -0.036632632544529975,
+        1.74322069912815
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.006": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.050778033618582255,
+        -0.07499784252664904,
+        1.6889808272534181
+      ],
+      "world_bounds_max": [
+        0.0135737072765479,
+        -0.05308137593779813,
+        1.7347397141103673
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.005": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.09181655565616967,
+        -0.0570501494839941,
+        1.688058059610062
+      ],
+      "world_bounds_max": [
+        -0.047167781170486076,
+        -0.014077062744074442,
+        1.7307564808344553
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.004": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.10766646497553889,
+        -0.017807540822071713,
+        1.688171797682588
+      ],
+      "world_bounds_max": [
+        -0.08701606811939257,
+        0.03710880604072496,
+        1.7330605710813387
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.003": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.09261908540044891,
+        0.03337684541708931,
+        1.693296839878179
+      ],
+      "world_bounds_max": [
+        -0.04859782509815941,
+        0.07652059478310028,
+        1.7406551411014104
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.002": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.05221995852492255,
+        0.07257964982972016,
+        1.701609064506316
+      ],
+      "world_bounds_max": [
+        0.011918006964680955,
+        0.08718948124284895,
+        1.7498037968175881
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree.001": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.008745377818885569,
+        0.05590353300193249,
+        1.7092959706643445
+      ],
+      "world_bounds_max": [
+        0.06598033599084654,
+        0.08560347452332945,
+        1.7564899557428122
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Crown filigree": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        0.062258065631303885,
+        0.008071764183024396,
+        1.7110382681558167
+      ],
+      "world_bounds_max": [
+        0.0880847351107512,
+        0.05955929021439871,
+        1.7574488817119165
+      ],
+      "material_counts": {
+        "Antique gold": 192
+      }
+    },
+    "Scepter scroll.001": {
+      "vertex_count": 150,
+      "polygon_count": 144,
+      "triangle_count": 288,
+      "world_bounds_min": [
+        -0.3464638916775584,
+        -0.2407916635274887,
+        1.396618589758873
+      ],
+      "world_bounds_max": [
+        -0.2566446093842387,
+        -0.2278316468000412,
+        1.5500296205282211
+      ],
+      "material_counts": {
+        "Antique gold.001": 288
+      }
+    },
+    "Scepter scroll": {
+      "vertex_count": 150,
+      "polygon_count": 144,
+      "triangle_count": 288,
+      "world_bounds_min": [
+        -0.43019849341362715,
+        -0.2407916635274887,
+        1.396618589758873
+      ],
+      "world_bounds_max": [
+        -0.34037921112030745,
+        -0.2278316468000412,
+        1.5500296205282211
+      ],
+      "material_counts": {
+        "Antique gold.001": 288
+      }
+    },
+    "Scepter lower scroll.001": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.3452911404892802,
+        -0.23863165080547333,
+        1.3379841893911362
+      ],
+      "world_bounds_max": [
+        -0.2749273208901286,
+        -0.22999165952205658,
+        1.4215321391820908
+      ],
+      "material_counts": {
+        "Antique gold.001": 192
+      }
+    },
+    "Scepter lower scroll": {
+      "vertex_count": 102,
+      "polygon_count": 96,
+      "triangle_count": 192,
+      "world_bounds_min": [
+        -0.41191578190773726,
+        -0.23863165080547333,
+        1.3379841893911362
+      ],
+      "world_bounds_max": [
+        -0.34155196230858564,
+        -0.22999165952205658,
+        1.4215321391820908
+      ],
+      "material_counts": {
+        "Antique gold.001": 192
+      }
+    },
+    "Scepter foot": {
+      "vertex_count": 922,
+      "polygon_count": 960,
+      "triangle_count": 1840,
+      "world_bounds_min": [
+        -0.36394158005714417,
+        -0.2548316717147827,
+        -1.5184283256530762e-05
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        0.07198481261730194
+      ],
+      "material_counts": {
+        "Antique gold.001": 1840
+      }
+    },
+    "Scepter crown socket": {
+      "vertex_count": 96,
+      "polygon_count": 66,
+      "triangle_count": 188,
+      "world_bounds_min": [
+        -0.3801415590569377,
+        -0.2710316479206085,
+        1.3009848445653915
+      ],
+      "world_bounds_max": [
+        -0.3067015437409282,
+        -0.1975916475057602,
+        1.4409848302602768
+      ],
+      "material_counts": {
+        "Antique gold.001": 188
+      }
+    },
+    "Scepter collar.004": {
+      "vertex_count": 480,
+      "polygon_count": 480,
+      "triangle_count": 960,
+      "world_bounds_min": [
+        -0.3639415502548218,
+        -0.2548316717147827,
+        1.367180585861206
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        1.3747889995574951
+      ],
+      "material_counts": {
+        "Antique gold.001": 960
+      }
+    },
+    "Scepter collar.003": {
+      "vertex_count": 480,
+      "polygon_count": 480,
+      "triangle_count": 960,
+      "world_bounds_min": [
+        -0.3639415502548218,
+        -0.2548316717147827,
+        1.2771806716918945
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        1.2847890853881836
+      ],
+      "material_counts": {
+        "Antique gold.001": 960
+      }
+    },
+    "Scepter collar.002": {
+      "vertex_count": 480,
+      "polygon_count": 480,
+      "triangle_count": 960,
+      "world_bounds_min": [
+        -0.3639415502548218,
+        -0.2548316717147827,
+        1.157180666923523
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        1.164789080619812
+      ],
+      "material_counts": {
+        "Antique gold.001": 960
+      }
+    },
+    "Scepter collar.001": {
+      "vertex_count": 480,
+      "polygon_count": 480,
+      "triangle_count": 960,
+      "world_bounds_min": [
+        -0.3639415502548218,
+        -0.2548316717147827,
+        0.12718059122562408
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        0.13478903472423553
+      ],
+      "material_counts": {
+        "Antique gold.001": 960
+      }
+    },
+    "Scepter collar": {
+      "vertex_count": 480,
+      "polygon_count": 480,
+      "triangle_count": 960,
+      "world_bounds_min": [
+        -0.3639415502548218,
+        -0.2548316717147827,
+        0.05718058720231056
+      ],
+      "world_bounds_max": [
+        -0.32290154695510864,
+        -0.21379166841506958,
+        0.06478904187679291
+      ],
+      "material_counts": {
+        "Antique gold.001": 960
+      }
+    },
+    "Royal scepter staff": {
+      "vertex_count": 144,
+      "polygon_count": 122,
+      "triangle_count": 284,
+      "world_bounds_min": [
+        -0.3553015600759493,
+        -0.24619166192075265,
+        0.0409848690032959
+      ],
+      "world_bounds_max": [
+        -0.3315415412057143,
+        -0.22243165655469493,
+        1.4609848260879517
+      ],
+      "material_counts": {
+        "Antique gold.001": 284
+      }
+    },
+    "Gold star frame": {
+      "vertex_count": 168,
+      "polygon_count": 158,
+      "triangle_count": 332,
+      "world_bounds_min": [
+        -0.4247708348557353,
+        -0.24835166335105896,
+        1.4737859815359116
+      ],
+      "world_bounds_max": [
+        -0.26207229774445295,
+        -0.22027164697647095,
+        1.6481838077306747
+      ],
+      "material_counts": {
+        "Antique gold.001": 332
+      }
+    },
+    "Faceted sapphire star": {
+      "vertex_count": 168,
+      "polygon_count": 158,
+      "triangle_count": 332,
+      "world_bounds_min": [
+        -0.40980354230850935,
+        -0.26455166935920715,
+        1.4897756427526474
+      ],
+      "world_bounds_max": [
+        -0.27703953068703413,
+        -0.24511165916919708,
+        1.6321940273046494
+      ],
+      "material_counts": {
+        "Sapphire.001": 332
+      }
+    },
+    "Faceted sapphire star.back": {
+      "vertex_count": 24,
+      "polygon_count": 14,
+      "triangle_count": 44,
+      "world_bounds_min": [
+        -0.4107637035674102,
+        -0.23647170239527546,
+        1.4889848083257675
+      ],
+      "world_bounds_max": [
+        -0.2760794359721681,
+        -0.21703167553931452,
+        1.6329848617315292
+      ],
+      "material_counts": {
+        "Sapphire.001": 44
+      }
+    },
+    "Collar_stand_V32_neckfix": {
+      "vertex_count": 1152,
+      "polygon_count": 1152,
+      "triangle_count": 2304,
+      "world_bounds_min": [
+        -0.07508169859647751,
+        -0.05868959799408913,
+        1.3480000495910645
+      ],
+      "world_bounds_max": [
+        0.07718170434236526,
+        0.08381923288106918,
+        1.4398356676101685
+      ],
+      "material_counts": {
+        "MAT_Sunghoon_Collar_V46_2": 1296,
+        "Collar cream lining V32": 1008
+      },
+      "triangle_corner_signature_sha256": "3a04d0a9bc0aa96a0cbcc87c09c00be53668a2e4eb4c8a220791c68d3f414010"
+    }
+  }
+}

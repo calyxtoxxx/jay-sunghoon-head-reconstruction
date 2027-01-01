@@ -1,0 +1,1324 @@
+{
+  "schema": "sunghoon.v46_2.glb_verification/1",
+  "mode": "fresh_process_glb_reimport",
+  "glb": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\Sunghoon_Complete_V46_2.glb",
+  "overall_pass": true,
+  "checks": {
+    "fresh_process_glb_import": true,
+    "all_68_mesh_objects": true,
+    "geometry_matches_master": true,
+    "material_assignments_match": true,
+    "key_region_counts": true,
+    "required_textures_assigned": true,
+    "reimport_appearance_renders_present": true
+  },
+  "imported_mesh_count": 68,
+  "geometry": [
+    {
+      "object": "Body_TRELLIS2_Costume",
+      "match": true,
+      "triangle_count_master": 121746,
+      "triangle_count_glb": 121746,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 61243,
+      "vertex_count_glb": 83458,
+      "material_counts_master": {
+        "MAT_Sunghoon_Sleeve_PBR": 16696,
+        "MAT_Sunghoon_PuffSleeve_V46_2": 23487,
+        "MAT_Sunghoon_TRELLIS2_PBR": 81563
+      },
+      "material_counts_glb": {
+        "MAT_Sunghoon_TRELLIS2_PBR": 81563,
+        "MAT_Sunghoon_Sleeve_PBR": 16696,
+        "MAT_Sunghoon_PuffSleeve_V46_2": 23487
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Eyebrow left",
+      "match": true,
+      "triangle_count_master": 31140,
+      "triangle_count_glb": 31140,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 18684,
+      "vertex_count_glb": 18684,
+      "material_counts_master": {
+        "Facial hair": 31140
+      },
+      "material_counts_glb": {
+        "Facial hair": 31140
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Eyebrow right",
+      "match": true,
+      "triangle_count_master": 26160,
+      "triangle_count_glb": 26160,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 15696,
+      "vertex_count_glb": 15696,
+      "material_counts_master": {
+        "Facial hair": 26160
+      },
+      "material_counts_glb": {
+        "Facial hair": 26160
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Eyelashes left",
+      "match": true,
+      "triangle_count_master": 6372,
+      "triangle_count_glb": 6372,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 3717,
+      "vertex_count_glb": 3717,
+      "material_counts_master": {
+        "Facial hair": 6372
+      },
+      "material_counts_glb": {
+        "Facial hair": 6372
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Eyelashes right",
+      "match": true,
+      "triangle_count_master": 6372,
+      "triangle_count_glb": 6372,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 3717,
+      "vertex_count_glb": 3717,
+      "material_counts_master": {
+        "Facial hair": 6372
+      },
+      "material_counts_glb": {
+        "Facial hair": 6372
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Eyes",
+      "match": true,
+      "triangle_count_master": 6264,
+      "triangle_count_glb": 6264,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 3140,
+      "vertex_count_glb": 3140,
+      "material_counts_master": {
+        "Eyes": 6264
+      },
+      "material_counts_glb": {
+        "Eyes": 6264
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Gums",
+      "match": true,
+      "triangle_count_master": 5808,
+      "triangle_count_glb": 5808,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 2977,
+      "vertex_count_glb": 2977,
+      "material_counts_master": {
+        "Gums": 5808
+      },
+      "material_counts_glb": {
+        "Gums": 5808
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Skin",
+      "match": true,
+      "triangle_count_master": 73840,
+      "triangle_count_glb": 73840,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 37280,
+      "vertex_count_glb": 37280,
+      "material_counts_master": {
+        "Skin": 73840
+      },
+      "material_counts_glb": {
+        "Skin": 73840
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Socket",
+      "match": true,
+      "triangle_count_master": 5938,
+      "triangle_count_glb": 5938,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 3130,
+      "vertex_count_glb": 3130,
+      "material_counts_master": {
+        "Socket": 5938
+      },
+      "material_counts_glb": {
+        "Socket": 5938
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Sunghoon hair back cap",
+      "match": true,
+      "triangle_count_master": 7680,
+      "triangle_count_glb": 7680,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 3977,
+      "vertex_count_glb": 7267,
+      "material_counts_master": {
+        "Sunghoon hair flow atlas": 7680
+      },
+      "material_counts_glb": {
+        "Sunghoon hair flow atlas": 7680
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Sunghoon hair front shell",
+      "match": true,
+      "triangle_count_master": 9424,
+      "triangle_count_glb": 9424,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 4851,
+      "vertex_count_glb": 4872,
+      "material_counts_master": {
+        "Sunghoon hair reference front": 9424
+      },
+      "material_counts_glb": {
+        "Sunghoon hair reference front": 9424
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Teeth",
+      "match": true,
+      "triangle_count_master": 8696,
+      "triangle_count_glb": 8696,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 4412,
+      "vertex_count_glb": 4412,
+      "material_counts_master": {
+        "Teeth": 8696
+      },
+      "material_counts_glb": {
+        "Teeth": 8696
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.008",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.007",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.006",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.005",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.004",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.003",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.002",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire.001",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown sapphire",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 7.015121261666479e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Sapphire": 720
+      },
+      "material_counts_glb": {
+        "Sapphire": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown rim.002",
+      "match": true,
+      "triangle_count_master": 9216,
+      "triangle_count_glb": 9216,
+      "bounds_max_abs_delta": 6.414062808657306e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 4608,
+      "vertex_count_glb": 5383,
+      "material_counts_master": {
+        "Antique gold": 9216
+      },
+      "material_counts_glb": {
+        "Antique gold": 9216
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown rim.001",
+      "match": true,
+      "triangle_count_master": 9216,
+      "triangle_count_glb": 9216,
+      "bounds_max_abs_delta": 6.414062808657306e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 4608,
+      "vertex_count_glb": 5383,
+      "material_counts_master": {
+        "Antique gold": 9216
+      },
+      "material_counts_glb": {
+        "Antique gold": 9216
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown rim",
+      "match": true,
+      "triangle_count_master": 9216,
+      "triangle_count_glb": 9216,
+      "bounds_max_abs_delta": 6.414062808657306e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 4608,
+      "vertex_count_glb": 5383,
+      "material_counts_master": {
+        "Antique gold": 9216
+      },
+      "material_counts_glb": {
+        "Antique gold": 9216
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.008",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 5.118083470923018e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.007",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 1.3183831942820134e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.006",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 3.2870552529873365e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.005",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.146059577938345e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.004",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.199905797088512e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.003",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 3.4330913945002095e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.002",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 1.1716483200308048e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point.001",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 5.024469354464323e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown point",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.510123676251034e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.008",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.007",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.006",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.005",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.004",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.003",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.002",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl.001",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown pearl",
+      "match": true,
+      "triangle_count_master": 720,
+      "triangle_count_glb": 720,
+      "bounds_max_abs_delta": 4.969044620217744e-10,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 362,
+      "vertex_count_glb": 423,
+      "material_counts_master": {
+        "Pearls": 720
+      },
+      "material_counts_glb": {
+        "Pearls": 720
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown gold band",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.1988831845383174e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 192,
+      "vertex_count_glb": 192,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.008",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.565316082451922e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.007",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 4.9282716518828096e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.006",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 3.1539019382242905e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.005",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 5.783201528775095e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.004",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.7613523668796915e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.003",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 5.8170216421515875e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.002",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 3.2934193774925014e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree.001",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 4.824540253411946e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Crown filigree",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 6.347910433412984e-09,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold": 192
+      },
+      "material_counts_glb": {
+        "Antique gold": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter scroll.001",
+      "match": true,
+      "triangle_count_master": 288,
+      "triangle_count_glb": 288,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 150,
+      "vertex_count_glb": 175,
+      "material_counts_master": {
+        "Antique gold.001": 288
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 288
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter scroll",
+      "match": true,
+      "triangle_count_master": 288,
+      "triangle_count_glb": 288,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 150,
+      "vertex_count_glb": 175,
+      "material_counts_master": {
+        "Antique gold.001": 288
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 288
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter lower scroll.001",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold.001": 192
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter lower scroll",
+      "match": true,
+      "triangle_count_master": 192,
+      "triangle_count_glb": 192,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 102,
+      "vertex_count_glb": 119,
+      "material_counts_master": {
+        "Antique gold.001": 192
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 192
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter foot",
+      "match": true,
+      "triangle_count_master": 1840,
+      "triangle_count_glb": 1840,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 922,
+      "vertex_count_glb": 1023,
+      "material_counts_master": {
+        "Antique gold.001": 1840
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 1840
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter crown socket",
+      "match": true,
+      "triangle_count_master": 188,
+      "triangle_count_glb": 188,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 96,
+      "vertex_count_glb": 96,
+      "material_counts_master": {
+        "Antique gold.001": 188
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 188
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter collar.004",
+      "match": true,
+      "triangle_count_master": 960,
+      "triangle_count_glb": 960,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 480,
+      "vertex_count_glb": 539,
+      "material_counts_master": {
+        "Antique gold.001": 960
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 960
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter collar.003",
+      "match": true,
+      "triangle_count_master": 960,
+      "triangle_count_glb": 960,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 480,
+      "vertex_count_glb": 539,
+      "material_counts_master": {
+        "Antique gold.001": 960
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 960
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter collar.002",
+      "match": true,
+      "triangle_count_master": 960,
+      "triangle_count_glb": 960,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 480,
+      "vertex_count_glb": 539,
+      "material_counts_master": {
+        "Antique gold.001": 960
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 960
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter collar.001",
+      "match": true,
+      "triangle_count_master": 960,
+      "triangle_count_glb": 960,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 480,
+      "vertex_count_glb": 539,
+      "material_counts_master": {
+        "Antique gold.001": 960
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 960
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Scepter collar",
+      "match": true,
+      "triangle_count_master": 960,
+      "triangle_count_glb": 960,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 480,
+      "vertex_count_glb": 539,
+      "material_counts_master": {
+        "Antique gold.001": 960
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 960
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Royal scepter staff",
+      "match": true,
+      "triangle_count_master": 284,
+      "triangle_count_glb": 284,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 144,
+      "vertex_count_glb": 196,
+      "material_counts_master": {
+        "Antique gold.001": 284
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 284
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Gold star frame",
+      "match": true,
+      "triangle_count_master": 332,
+      "triangle_count_glb": 332,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 168,
+      "vertex_count_glb": 357,
+      "material_counts_master": {
+        "Antique gold.001": 332
+      },
+      "material_counts_glb": {
+        "Antique gold.001": 332
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Faceted sapphire star",
+      "match": true,
+      "triangle_count_master": 332,
+      "triangle_count_glb": 332,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 168,
+      "vertex_count_glb": 405,
+      "material_counts_master": {
+        "Sapphire.001": 332
+      },
+      "material_counts_glb": {
+        "Sapphire.001": 332
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Faceted sapphire star.back",
+      "match": true,
+      "triangle_count_master": 44,
+      "triangle_count_glb": 44,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 24,
+      "vertex_count_glb": 72,
+      "material_counts_master": {
+        "Sapphire.001": 44
+      },
+      "material_counts_glb": {
+        "Sapphire.001": 44
+      },
+      "material_counts_match": true
+    },
+    {
+      "object": "Collar_stand_V32_neckfix",
+      "match": true,
+      "triangle_count_master": 2304,
+      "triangle_count_glb": 2304,
+      "bounds_max_abs_delta": 0.0,
+      "triangle_corner_signature_match": true,
+      "vertex_count_master": 1152,
+      "vertex_count_glb": 2608,
+      "material_counts_master": {
+        "MAT_Sunghoon_Collar_V46_2": 1296,
+        "Collar cream lining V32": 1008
+      },
+      "material_counts_glb": {
+        "MAT_Sunghoon_Collar_V46_2": 1296,
+        "Collar cream lining V32": 1008
+      },
+      "material_counts_match": true
+    }
+  ],
+  "material_checks": {
+    "body_puff_faces_23487": true,
+    "body_original_sleeve_faces_16696": true,
+    "collar_purple_triangles_1296": true,
+    "collar_cream_triangles_1008": true
+  },
+  "textures": {
+    "MAT_Sunghoon_PuffSleeve_V46_2": {
+      "images": [
+        {
+          "node": "Image Texture",
+          "image": "Sunghoon_Sleeve_BaseColor_V46_2",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "node": "Image Texture.001",
+          "image": "Sunghoon_Sleeve_ORM_V46_2",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "required": [
+        "Sunghoon_Sleeve_BaseColor_V46_2",
+        "Sunghoon_Sleeve_ORM_V46_2"
+      ],
+      "pass": true
+    },
+    "MAT_Sunghoon_TRELLIS2_PBR": {
+      "images": [
+        {
+          "node": "Image Texture",
+          "image": "Sunghoon_BaseColor_CoatRepaired_V46_2",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "node": "Image Texture.001",
+          "image": "Image_1",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "required": [
+        "Sunghoon_BaseColor_CoatRepaired_V46_2"
+      ],
+      "pass": true
+    },
+    "MAT_Sunghoon_Collar_V46_2": {
+      "images": [
+        {
+          "node": "Image Texture",
+          "image": "Sunghoon_Collar_BaseColor_V46_2",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "node": "Image Texture.001",
+          "image": "Sunghoon_Collar_ORM_V46_2",
+          "packed": true,
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "required": [
+        "Sunghoon_Collar_BaseColor_V46_2",
+        "Sunghoon_Collar_ORM_V46_2"
+      ],
+      "pass": true
+    },
+    "Skin": {
+      "images": [
+        {
+          "node": "Image Texture",
+          "image": "sunghoon_skin_v3",
+          "packed": true,
+          "size": [
+            2560,
+            1824
+          ]
+        },
+        {
+          "node": "Image Texture.001",
+          "image": "occlusion-roughness",
+          "packed": true,
+          "size": [
+            2560,
+            1824
+          ]
+        },
+        {
+          "node": "Image Texture.002",
+          "image": "normal",
+          "packed": true,
+          "size": [
+            3840,
+            2736
+          ]
+        },
+        {
+          "node": "Image Texture.003",
+          "image": "occlusion-roughness",
+          "packed": true,
+          "size": [
+            2560,
+            1824
+          ]
+        }
+      ],
+      "required": [
+        "sunghoon_skin_v3",
+        "normal",
+        "occlusion-roughness"
+      ],
+      "pass": true
+    }
+  },
+  "appearance_render_paths": {
+    "full_body_front": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\full_body_front.png",
+    "sleeve_left_front": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\sleeve_left_front.png",
+    "sleeve_right_front": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\sleeve_right_front.png",
+    "coat_front_embroidery": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\coat_front_embroidery.png",
+    "collar_front": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\collar_front.png",
+    "face_front": "F:\\jhcse\\jay-sunghoon-head-reconstruction\\sunghoon\\final_fit\\complete_v46_2\\renders\\glb_reimport\\face_front.png"
+  },
+  "appearance_note": "Re-import renders use the master cameras/lights/world with all master meshes removed and the GLB imported; visual QC is recorded in AUDIT.md.",
+  "geometry_tolerance": "bounds <=2e-5 m; exact sorted triangle-corner signatures at 1e-5 m for body, collar and Skin"
+}

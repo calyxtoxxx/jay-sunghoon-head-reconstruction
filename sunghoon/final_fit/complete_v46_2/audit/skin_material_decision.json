@@ -1,0 +1,93 @@
+{
+  "stage": "Stage Six - face skin material",
+  "version": "V46.2",
+  "winner": "C",
+  "verdict": "C - V46.1 subsurface/specular with Normal Map Strength restored to neutral 1.0",
+  "chosen_configuration": {
+    "material": "Skin",
+    "principled_node": "Principled BSDF",
+    "normal_map_node": "Normal Map",
+    "subsurface_weight": 0.22,
+    "subsurface_radius": [
+      1,
+      0.24,
+      0.12
+    ],
+    "subsurface_scale": 0.012,
+    "specular_ior_level": 0.28,
+    "normal_strength": 1
+  },
+  "tests": {
+    "A": {
+      "label": "V46 exact",
+      "subsurface_weight": 0.18,
+      "subsurface_radius": [
+        1,
+        0.22,
+        0.11
+      ],
+      "subsurface_scale": 0.01,
+      "specular_ior_level": 0.38,
+      "normal_strength": 1,
+      "finding": "Likeness preserved; slightly stronger sheen and micro-contrast than B/C."
+    },
+    "B": {
+      "label": "V46.1 exact (current live values)",
+      "subsurface_weight": 0.22,
+      "subsurface_radius": [
+        1,
+        0.24,
+        0.12
+      ],
+      "subsurface_scale": 0.012,
+      "specular_ior_level": 0.28,
+      "normal_strength": 1.15,
+      "finding": "Softer, less glossy finish than A; normal map is overdriven above neutral 1.0."
+    },
+    "C": {
+      "label": "V46.1 with one refinement: normal strength 1.15 -> 1.0",
+      "subsurface_weight": 0.22,
+      "subsurface_radius": [
+        1,
+        0.24,
+        0.12
+      ],
+      "subsurface_scale": 0.012,
+      "specular_ior_level": 0.28,
+      "normal_strength": 1,
+      "finding": "Keeps B's softer, lower-specular skin while removing the sole above-neutral shader overdrive; cleanest natural finish."
+    }
+  },
+  "evidence": {
+    "geometry_frozen": true,
+    "source_blends_untouched": true,
+    "controlled_scene": "Cycles CPU, 64 samples, 900x900, saved cameras face_front and face_threequarter, Key/Fill/Rim and world W unchanged, AgX look None, exposure 0, gamma 1.",
+    "face_crop_mae_0_255_front": {
+      "A_vs_B": 0.4809,
+      "B_vs_C": 0.0401,
+      "A_vs_C": 0.4771
+    },
+    "face_crop_mae_0_255_threequarter": {
+      "A_vs_B": 0.5211,
+      "B_vs_C": 0.0357,
+      "A_vs_C": 0.5177
+    },
+    "graph_finding": "No miswired map or colour-space defect. Base Color, Roughness, Normal and Metallic wiring is identical in V46 and V46.1; only the five skin values differ. Normal Map Strength 1.15 is the sole input above its neutral 1.0 baseline, supporting C as the single refinement."
+  },
+  "rationale": "C is the narrow winner. It retains B's visible reduction in plastic gloss versus A while returning the normal map to neutral, avoiding exaggerated surface micro-contrast without changing base colour, roughness, geometry or likeness. B/C are close (MAE about 0.04), so this is a conservative refinement rather than a new look.",
+  "outputs": {
+    "comparison_sheet": "comparison_skin_material.png",
+    "renders": [
+      "A_face_front.png",
+      "A_face_threequarter.png",
+      "B_face_front.png",
+      "B_face_threequarter.png",
+      "C_face_front.png",
+      "C_face_threequarter.png"
+    ],
+    "deterministic_script": "evaluate_skin_material.py",
+    "script_output_blend": "Sunghoon_Complete_V46_2_skin.blend",
+    "script_receipt": "evaluate_skin_material_receipt.json",
+    "note": "SKIN_MATERIAL_NOTE.md"
+  }
+}

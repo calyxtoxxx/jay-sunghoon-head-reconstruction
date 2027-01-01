@@ -1,0 +1,520 @@
+{
+  "assignment": {
+    "all_checks_passed": true,
+    "faces_with_new_material": 23487,
+    "faces_with_new_material_outside_puff": 0,
+    "hand_faces": 5029,
+    "hand_material_index_mismatches": 0,
+    "non_puff_material_index_mismatches": 0,
+    "puff_faces_without_new_material": 0,
+    "puff_left_set_faces": 11956,
+    "puff_right_set_faces": 11531,
+    "puff_total_faces": 23487
+  },
+  "checks": {
+    "assignment_all_passed": true,
+    "geometry_loops_match": true,
+    "geometry_vertices_match": true,
+    "normal_source_absent": true,
+    "seams_restored": true,
+    "sleeveuv_exact_match": true,
+    "uvmap_exact_match": true
+  },
+  "geometry": {
+    "frozen": true,
+    "loop_vertex_indices_fnv32_after": "89e28412",
+    "loop_vertex_indices_unchanged": true,
+    "vertices_fnv32_after": "ef4d6723",
+    "vertices_unchanged": true
+  },
+  "material": {
+    "based_on": "MAT_Sunghoon_Sleeve_PBR",
+    "images_packed": true,
+    "links": [
+      {
+        "from": "Principled BSDF.BSDF",
+        "to": "Material Output.Surface"
+      },
+      {
+        "from": "UV Map.UV",
+        "to": "Image Texture.Vector"
+      },
+      {
+        "from": "UV Map.UV",
+        "to": "Image Texture.001.Vector"
+      },
+      {
+        "from": "Image Texture.Color",
+        "to": "Principled BSDF.Base Color"
+      },
+      {
+        "from": "Image Texture.001.Color",
+        "to": "Separate Color.Color"
+      },
+      {
+        "from": "Separate Color.Blue",
+        "to": "Principled BSDF.Metallic"
+      },
+      {
+        "from": "Separate Color.Green",
+        "to": "Principled BSDF.Roughness"
+      }
+    ],
+    "name": "MAT_Sunghoon_PuffSleeve_V46_2",
+    "nodes": [
+      {
+        "label": "",
+        "name": "Material Output",
+        "type": "ShaderNodeOutputMaterial"
+      },
+      {
+        "label": "",
+        "name": "Principled BSDF",
+        "type": "ShaderNodeBsdfPrincipled"
+      },
+      {
+        "label": "",
+        "name": "UV Map",
+        "type": "ShaderNodeUVMap",
+        "uv_map": "SleeveUV_V46_2"
+      },
+      {
+        "colorspace": "sRGB",
+        "image": "Sunghoon_Sleeve_BaseColor_V46_2",
+        "label": "SLEEVE BASE COLOR V46.2",
+        "name": "Image Texture",
+        "packed": true,
+        "size": [
+          2048,
+          2048
+        ],
+        "type": "ShaderNodeTexImage"
+      },
+      {
+        "colorspace": "Non-Color",
+        "image": "Sunghoon_Sleeve_ORM_V46_2",
+        "label": "SLEEVE ORM V46.2",
+        "name": "Image Texture.001",
+        "packed": true,
+        "size": [
+          2048,
+          2048
+        ],
+        "type": "ShaderNodeTexImage"
+      },
+      {
+        "label": "",
+        "name": "Separate Color",
+        "type": "ShaderNodeSeparateColor"
+      }
+    ],
+    "normal_map_node": false,
+    "principled_wiring": "Base Color <- baseColor.Color; Roughness <- Separate Color.Green <- ORM.Color; Metallic <- Separate Color.Blue <- ORM.Color; all texture vectors <- UV Map.UV (SleeveUV_V46_2)",
+    "slot_index": 2
+  },
+  "schema": "sunghoon_v462_sleeve_uv_transfer_v1",
+  "source": {
+    "blend": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_1/Sunghoon_Complete_V46_1.blend",
+    "face_sets": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve/sleeve_regions_v46_2.json",
+    "geometry_fnv32": {
+      "loop_vertex_indices": "89e28412",
+      "vertices": "ef4d6723"
+    },
+    "geometry_sha256_from_stage_one": {
+      "loop_vertex_indices_int32": "fa7e2b45762a381d5893a0390758ede361069f615c2b948a4e1c2a8c8af863f3",
+      "vertices_float32": "15b33722d97b1befff3619fe7fdd96116bb1d393f57b4aeb1ec62ab47a4e07af"
+    },
+    "loops": 365238,
+    "object": "Body_TRELLIS2_Costume",
+    "original_material_slots": [
+      "MAT_Sunghoon_TRELLIS2_PBR",
+      "MAT_Sunghoon_Sleeve_PBR"
+    ],
+    "original_uv_layers_identical": true,
+    "original_uv_layers_note": "Source UVMap and SleeveUV have identical coordinates; slot 0 declares UVMap and slot 1 declares SleeveUV. The bake follows each original material node graph, so both resolve to the same original coordinates.",
+    "polygons": 121746,
+    "source_material_sources": [
+      {
+        "base_colorspace": "sRGB",
+        "base_image": "Sunghoon_BaseColor_Graded_V46_1.png",
+        "base_size": [
+          2048,
+          2048
+        ],
+        "base_uv": "UVMap",
+        "material": "MAT_Sunghoon_TRELLIS2_PBR",
+        "orm_colorspace": "Non-Color",
+        "orm_image": "Image_1",
+        "orm_size": [
+          2048,
+          2048
+        ],
+        "orm_uv": "UVMap",
+        "slot": 0
+      },
+      {
+        "base_colorspace": "sRGB",
+        "base_image": "Sunghoon_Sleeve_BaseColor_V46_1.png",
+        "base_size": [
+          2048,
+          2048
+        ],
+        "base_uv": "SleeveUV",
+        "material": "MAT_Sunghoon_Sleeve_PBR",
+        "orm_colorspace": "Non-Color",
+        "orm_image": "Sunghoon_Sleeve_ORM_V46_1.png",
+        "orm_size": [
+          2048,
+          2048
+        ],
+        "orm_uv": "SleeveUV",
+        "slot": 1
+      }
+    ],
+    "vertices": 61243
+  },
+  "stage": "V46.2 Stage Two - dedicated puff-sleeve UVs, faithful texture transfer and dedicated material",
+  "textures": {
+    "bake_method": "Cycles EMIT bake from original packed base-colour and ORM images using each original material slot UV node; destination active UV = SleeveUV_V46_2; non-puff UV loops parked outside [0,1]",
+    "base_color": {
+      "colorspace": "sRGB",
+      "filename": "Sunghoon_Sleeve_BaseColor_V46_2.png",
+      "packed_in_blend": true,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/Sunghoon_Sleeve_BaseColor_V46_2.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "stats": {
+        "max_luma": 0.7342,
+        "mean_rgb_covered": [
+          0.7188,
+          0.4453,
+          0.5171
+        ],
+        "min_luma": 0,
+        "sampled_coverage_fraction": 0.6691
+      }
+    },
+    "normal": {
+      "filename": null,
+      "generated": false,
+      "path": null,
+      "reason": "Source materials MAT_Sunghoon_TRELLIS2_PBR and MAT_Sunghoon_Sleeve_PBR contain no normal-map node or normal texture; no normal data was invented."
+    },
+    "orm": {
+      "channels": {
+        "b": "metallic",
+        "g": "roughness",
+        "r": "AO (preserved from source atlas red channel)"
+      },
+      "colorspace": "Non-Color",
+      "filename": "Sunghoon_Sleeve_ORM_V46_2.png",
+      "packed_in_blend": true,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/Sunghoon_Sleeve_ORM_V46_2.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "stats": {
+        "max_luma": 0.7585,
+        "mean_rgb_covered": [
+          0.9979,
+          0.6108,
+          0.9964
+        ],
+        "min_luma": 0,
+        "sampled_coverage_fraction": 0.6691
+      }
+    }
+  },
+  "uv": {
+    "area_3d_puff_m2": 0.21134052,
+    "bake_margin_px": 16,
+    "boundary_edges_marked": 749,
+    "coverage_fraction": 0.650367,
+    "island_count": 7,
+    "islands": [
+      {
+        "area_3d_m2": 0.05151129,
+        "area_uv": 0.158518,
+        "bounds_uv": [
+          0.469496,
+          0.458864,
+          0.906765,
+          0.89616
+        ],
+        "faces": 6323,
+        "island": 2,
+        "max_face_density": 16785.6,
+        "min_face_density": 23,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 895.6,
+        "uv_width_px": 895.5
+      },
+      {
+        "area_3d_m2": 0.04881733,
+        "area_uv": 0.150228,
+        "bounds_uv": [
+          0.004036,
+          0.469537,
+          0.431501,
+          0.897109
+        ],
+        "faces": 6086,
+        "island": 5,
+        "max_face_density": 13596.2,
+        "min_face_density": 12.2,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 875.7,
+        "uv_width_px": 875.4
+      },
+      {
+        "area_3d_m2": 0.0539557,
+        "area_uv": 0.16604,
+        "bounds_uv": [
+          0.004036,
+          0.004036,
+          0.461424,
+          0.461466
+        ],
+        "faces": 5291,
+        "island": 1,
+        "max_face_density": 12758,
+        "min_face_density": 0.2,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 936.8,
+        "uv_width_px": 936.7
+      },
+      {
+        "area_3d_m2": 0.05120106,
+        "area_uv": 0.157563,
+        "bounds_uv": [
+          0.469496,
+          0.004036,
+          0.916047,
+          0.450792
+        ],
+        "faces": 5126,
+        "island": 4,
+        "max_face_density": 15256.5,
+        "min_face_density": 46.7,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 915,
+        "uv_width_px": 914.5
+      },
+      {
+        "area_3d_m2": 0.00295254,
+        "area_uv": 0.009086,
+        "bounds_uv": [
+          0.914836,
+          0.458864,
+          0.995964,
+          0.654398
+        ],
+        "faces": 341,
+        "island": 3,
+        "max_face_density": 4101.8,
+        "min_face_density": 2839.4,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 400.5,
+        "uv_width_px": 166.2
+      },
+      {
+        "area_3d_m2": 0.0028999,
+        "area_uv": 0.008924,
+        "bounds_uv": [
+          0.914836,
+          0.662469,
+          0.991447,
+          0.847291
+        ],
+        "faces": 319,
+        "island": 6,
+        "max_face_density": 4173.1,
+        "min_face_density": 2727.4,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 378.5,
+        "uv_width_px": 156.9
+      },
+      {
+        "area_3d_m2": 0.0000027,
+        "area_uv": 0.000008,
+        "bounds_uv": [
+          0.439573,
+          0.469537,
+          0.442692,
+          0.474869
+        ],
+        "faces": 1,
+        "island": 7,
+        "max_face_density": 3592.7,
+        "min_face_density": 3592.7,
+        "texel_density_px_per_m": 3592.7,
+        "uv_height_px": 10.9,
+        "uv_width_px": 6.4
+      }
+    ],
+    "method": "seam-partitioned MINIMUM_STRETCH unwrap (front/back charts per puff), average islands scale, pack islands",
+    "new_layer": "SleeveUV_V46_2",
+    "new_uv_fnv32": "3d7cf053",
+    "non_puff_loops_changed": 0,
+    "non_puff_loops_sentinel_uv": [
+      -10,
+      -10
+    ],
+    "non_puff_loops_total": 294777,
+    "original_SleeveUV_fnv32_after": "63a56a27",
+    "original_SleeveUV_fnv32_before": "63a56a27",
+    "original_SleeveUV_unchanged": true,
+    "original_UVMap_fnv32_after": "63a56a27",
+    "original_UVMap_fnv32_before": "63a56a27",
+    "original_UVMap_unchanged": true,
+    "pack_margin_fraction": 0.02,
+    "pack_margin_px": 41,
+    "partition_seam_edges_marked": 169,
+    "rasterization": {
+      "covered_pixels": 2643413,
+      "note": "Pixel-centre triangle rasterization; small residual overlap comes from folded cloth self-occlusion inside charts, not from island-to-island bleed.",
+      "overlap_fraction_of_covered": 0.0163,
+      "overlap_pixels": 43109
+    },
+    "resolution": [
+      2048,
+      2048
+    ],
+    "seams_fnv32": "e3796d45",
+    "seams_restored": true,
+    "texel_density_px_per_m": {
+      "face_cv": 0.5538,
+      "face_mean": 3226,
+      "face_median": 3151.4,
+      "face_p10": 994.1,
+      "face_p25": 1947.7,
+      "face_p75": 4198.4,
+      "face_p90": 5530.7,
+      "face_stddev": 1786.6,
+      "overall": 3592.7
+    },
+    "uv_area_puff": 0.650367,
+    "uv_bounds_puff": [
+      0.004036,
+      0.004036,
+      0.995964,
+      0.897109
+    ],
+    "uv_layers_final": [
+      {
+        "active": false,
+        "active_render": false,
+        "name": "UVMap"
+      },
+      {
+        "active": false,
+        "active_render": false,
+        "name": "SleeveUV"
+      },
+      {
+        "active": true,
+        "active_render": true,
+        "name": "SleeveUV_V46_2"
+      }
+    ]
+  },
+  "verified_by_reopening_saved_work_blend": true,
+  "work_blend": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/Sunghoon_Sleeve_V46_2_work.blend",
+  "renders": [
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "01_left_puff_front.png",
+      "height": 1024,
+      "label": "Left puff sleeve - front",
+      "mean_luma": 0.23829999566078186,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/01_left_puff_front.png",
+      "render_ms": 15194.95,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    },
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "02_left_puff_rear.png",
+      "height": 1024,
+      "label": "Left puff sleeve - rear",
+      "mean_luma": 0.23399999737739563,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/02_left_puff_rear.png",
+      "render_ms": 12240.27,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    },
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "03_right_puff_front.png",
+      "height": 1024,
+      "label": "Right puff sleeve - front",
+      "mean_luma": 0.21719999611377716,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/03_right_puff_front.png",
+      "render_ms": 10864.63,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    },
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "04_right_puff_rear.png",
+      "height": 1024,
+      "label": "Right puff sleeve - rear",
+      "mean_luma": 0.22210000455379486,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/04_right_puff_rear.png",
+      "render_ms": 10782.25,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    },
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "05_left_hand_closeup.png",
+      "height": 1024,
+      "label": "Raised left hand - original materials",
+      "mean_luma": 0.23430000245571136,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/05_left_hand_closeup.png",
+      "render_ms": 13007.8,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    },
+    {
+      "device": "CPU",
+      "engine": "CYCLES",
+      "file": "06_right_hand_closeup.png",
+      "height": 1024,
+      "label": "Hanging right hand - original materials",
+      "mean_luma": 0.21379999816417694,
+      "path": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/renders/06_right_hand_closeup.png",
+      "render_ms": 10578.01,
+      "samples": 64,
+      "warnings": [
+        "Cycles AUTO rendered on the CPU because scene.cycles.device is 'CPU'; pass device GPU to request a GPU for one call."
+      ],
+      "width": 1024
+    }
+  ],
+  "rebuild_script": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/rebuild_sleeve_uvs.py",
+  "readme": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/work/sleeve_uv/README.md"
+}

@@ -1,0 +1,39 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "face_front",
+      "mean_luma": 0.2668,
+      "near_black": 0.0081,
+      "rect": [
+        47,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "face_threequarter",
+      "mean_luma": 0.2677,
+      "near_black": 0.0081,
+      "rect": [
+        949,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/isolated_comparison_face.png"
+}

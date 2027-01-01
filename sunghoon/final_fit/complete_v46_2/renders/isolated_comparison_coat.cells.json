@@ -1,0 +1,90 @@
+{
+  "cells": [
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 0,
+      "label": "coat_chest_embroidery",
+      "mean_luma": 0.2132,
+      "near_black": 0.0073,
+      "rect": [
+        47,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 1,
+      "label": "coat_front_mantle",
+      "mean_luma": 0.2439,
+      "near_black": 0.0033,
+      "rect": [
+        949,
+        112,
+        810,
+        450
+      ],
+      "row": 0
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 2,
+      "label": "coat_front_lower_panels",
+      "mean_luma": 0.283,
+      "near_black": 0.0141,
+      "rect": [
+        47,
+        619,
+        810,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 1,
+      "frame": null,
+      "index": 3,
+      "label": "coat_rear_mantle",
+      "mean_luma": 0.2386,
+      "near_black": 0.004,
+      "rect": [
+        949,
+        619,
+        810,
+        450
+      ],
+      "row": 1
+    },
+    {
+      "blank": false,
+      "clipped": 0.0,
+      "col": 0,
+      "frame": null,
+      "index": 4,
+      "label": "coat_rear_decorative_panels",
+      "mean_luma": 0.2261,
+      "near_black": 0.0058,
+      "rect": [
+        47,
+        1126,
+        810,
+        450
+      ],
+      "row": 2
+    }
+  ],
+  "sheet": "F:/jhcse/jay-sunghoon-head-reconstruction/sunghoon/final_fit/complete_v46_2/renders/isolated_comparison_coat.png"
+}
